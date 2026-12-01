@@ -1,0 +1,25 @@
+---
+protocol: CC-KEP
+protocol_version: 0.1.0
+document_id: STUFAS-AVR-PROTECTED_MEMORY
+category: decisions
+context_label: stufas
+subject: PROTECTED_MEMORY
+revision: 1
+status: draft
+created_at: "2026-12-01T07:15:51.469981+00:00"
+source: "STF-02-A verified STF-01-B snapshots and isolated candidate review"
+relations: [STUFAS-INTEGRATION-THREE-REPOSITORY-CONTRACT]
+---
+
+# STF-02-A protected candidate architecture
+AVR owns protocol and candidate capabilities. `protocol/4bcp/protected-capabilities.json` SHA256 `d274c36900f9fb1a1e9679ccc3318697bfc2f5626d5ab5c7a21c4a9b66a9cdc3` replicated byte-identically, hash-pinned by all three consumers. Four known synthetic sensor descriptors and three mock actuator identities; no invented module ID, no physical I/O, no durable acknowledgement, no authorization for physical control. Original grammar, registry, vectors, compatibility, target decoder and serial mock preserved byte-for-byte. Core/Web run a Python capability fixture witness plus existing actual Java/PHP witnesses; no new gateway/application code.
+
+`ProtectedAppliance` is a separate C++11 candidate, private three named state cells; fixed trusted address bindings resolved by explicit switch, no RAM pointer table or input-provided address. Copy and move disabled; no mutable reference/pointer escapes. Public snapshot copies values; invalid lookup clears output. Sensor descriptors are immutable compile-time identities via explicit switch, not hardware readings. `ingest` uses existing bounded decoder, `apply` defensively checks command/count, exact slot membership, unique slots and range before first write. GET_DATA does not mutate. `tick` uses unsigned elapsed time and retains last requested duration when off. Single foreground owner; ISR must not invoke apply/tick or mutate state. No authenticated authorization, GPIO, driver, serial transport or SD implementation. Logical language boundary only, not MPU isolation. C++ caller must supply valid readable buffer of stated length; arbitrary corrupt pointers or memory corruption are not defended against by a parser.
+
+Candidate state object compile-time size cap 40 bytes (not measured peak or total SRAM). Native witness exercises 33 golden plus 12,648 deterministic cases, validates errors and all state values, two instances, copied snapshots, invalid lookup, explicit active-state malformed prefixes and rollover expiry. Each corpus operation is evaluated in a synthetic epoch; expiry is checked in increasing duration order within each epoch, not a real-time trace. Host harness can allocate; scoped decoder and candidate object symbol checks do not prove global heap absence. New `firmware/protected.mk` includes unchanged firmware/Makefile, compiles separate relocatable objects with both debug flags zero, -fstack-usage, size and nm; no link, HEX or flash. Existing mock remains sole hardware-tested historical image. A2 replay remains source-bound and unchanged, not evidence for new candidate. No AVR toolchain or board in Web environment; local AVR object build is mandatory. No stack/runtime global bound established.
+
+## STF-02-B design and qualification gates
+Single foreground cooperative loop: sample monotonic uint32 tick once per iteration; service expiry before bounded RX and TX steps. Reject UART errors/partial-frame timeout with discard/resync; no ISR dispatch. One outstanding request; no production pipelining. Capture coherent immutable value snapshot after complete validated dispatch; resumable serializer uses constant flash text and bounded digit scratch, no full JSON copy, one bounded TX quantum gated by UDRE; backpressure must not stop deadline service. Maintain separation of requested/observed/confirmed and uncertainty; mock response durable=false. Define explicit busy/overflow semantics before new live adapter, no silent mutation or success on dropped requests. Prove max loop work with actual timing and injected backpressure, verify compatibility or explicitly version changed behavior. Do not claim that mock timing is a real actuator deadline.
+
+Watermark plan: separate diagnostic-only build, inspect link map and actual stack pointer in controlled startup; reserve explicit guard margin and never overwrite active stack, ISR frames, globals, heap or startup data. Establish fill region from linker symbols and reviewed startup assembly with interrupts disabled; validate exact bounds; scan untouched sentinel low-water mark safely, record measurement uncertainty and false-negative sentinel collisions. Exercise max legal multi-target packet, malformed corpus, expiry rollover, blocked TX, timer interrupts and repeated long run. Record compiler, flags, ELF/HEX, .su, disassembly, static sections, watermark interval, scenario counts and guard margins. Watermark is observed coverage not a worst-case proof; require call-chain/ISR audit and review before 2 KiB total SRAM goal claim. If uncertainty or guard violation stop; no connected physical peripherals. Debug diagnostic must be absent in release symbol gate. Production SD/actuator safety remains STF-04, auth STF-03. No real greenhouse deployment.

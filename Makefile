@@ -141,3 +141,12 @@ protocol-check:
 .PHONY: protocol-compatibility
 protocol-compatibility:
 	$(PYTHON) scripts/compatibility_check.py
+
+# STF-02-A isolated candidate; accepted uploadable mock remains unchanged.
+.PHONY: avr-protected-core
+avr-protected-core:
+	$(MAKE) -C firmware -f protected.mk protected-core
+
+.PHONY: protected-check
+protected-check:
+	$(PYTHON) scripts/protected_check.py

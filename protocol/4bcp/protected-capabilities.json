@@ -1,0 +1,25 @@
+{
+  "schema": "stufas-protected-candidate-1",
+  "owner": "AVR",
+  "profile": "mock-serial-v0",
+  "registry_sha256": "d57f9ce94fec0c6eb8306a9a1d2ba39aa60ab1fb8d8d0877a73ef263b083008e",
+  "status": "isolated-candidate",
+  "physical_io": false,
+  "durable": false,
+  "authorized_for_physical_control": false,
+  "module_id": null,
+  "max_request_bytes": 220,
+  "max_targets": 3,
+  "max_duration_ms": 600000,
+  "sensor_ids": [
+    "0xFFFF1001",
+    "0xFFFF1002",
+    "0xFFFF1005",
+    "0xFFFF1006"
+  ],
+  "actuator_ids": [
+    "0xFFFF2001",
+    "0xFFFF2002",
+    "0xFFFF2003"
+  ]
+}

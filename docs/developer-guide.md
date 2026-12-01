@@ -24,3 +24,6 @@ Run `make protocol-check` at repository root. AVR requires g++ with ASan/UBSan; 
 
 ## STF-01-B
 Run `make protocol-check` then `make protocol-compatibility` in each repository. No device, service, dependency download or SQL. See docs/validation/stf-01-b.md.
+
+## STF-02-A
+Read `docs/validation/stf-02-a.md` and integration revision 8; older continuation gates are historical. Use `make protected-check`; AVR additionally `make avr-protected-core` (objects only).
