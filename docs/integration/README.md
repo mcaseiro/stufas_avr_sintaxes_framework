@@ -1,3 +1,10 @@
 # Integration documentation
 
 Canonical indexed initial cross-repository contract: [integration contract](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261130223800.md). Shared architectural overview: [overview](../architecture/overview.md). Same contract bytes in AVR, Core and Web. Copying it under the supported `contexts` category makes it searchable/exportable with the pinned Codex tool (top-level `knowledge/integration` would not be indexed). Future reviewed revisions supersede, do not rewrite immutable historical revisions.
+
+## Revision 2 — 01/12/2026
+
+Read [current integrated KB](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201.md), [compatibility record](compatibility-20261201.md), [database authority](database-authority.md), [IHM design](web-ihm-design.md), [bench protocol](serial-bench-v0.md) and [master roadmap](../roadmap.md). Rev1 is historical, rev2 is the current coordinated design. Exact same integration and roadmap in all three modules; no live end-to-end integration.
+
+## Revision 3 — H01
+Read [current integration contract](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_H01.md), [H01 witness](../validation/stf-00-a1-h01.md) and updated roadmap/database/serial docs. Rev2 historical; H01 cumulative correction pending acceptance.

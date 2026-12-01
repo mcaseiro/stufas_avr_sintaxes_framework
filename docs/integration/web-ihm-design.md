@@ -1,0 +1,8 @@
+# Web IHM design requirement — enterprise flat Metro
+
+Owner direction 01/12/2026: modern Laravel + Vite; Windows 10-inspired Metro design. Square/flat surfaces, no card shadows, no decorative widget borders, no unnecessary rounding. Use color and spacing, typographic hierarchy, visible focus outlines (accessibility exception to decorative border rule), clear status icons/text not color alone. Portuguese (Brazil) operator copy and dates dd/mm/yyyy; technical documentation English. Responsive desktop sidebar and compact mobile navigation, contrast and keyboard support. Use local SVG icons and accessible semantic HTML; no dependence on historical bundled theme.
+
+Proposed screens: Visão geral, Estufas e zonas, Módulos, Sensores, Atuadores, Amostragens, Regras e eventos, Comandos, Recuperação/SD, Alertas, Auditoria, Administração. Dashboard tiles: modules online/offline/stale, sensor quality, pending/confirmed/uncertain commands, recent recovery, journal health, climate trends and rule decisions. Distinguish mock/synthetic versus actual, timestamp and source. Never show request sent as actual verified actuation. Read-only demo first; safe confirmation and RBAC for authorized intentions, no direct GPIO or raw 4BCP browser controls. Fixture scenario should show healthy, stale/offline, invalid and recovery-pending states; no live crop settings inferred from historical thresholds. Design acceptance with browser screenshots, mobile/keyboard and contrast checks after modern app foundation. No UI implementation now: owner requested AVR first.
+
+## H01 owner acceptance
+Owner approved the proposed enterprise flat Metro UI on 01/12/2026. Implementation remains scheduled after AVR/database foundation; no new UI code.

@@ -98,3 +98,25 @@ overlay-stage:
 .PHONY: kb-inspect
 kb-inspect:
 	@$(PYTHON) scripts/kb_inspect.py "$(ARCHIVE)"
+
+# STF-00-A1 bare-board bench; never an implicit upload.
+.PHONY: avr-doctor avr-native avr-mock avr-release-core avr-upload-mock avr-serial-bench
+avr-doctor:
+	$(MAKE) -C firmware doctor
+avr-native:
+	$(MAKE) -C firmware native
+avr-mock:
+	$(MAKE) -C firmware mock
+avr-release-core:
+	$(MAKE) -C firmware release-core
+avr-upload-mock:
+	$(MAKE) -C firmware upload-mock PORT="$(PORT)" APPROVE="$(APPROVE)"
+avr-serial-bench:
+	$(PYTHON) scripts/avr_serial_bench.py --port "$(PORT)" --approve "$(APPROVE)"
+
+# H01: discovery is read-only; optional explicit PORT for automation.
+.PHONY: avr-ports avr-serial-console
+avr-ports:
+	$(PYTHON) scripts/avr_port.py --list
+avr-serial-console:
+	$(PYTHON) scripts/avr_serial_bench.py --port "$(PORT)" --approve "$(APPROVE)" --console
