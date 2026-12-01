@@ -1,0 +1,3 @@
+# Prompt — Load a CC-KEP archive into a fresh ChatGPT Web conversation
+
+Read `bootstrap/WEB.md`, `protocol/CC-KEP.md` and `manifest.json` in the attached ZIP. Treat the archive as the only supplied project knowledge unless I provide more. Validate as much as your tools allow; report unchecked integrity steps. Index the included document IDs, categories, revisions and relationships. Summarize effective doctrine and active milestone, distinguishing approved decisions from drafts. Do not load every document into active context unnecessarily; retrieve relevant material for each task. Ask for missing critical dependencies before implementing. Do not assert access to my other account's chats or memories.

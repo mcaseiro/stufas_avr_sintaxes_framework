@@ -1,0 +1,11 @@
+{
+  "format": "CC-CANDIDATE-POLICY-1",
+  "milestone": "CC-04-A",
+  "task": "tasks/REVIEWED_TASK.md",
+  "allowed_paths": ["doc/example-candidate.md"],
+  "required_paths": ["doc/example-candidate.md"],
+  "context_paths": ["knowledge/roadmap/MASTER_ROADMAP_20261113191800.md"],
+  "preflight": [["make", "test"], ["make", "kb-hydrate"], ["make", "bootstrap"], ["make", "session-readiness"], ["make", "audit-verify"]],
+  "exchange": {"export_argv": ["make", "kb-export", "ARCHIVE={baseline}"], "inspect_argv": ["make", "kb-inspect", "ARCHIVE={baseline}"]},
+  "acceptance": {"kind": "no_external", "reason": "Example only: replace with a reviewed explicit reason or source-bound external acceptance verifier."}
+}

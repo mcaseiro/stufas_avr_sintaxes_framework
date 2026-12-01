@@ -1,0 +1,4360 @@
+{
+  "format": "STUFAS-INITIAL-IMPORT-1",
+  "milestone": "STF-00-I",
+  "repository": "sintaxes_avr_framework",
+  "legacy_archive_sha256": "8376985099eb1b113ca89d71ab06a9fa2d60a46ae1c7ad396751c5a6438e8c90",
+  "codex_upstream_head": "1f2d9fd3bfd925b9bb25ed8a915ef97b859f3e02",
+  "files": {
+    ".gitignore": {
+      "sha256": "b9d1c8cb07b07b066afe3bc47f6ea588cae422e35c993e3bb52f93c579b32d12",
+      "bytes": 69,
+      "executable": false
+    },
+    "AGENTS.md": {
+      "sha256": "903c72075f098c36892774ec7571349419aea7bda37b54a66ee88dda8ab40974",
+      "bytes": 1280,
+      "executable": false
+    },
+    "ARCHITECTURE.md": {
+      "sha256": "661f6a63563ee907aff0c4c8c384f1d61ca85042b4dc44d2d5844aeaf636e197",
+      "bytes": 579,
+      "executable": false
+    },
+    "LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "executable": false
+    },
+    "Makefile": {
+      "sha256": "a49bf31697b3c898e1d06d241662b0c47bf150fb677c7d30e1a4f19a5126658f",
+      "bytes": 4121,
+      "executable": false
+    },
+    "NOTICE": {
+      "sha256": "13b86527fe7bb88dd97345df9aaa8184554b36c06ee4a3d345075aaae5d64de6",
+      "bytes": 457,
+      "executable": false
+    },
+    "README.md": {
+      "sha256": "5c9f8a40b7bdb0a7c108932d46b26e76e36e09fe0d17deba602a63483ed09df2",
+      "bytes": 969,
+      "executable": false
+    },
+    "audit/README.md": {
+      "sha256": "1ba4208c9e15d00552b3f3af183a74d75b54374e55daaf73398d150cac288cf5",
+      "bytes": 1264,
+      "executable": false
+    },
+    "audit/kb-events.jsonl": {
+      "sha256": "2895446c0fd3e5433e8bad204a2b4b46189b154da04444c9a1b395b7cb8f1d77",
+      "bytes": 6906,
+      "executable": false
+    },
+    "benchmarks/history.json": {
+      "sha256": "2cf6b8d9bc272c90a57ebf90404e69b470e1b63e09d16e330f6dbbf67d5895a7",
+      "bytes": 63,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/README.md": {
+      "sha256": "f289d8ee3128a322a97cc9c9932be04f8f74b0f7a97a670f85be7fbd5b892a77",
+      "bytes": 720,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/bootstrap/CODEX.md": {
+      "sha256": "36e88f023835ad50237ae8edcca5dbadbdb3e2ec6d7263861711a857a779ce91",
+      "bytes": 939,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/bootstrap/WEB.md": {
+      "sha256": "ada905874f420ba12a47ee000e73a9185bcdaaf9593f44b5cbf32b8846993320",
+      "bytes": 1134,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/prompts/CODEX_TO_WEB.md": {
+      "sha256": "3311d42410878d2c58b96ef996f8df9d4d7ea4aca785e004aeaf4af169e34a50",
+      "bytes": 515,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/prompts/WEB_IMPORT.md": {
+      "sha256": "60f20ca4efec03867084455b4f77921feb7fef65307b026e7205439cc74afdc8",
+      "bytes": 710,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/prompts/WEB_TO_CODEX.md": {
+      "sha256": "85b9b00beba42a868683361340d9436d527242b501bf55c0ab5a15a7083151e3",
+      "bytes": 800,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/protocol/CC-KEP.md": {
+      "sha256": "dd9dd77d8b1c923975f749eea7b3c3036c786d3f2ddeee8587f13be6209ad946",
+      "bytes": 3943,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/schemas/manifest.example.json": {
+      "sha256": "351e590f26d6351e46c3dc63ec599c321d861718a36f54f671ba6042e5b27ac9",
+      "bytes": 454,
+      "executable": false
+    },
+    "docs/README.md": {
+      "sha256": "86697897dffdd42a5e76758d68c53c7dfac65bdda819f6b87ee77c2ad7b169c9",
+      "bytes": 611,
+      "executable": false
+    },
+    "docs/architecture/overview.md": {
+      "sha256": "fa55ee716b855bf3ca4a150c663e1cbf072ded1836c70ab62e0bec6c11afa0f8",
+      "bytes": 2764,
+      "executable": false
+    },
+    "docs/architecture/protected-memory-and-sd-recovery.md": {
+      "sha256": "1dc9c52b735c7b5b239fd5f878c24bf57c0ec432aa4394054cd83ce8913a6f62",
+      "bytes": 5746,
+      "executable": false
+    },
+    "docs/developer-guide.md": {
+      "sha256": "db9a5ee7446de1ae80911adba69f197722cb24e537a412f23be08fd82e7d2d80",
+      "bytes": 2465,
+      "executable": false
+    },
+    "docs/history/20261130-two-repository-architecture-review.md": {
+      "sha256": "f1d03d5f9fd9a5fa59b831d080f08809adde6a3a1798293201b24dc19fe483c1",
+      "bytes": 23616,
+      "executable": false
+    },
+    "docs/initial-import.md": {
+      "sha256": "55fd8212d37d51e63ed0c6473e71b29dc680e1f5b845d15249080a48799b771e",
+      "bytes": 4130,
+      "executable": false
+    },
+    "docs/integration/README.md": {
+      "sha256": "d321a1aaa8dbcca4e0c03f10568f4a281812d42c6bf983c88bc87c4adeb63419",
+      "bytes": 560,
+      "executable": false
+    },
+    "docs/provenance/CODEX_UPSTREAM_ARCHITECTURE.md": {
+      "sha256": "c523c5d42fe239efdff7bdddd0ed8f3978c545cf2fd9544991be5d36458834b1",
+      "bytes": 3467,
+      "executable": false
+    },
+    "docs/provenance/CODEX_UPSTREAM_README.md": {
+      "sha256": "294685a3c3c06b0bc42f9186b17b5358e06f851be4552b9ce1da23cf80fa53bb",
+      "bytes": 2983,
+      "executable": false
+    },
+    "docs/provenance/README.md": {
+      "sha256": "ad3cae530ceb270abaf8ca16b919d58c0c496f0976fc145b4ce0e4771420f9d8",
+      "bytes": 1494,
+      "executable": false
+    },
+    "docs/provenance/codex-upstream.json": {
+      "sha256": "5e7a0c1f1906efb5bef1721137851ded8e9baad2936df7f391fd236a54ff88eb",
+      "bytes": 5123,
+      "executable": false
+    },
+    "docs/provenance/legacy-source-inventory.json": {
+      "sha256": "af500d6ca1e7a84cee1a7d55aa8756c8b3467f8c16e8b89aaa66fbd8feae2d78",
+      "bytes": 270054,
+      "executable": false
+    },
+    "docs/roadmap.md": {
+      "sha256": "87dc8f2dadcfb870e74c78b25263070a57936473d5b226b130615e3217d07144",
+      "bytes": 4780,
+      "executable": false
+    },
+    "docs/validation/initial-import.md": {
+      "sha256": "1ca73ff452a5bcf54db0ead3feb1744886d815ea69de5e3bddabc1dabf0ccec0",
+      "bytes": 1642,
+      "executable": false
+    },
+    "doctrine/core/000_IMMUTABLE_SAFETY.md": {
+      "sha256": "7112157eb2ee874d3be65f1dcfbd496bc524a6bdd7d37550e5988472ebcceae2",
+      "bytes": 441,
+      "executable": false
+    },
+    "doctrine/development/020_DEVELOPMENT_DOCTRINE.md": {
+      "sha256": "d7c40a6159677563e98933b82e2f119313579b93718ba2dfff4eae60a2b535da",
+      "bytes": 479,
+      "executable": false
+    },
+    "doctrine/global/010_WORKING_DOCTRINE.md": {
+      "sha256": "ba8926c6a789386a8e14e17b0a2492c874e977b709ae7475e52c0460ef4fccd4",
+      "bytes": 445,
+      "executable": false
+    },
+    "doctrine/global/011_BENCHMARK_DOCTRINE.md": {
+      "sha256": "79b4adf088c2ca1329c9153d39c9ef528738fef02f2fdfa9a6ef6f4e5fd1f9c8",
+      "bytes": 2068,
+      "executable": false
+    },
+    "doctrine/global/012_NEXT_ACTIONS_DOCTRINE.md": {
+      "sha256": "075a758f348b2bdc0d0b624d23771619ab09b52d5dab7561f5df7a5b58743e03",
+      "bytes": 1583,
+      "executable": false
+    },
+    "doctrine/project/README.md": {
+      "sha256": "83845c6a443d1bf1d153df44e5023816b2ae238fedba702c20937a2850b903ab",
+      "bytes": 366,
+      "executable": false
+    },
+    "doctrine/project/extensions/20261130_STUFAS_INITIAL_IMPORT.md": {
+      "sha256": "6a7ca2df558fe172a14a3d812572cab195f7f2da7dadcf360359f1fb13dd0d34",
+      "bytes": 1886,
+      "executable": false
+    },
+    "doctrine/project/extensions/README.md": {
+      "sha256": "288d44e613b7a6c340658c9406220b76c4bb930221ca6ce2ec689e5085cfc7bc",
+      "bytes": 685,
+      "executable": false
+    },
+    "examples/candidate-policy.example.json": {
+      "sha256": "2afcb6aa06cbbb0b4dfdd0595794984128dedd7f496d5bc6392e844ba4363f10",
+      "bytes": 707,
+      "executable": false
+    },
+    "knowledge/audit/stufas/PROVENANCE_20261130223800.md": {
+      "sha256": "7b20c4364a9103646abfeea5a80d3999b70c5e6643c9dc618fad12d73718b604",
+      "bytes": 1222,
+      "executable": false
+    },
+    "knowledge/checkpoints/stufas/STF_00_I_20261130223800.md": {
+      "sha256": "7f362d511efea3d6b948733610b3132ce38bc3c0acd3d7d071b60b38af57d05e",
+      "bytes": 932,
+      "executable": false
+    },
+    "knowledge/contexts/stufas/HISTORICAL_REVIEW_20261130223800.md": {
+      "sha256": "ca51e5d801189a2529539eee201a039ed92f17c2d2b1b9a4fabe86cb0a9db286",
+      "bytes": 23983,
+      "executable": false
+    },
+    "knowledge/contexts/stufas/IDENTITY_20261130223800.md": {
+      "sha256": "ce97a33517c1241abe935042cb72d23b9fbf756b46475b7dbfd22638f01bf143",
+      "bytes": 3735,
+      "executable": false
+    },
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261130223800.md": {
+      "sha256": "c16b8e5d7bb144b4e9cae063a35bb74563bfd7caf168bb2900ac264018ddd032",
+      "bytes": 6065,
+      "executable": false
+    },
+    "knowledge/decisions/stufas/INITIAL_IMPORT_DECISIONS_20261130223800.md": {
+      "sha256": "b39fc48d3b004234dde41b8bca029317b96a542c150406c6387777a9318c2f22",
+      "bytes": 1260,
+      "executable": false
+    },
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261130223800.md": {
+      "sha256": "877168cb3344e2afeb37ffbc54bb9a31dedf6686bc25e6cd6b938f702658713d",
+      "bytes": 829,
+      "executable": false
+    },
+    "knowledge/memories/stufas/AUTHOR_DESIGN_INTENT_20261130223800.md": {
+      "sha256": "bc7d3279ff46b2c6ecffdb8b767aee2c1902f89ed843e335448b7317ad635e52",
+      "bytes": 6221,
+      "executable": false
+    },
+    "knowledge/requirements/stufas/PROTECTED_MEMORY_SD_RECOVERY_20261130223800.md": {
+      "sha256": "56e0c657436a02890a2b2d5199a761c488577be8819185f394d85ba47a277697",
+      "bytes": 6139,
+      "executable": false
+    },
+    "knowledge/requirements/stufas/REPOSITORY_REQUIREMENTS_20261130223800.md": {
+      "sha256": "e0d88c957c68f9e7fda595eff1f9d7df08bc837b3d1a3c90f5c13a65ad0ded77",
+      "bytes": 2966,
+      "executable": false
+    },
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261130223800.md": {
+      "sha256": "dad35d5ef640b360e968b8d779dc816730935cd36e9297adecaa80e7f0cf5f3d",
+      "bytes": 5140,
+      "executable": false
+    },
+    "knowledge/sessions/stufas/SESSION_INITIAL_IMPORT_20261130223800.md": {
+      "sha256": "3e0bbab6daf536b053351b55de05d38ec044870cd4a5cb319ddc9bd8e10b8aac",
+      "bytes": 874,
+      "executable": false
+    },
+    "legacy/.cproject": {
+      "sha256": "3e5d278236f397717573b47200dda1bbada5c11b82f40cb43dfef0ea0a10c83f",
+      "bytes": 43448,
+      "executable": false
+    },
+    "legacy/.frama-c/frama_c_journal.ml": {
+      "sha256": "c16cd8cda0b6fc08c1efe8f984cac2bc55cb7fa63ca7977650eba9675a60d28b",
+      "bytes": 861,
+      "executable": false
+    },
+    "legacy/.gitignore": {
+      "sha256": "f10ec3ffef16a8dace9b58801e0da28819c98af4c8933410d7e7cacc952f9e9b",
+      "bytes": 6,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/emulator/Adafruit Unified Sensor_ID31/.library.json": {
+      "sha256": "8a549a081074c674f69cb8576770cf93171bac1e934011aea3348847a0243672",
+      "bytes": 1076,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/.github/ISSUE_TEMPLATE.md": {
+      "sha256": "60387287586189ad227cf94cea78ae09939007ad7cb01572b8ebcd148cb86aee",
+      "bytes": 2624,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/.github/PULL_REQUEST_TEMPLATE.md": {
+      "sha256": "750454b578623fc9db1fb59060c702a1eb1fe0bc9b12153d79b9dd48dd530596",
+      "bytes": 1415,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/.gitignore": {
+      "sha256": "b18f3453bba95833b579804925e175fe08e814515a947a9de23146f89f76871b",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/.library.json": {
+      "sha256": "682c51e7437206ffc0063c01ac85062afa7cb08f1b3ddaf0edb6b9f90dc9b8f1",
+      "bytes": 1129,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/.travis.yml": {
+      "sha256": "1c2aa16f939c9d29bf971f34407011a7f9066ef043025aeb9bc1abeeac4a98c8",
+      "bytes": 697,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/Adafruit_BME280.cpp": {
+      "sha256": "618df145ca9de67a7845e2bea6191c2fe9dba07e046039051ea071c26dfe8952",
+      "bytes": 17553,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/Adafruit_BME280.h": {
+      "sha256": "38b5011350b2cd0c222516045f97219e142e460a953a6c90483541962692c2c0",
+      "bytes": 10199,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/LICENSE": {
+      "sha256": "13674a96d196c176979b16fac26c1740da570270bf691119f67d00c699507a90",
+      "bytes": 1557,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/README.md": {
+      "sha256": "81444a42a128c1a93dc1ed9160ce5b2a407ca528f39dadaa19636c5deb644984",
+      "bytes": 1540,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/assets/board.jpg": {
+      "sha256": "f393471a6824334ae4cb8f875c56dbbecfb2036001ce265e686f1f64d738041d",
+      "bytes": 441377,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/examples/advancedsettings/advancedsettings.ino": {
+      "sha256": "0370cafbd922ffe61c7426efc651240126c9f602af69382bb5f341610cbc9bb5",
+      "bytes": 5313,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/examples/bme280test/bme280test.ino": {
+      "sha256": "b6819a7404e6843bb5609311fa90ab53df53cd1b0cfd0739fe3010e8ff8734e6",
+      "bytes": 2641,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BME280 Library_ID166/library.properties": {
+      "sha256": "171c4be741a114e949d33de180602c437cca9bd51c8cd3a0c7b7d604763240d6",
+      "bytes": 333,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/.github/ISSUE_TEMPLATE.md": {
+      "sha256": "60387287586189ad227cf94cea78ae09939007ad7cb01572b8ebcd148cb86aee",
+      "bytes": 2624,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/.github/PULL_REQUEST_TEMPLATE.md": {
+      "sha256": "750454b578623fc9db1fb59060c702a1eb1fe0bc9b12153d79b9dd48dd530596",
+      "bytes": 1415,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/.gitignore": {
+      "sha256": "b18f3453bba95833b579804925e175fe08e814515a947a9de23146f89f76871b",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/.library.json": {
+      "sha256": "265199892efe0fbf2949cb4be2daeff733fed9a9b7f41caa1b75ae4a27b450e4",
+      "bytes": 1154,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/.travis.yml": {
+      "sha256": "6895db6f4469609ff2fa915e8e2a17e077195955a2cb3f97d269a44b42292c38",
+      "bytes": 786,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/Adafruit_BMP280.cpp": {
+      "sha256": "d4cf8fc443db54ea15cf25dfea3ff6300826008450b2c6b4b4165caa2340a2cb",
+      "bytes": 11791,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/Adafruit_BMP280.h": {
+      "sha256": "867e1d202c189705febd47e31dc6bdead3b9b38914b6397a7fd3b9905fe21b13",
+      "bytes": 6486,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/README.md": {
+      "sha256": "b6944a962c0164fc7b8d663df2bd3be9ee2e3112b0facd1111afd4ae73630377",
+      "bytes": 2610,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/assets/board.jpg": {
+      "sha256": "c122b99b3d8d5a0d4152049e6406c22df684a371815657006979ed28304947f2",
+      "bytes": 464067,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/examples/bmp280test/bmp280test.ino": {
+      "sha256": "bc829ff56d00617a093f50449cba1769cf74be8ca3dfe9116113534cae1f5426",
+      "bytes": 2048,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit BMP280 Library_ID528/library.properties": {
+      "sha256": "e05aea36194c9117182e53e6281ba74232ca5f6a3c9b916d998b9402e872a159",
+      "bytes": 301,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit Unified Sensor_ID31/.gitignore": {
+      "sha256": "12f50794f95e6891a4b1f3f7baee71cf5920ac8b53d1fa0b69b5004a476bbca3",
+      "bytes": 1273,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit Unified Sensor_ID31/Adafruit_Sensor.h": {
+      "sha256": "50c172f06abdacd0bc6ef657e934b4b84c25b88f1ce73d71e926f8f5f9a3ae9e",
+      "bytes": 7067,
+      "executable": true
+    },
+    "legacy/.pio/libdeps/mega/Adafruit Unified Sensor_ID31/README.md": {
+      "sha256": "313d1d395da24c26cea526ee46f996d54af6de9132ee0ec5ddf7e579cfefe19d",
+      "bytes": 10363,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Adafruit Unified Sensor_ID31/library.properties": {
+      "sha256": "6ff81ca2bf8b90fb62bd8ccde25c4f7c6552cd8e2da236e487b684be6e4b065d",
+      "bytes": 379,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/.github/ISSUE_TEMPLATE.md": {
+      "sha256": "60387287586189ad227cf94cea78ae09939007ad7cb01572b8ebcd148cb86aee",
+      "bytes": 2624,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/.github/PULL_REQUEST_TEMPLATE.md": {
+      "sha256": "750454b578623fc9db1fb59060c702a1eb1fe0bc9b12153d79b9dd48dd530596",
+      "bytes": 1415,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/.gitignore": {
+      "sha256": "b18f3453bba95833b579804925e175fe08e814515a947a9de23146f89f76871b",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/.library.json": {
+      "sha256": "b075728ae129af80e5145dfaf13b347a8fb1abadaa46dc6e1297e43794e6b0eb",
+      "bytes": 1144,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/.travis.yml": {
+      "sha256": "4d1784baad45d4454d9e40cae04201ac41a33eb2a7520e47af19d0faac89d32a",
+      "bytes": 679,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/CONTRIBUTING.md": {
+      "sha256": "b00e0676c653cd109ed21655910e530c19cfa5d348460751856ac9eb4e88b277",
+      "bytes": 1288,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/DHT.cpp": {
+      "sha256": "4199f44271eb5bb3b08dbf77a5f05a0cf3890c3f2e2cd19d9de49188662ad969",
+      "bytes": 11765,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/DHT.h": {
+      "sha256": "108535ad92d32cd4980bace6ac927d76830cde68e5fc9f65a10ba1f44ef09532",
+      "bytes": 2519,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/DHT_U.cpp": {
+      "sha256": "0eb4ea4ffcb0f82e4fa519980026fa89fd55a21f2c96eb1aef5bddc8953fa497",
+      "bytes": 6733,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/DHT_U.h": {
+      "sha256": "208ce55874d9cfcb5652397d454aa4248eed0298206f6625cf8752a8170d9746",
+      "bytes": 3078,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/README.md": {
+      "sha256": "7efb8011778b1de9510315c748ce6bc532c4ed56263fb3ff29147a291e6ace99",
+      "bytes": 4705,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/examples/DHT_Unified_Sensor/DHT_Unified_Sensor.ino": {
+      "sha256": "1ca27ca31f57cf492f5fc1bf1ea21eea1b72dc0369554ec6bbd9326e21bbce37",
+      "bytes": 3294,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/examples/DHTtester/DHTtester.ino": {
+      "sha256": "19e6973e324806b7baf9c62ab6d366e27eb1b28acc868d13d225374e4e01a89f",
+      "bytes": 2539,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/keywords.txt": {
+      "sha256": "811689e0a1ca66d0a1f3c127f28962171ff1bc920228e931f1a117a050cfc9cd",
+      "bytes": 529,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/DHT sensor library_ID19/library.properties": {
+      "sha256": "2852bf82041dc3ee2673c4e62c9743bdaeefd43d1dd93c6e851bb417ca395c00",
+      "bytes": 353,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.gitattributes": {
+      "sha256": "45a7cbb7d9942ba7ffce0b20bc8dbe2d1196533bc6e4bd245871d77fb1eedfdc",
+      "bytes": 2518,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.gitignore": {
+      "sha256": "a42a989395322797edd2649440071b38e05b11e3d25e1335c1d50a0810d55583",
+      "bytes": 3083,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.gitlab-ci.yml": {
+      "sha256": "a8b7d8759463c4fea29636ec673da0bb1c713c23d7bc85f137085d861dbc83e1",
+      "bytes": 342,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.gitmodules": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.library.json": {
+      "sha256": "3bc0073a9f51f43d2e8b4ba1428c37cb81212b1fab7785b4f05a62190e4cda19",
+      "bytes": 1188,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.vs/.gitignore": {
+      "sha256": "f4ac434e969fd85dc85bf53bc6553f72bd73bd6448486f753142db3fe0f43e2e",
+      "bytes": 13,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.vs/ProjectSettings.json": {
+      "sha256": "e10edc7ee2038b00519b3b06cb7cfc52988b87deccd161142894a1b728e41422",
+      "bytes": 42,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/.vs/VSWorkspaceState.json": {
+      "sha256": "fe99b45d2ce2d432d72098c3aac27e834116ca669f8f22edbe6503b618675460",
+      "bytes": 174,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/CMakeLists.txt": {
+      "sha256": "83fe62db52019e5def4840351214eb17521b630096a19a05347315aa9b87cd8d",
+      "bytes": 1788,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/CMakeSettings.json": {
+      "sha256": "a6ada020f6b68e2e9d9c9fe4f39322c67a45c6c3341e63a8eeed87246fbfc3d9",
+      "bytes": 465,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/Doxyfile": {
+      "sha256": "8b948afb219de152bd3637533919d5a644bf66a23f03802fcdff6b1209524b23",
+      "bytes": 104417,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/LICENSE": {
+      "sha256": "f5d8677a49bf7e19e3569e54069483a85e9c5e87439f128e4663f871547c1481",
+      "bytes": 1132,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/README.md": {
+      "sha256": "422573ec8ea6298e583e5f2e9c2df9fe18fa97c4dd35503e89fe04cc31725cd2",
+      "bytes": 3627,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/conanfile.py": {
+      "sha256": "4bcc00ac58762691790c7464343d436dcacdae7d59845c40705489ca100ec3ac",
+      "bytes": 1238,
+      "executable": true
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl.ico": {
+      "sha256": "5a4107d16aa19bf058d777b321753510195855bb3eafc8e6c97a990e9ab0fe1b",
+      "bytes": 1150,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl.png": {
+      "sha256": "a75f58cdc585450d220fd6a6e4a9bff676f717d7626297faabe3de5f8e5530ca",
+      "bytes": 20267,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl.pspimage": {
+      "sha256": "a6566ad3cc42ca49f9ae9c5fd261bd0620a942092db0b603e4e78f789ba6fbd4",
+      "bytes": 11544,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl.xar": {
+      "sha256": "3dbd2ffe4aa1b4a33ae42eb37855039a1b605c67e97188da4a3017acac1fee4a",
+      "bytes": 28896,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl16.png": {
+      "sha256": "09d7d537e18c06225bb71b1604477f1c43af3ae7ef60cc4513ee448a9dfb7be4",
+      "bytes": 15993,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl32.png": {
+      "sha256": "a0ab1b5ac54b50b2c7c3498ece5a6aa71e730a579e555f83dc9a40acae7edf14",
+      "bytes": 19081,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/etl48.png": {
+      "sha256": "61a57683c0239e5ecaf8d8fc8d072fba95900156e2beabb8fa0b1bbacfb373f5",
+      "bytes": 24217,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/ArmTimerCallbacks.uvoptx": {
+      "sha256": "1f4ae3dfa321c5ebd05edee53e9599d9c04e54f919f6ed4badb012d5c6087e04",
+      "bytes": 8044,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/ArmTimerCallbacks.uvprojx": {
+      "sha256": "7007c65ec78ab6a0678bf7f4fe49f3faadf3172f4f01210000bc4430e9dc6481",
+      "bytes": 17799,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/RTE/Device/STM32F401RETx/startup_stm32f401xe.s": {
+      "sha256": "6d45d1be43ba8def2bae8cc65bd3e01124248ac47fdd93b8d45083e8f77362ac",
+      "bytes": 25999,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/RTE/Device/STM32F401RETx/system_stm32f4xx.c": {
+      "sha256": "f1941844accc423847b19906509cc5f573aafe3b5bce42610ef1f360f0e7dd79",
+      "bytes": 27470,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/etl_profile.h": {
+      "sha256": "6f43ca146e64a70b0bed74e91bbd56f1cd37f52795151c32078bb9196105bc29",
+      "bytes": 587,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/main.cpp": {
+      "sha256": "b54163302b1c226399be391a7f29ca709786ce49e7aa982a1617b4949e05dfbe",
+      "bytes": 4671,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/Blink/Blink1/__vm/.gitignore": {
+      "sha256": "00bfc0e29518405be8edb5a3b54beacfe66d22a9cd8c9018646a482ebd991085",
+      "bytes": 25,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/BlinkList/BlinkList.ino": {
+      "sha256": "b8371d28dcaf9dd36f8547c78aabcad2bf15650d68f22820f866deb11d763f96",
+      "bytes": 1500,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/BlinkList.sln": {
+      "sha256": "98beee5fabe5cb31e42320b9297acd453ee2e1a5a763132e5f8072ec94fbf8a4",
+      "bytes": 923,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/BlinkList.vcxproj": {
+      "sha256": "95e48afe8be154bb2b7ee00fcd5db727f8517c54fbcae3a172bf48e9a92ec3e8",
+      "bytes": 23703,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/BlinkList.vcxproj.filters": {
+      "sha256": "ff7da4ce6098a63265ab13c1dc56148882a9a568815561cb3ea69075b4fe4223",
+      "bytes": 1132,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/__vm/.gitignore": {
+      "sha256": "5134beb0bb7fe93a2bb9d5bca47b3c13794102fea0e8bdbd21e6afa1c1fc04fd",
+      "bytes": 14,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/BlinkList/__vm/.gitignore": {
+      "sha256": "874545edfb71e904853391a0de4b3bb5ba63308c870572cb53920babee85ebad",
+      "bytes": 11,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/Debounce/Debounce.ino": {
+      "sha256": "94065fbf3b9f0af8e59b907a00fb78e85ff6ffe4e1bd4bf73310a81646d71c74",
+      "bytes": 1542,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/Debounce/Debounce.sln": {
+      "sha256": "ebfadcbf39f27dc8b5a6ca035f0362d96d01aea00272065906a10970b91b1470",
+      "bytes": 1269,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/Debounce/Debounce.vcxproj": {
+      "sha256": "3868da04011f3fd052ec02fdba0bc765fd3fd1d5f6a74bcb43091df9ea7ed548",
+      "bytes": 8843,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/Debounce/Debounce.vcxproj.filters": {
+      "sha256": "80fabbd2c7258837caff3e82662e0636280dea88ce3cfeb71ff7057a73747f46",
+      "bytes": 1018,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/FunctionInterruptSimulation.cpp": {
+      "sha256": "bc53d1f45d58bdd36d1d873530f18a8ff714520453d361fc8943cf3b980bd49f",
+      "bytes": 3723,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/etl_profile.h": {
+      "sha256": "580bb01420abf96ecf05fa7d93fec06791d29b9d9a1827152213b49f8d66690e",
+      "bytes": 1702,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/vs2017/FunctionInterruptSimulation.sln": {
+      "sha256": "98dcaf4d609c54a92d5f126fd66ac60b7dcbd5672d8c23e460cccee31fa5a9e2",
+      "bytes": 1434,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/vs2017/FunctionInterruptSimulation.vcxproj": {
+      "sha256": "aa7577191ef55fdc9fb6869cfd39c0e9aa57353134b7a95ec4c0e99160c26ede",
+      "bytes": 7581,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/vs2017/FunctionInterruptSimulation.vcxproj.filters": {
+      "sha256": "e57d32a9be4a31b16648b60f17e5a781fe02340b59aec19cf038ed7553b07826",
+      "bytes": 1086,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation-Delegates/FunctionInterruptSimulation.cpp": {
+      "sha256": "c20a4ddb013194458dd310876407250e6fdd73287ce5bbef262052aad84863f7",
+      "bytes": 3868,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation-Delegates/etl_profile.h": {
+      "sha256": "580bb01420abf96ecf05fa7d93fec06791d29b9d9a1827152213b49f8d66690e",
+      "bytes": 1702,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation-Delegates/vs2017/.vs/FunctionInterruptSimulation/v15/.gitignore": {
+      "sha256": "fd45da0d161eda140e3d5b2b61f36d795c433dd4b6d13194a9ef4dec23ff09ca",
+      "bytes": 12,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation-Delegates/vs2017/.vs/FunctionInterruptSimulation-Delegates/v15/.gitignore": {
+      "sha256": "fd45da0d161eda140e3d5b2b61f36d795c433dd4b6d13194a9ef4dec23ff09ca",
+      "bytes": 12,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation-Delegates/vs2017/FunctionInterruptSimulation-Delegates.sln": {
+      "sha256": "bdfc3647dd05b9f43d2e205fad8e9fa12cf39cc457e1ecf9c8be640a34056d76",
+      "bytes": 1454,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/FunctionInterruptSimulation-Delegates/vs2017/FunctionInterruptSimulation-Delegates.vcxproj": {
+      "sha256": "aa7577191ef55fdc9fb6869cfd39c0e9aa57353134b7a95ec4c0e99160c26ede",
+      "bytes": 7581,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/QueuedMessageRouter/QueuedMessageRouter.cpp": {
+      "sha256": "043da026bf0472c947e7f05183587bbfbb80e9f4b069e4f6a74e1066d8e97599",
+      "bytes": 4118,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/.vs/QueuedMessageRouter.sqlite": {
+      "sha256": "ed0a4c490dfcd96911b6cbe3fc700fc8e98f9e8b13ee3931b5206d6bd00d7e74",
+      "bytes": 278528,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/QueuedMessageRouter.sln": {
+      "sha256": "a21c676950bd273466310b24357d4c32d9d30fcb00a2539ceab2c382bc3b9acd",
+      "bytes": 1418,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/QueuedMessageRouter.vcxproj": {
+      "sha256": "80bb3fd51e6c7e61515c2227731cbd69bec4e7dae1d01fe5bbcded5410ead7d0",
+      "bytes": 7587,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/QueuedMessageRouter.vcxproj.filters": {
+      "sha256": "405f464c2cfb4393445348dbd2f06b91e18477cd040d035c70dade3b04641ac7",
+      "bytes": 1075,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/etl_profile.h": {
+      "sha256": "580bb01420abf96ecf05fa7d93fec06791d29b9d9a1827152213b49f8d66690e",
+      "bytes": 1702,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/platformio/.gitignore": {
+      "sha256": "165911fb383464580318c035fdced09767b0ed8d8937721db50a2fa6ee255634",
+      "bytes": 123,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/platformio/.vscode/extensions.json": {
+      "sha256": "5ebd37ce2ec491be9753be5b47e82978e3eda596bfd3ade7ad6613e5470a41aa",
+      "bytes": 171,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/platformio/README.md": {
+      "sha256": "a32bc6ca6007705cc116f28f2d7850ed38402062101cf6672f2038374f1b393b",
+      "bytes": 583,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/platformio/include/etl_profile.h": {
+      "sha256": "5a237d53ade78a031ef81daa7909a63cf17d75f52d51b4f03e85f8bb2d55fcb7",
+      "bytes": 38,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/platformio/platformio.ini": {
+      "sha256": "8bc473991e0d0d89f5a1d0b8a9dfa7f12e902fb09f5771fb57fe3a4525a78739",
+      "bytes": 956,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/examples/platformio/src/main.cpp": {
+      "sha256": "7e02bcd3a0487e690da5923d51373d8eae80cb2deb1634542406c346c480c27f",
+      "bytes": 2927,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/favicon.ico": {
+      "sha256": "cccf550c60087462562fe0c810dd5b213d6527932274ea7ee11c3eac2ac97e07",
+      "bytes": 1150,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/.vscode/settings.json": {
+      "sha256": "7a9973cae1af9eee33431a5cd0c94e3423d5db9051d4c80cb3692ac7a55ec276",
+      "bytes": 857,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/absolute.h": {
+      "sha256": "a1331ca266a985659f600418c386ba514c1edf6f8767390c5769362ccdd83212",
+      "bytes": 2106,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/algorithm.h": {
+      "sha256": "561be759635cbd00e6027c6838a51bab562ee88fe90e4a476b6343f733bcc494",
+      "bytes": 46863,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/alignment.h": {
+      "sha256": "1c95d4a206b2f0d4001c074e70038aeeef935a25a4139e98321d7c5688c69268",
+      "bytes": 7485,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/array.h": {
+      "sha256": "cced1cb977d52b290b2ab5fe5b20201f7fa7b6257ca09ab42d7a9d99ca77ec10",
+      "bytes": 26153,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/array_view.h": {
+      "sha256": "33cea3c5dbbd464aa6573356727413c4f9d834406cd73642cc9b26b5a2849493",
+      "bytes": 18974,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/array_wrapper.h": {
+      "sha256": "6d3c998a3c91c79aded557ac8406a90ca0aed298b3797e86d11797239219b5b2",
+      "bytes": 16252,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/atomic/atomic_arm.h": {
+      "sha256": "453e59492b98d2e76d6b56702311d8c3435cc17bdbfc33e19de57d1be2024278",
+      "bytes": 1421,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/atomic/atomic_gcc_sync.h": {
+      "sha256": "e9bb7f0fff69c63850db5eda381ca037052153c23c49e7e21ed70d5408ba9fc1",
+      "bytes": 19294,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/atomic/atomic_llvm_sync.h": {
+      "sha256": "ae2dbd3e33ada1a05dee06cc7a2307d343cc3ba2ff83ff6c9ae0a08907872c05",
+      "bytes": 19863,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/atomic/atomic_std.h": {
+      "sha256": "e3166e83336cbd2a43f1bc8b587c7e1b39daed82727ba9f136932c418bbebaa8",
+      "bytes": 15695,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/atomic.h": {
+      "sha256": "c3135d7e9b994547bd5d1c274dbb4b9c956c49c81b5169821afdf22f201bf4f6",
+      "bytes": 1843,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/basic_format_spec.h": {
+      "sha256": "e940c89615a6a28a0d53367f3f7664b06194eb6d3f44aad665dfea00f42346c0",
+      "bytes": 8667,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/basic_string.h": {
+      "sha256": "4ea20b4bdd4756bba18d8bf2c5a408a3112a04509f6b59ef3aa6fae352b1f87e",
+      "bytes": 80002,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/binary.h": {
+      "sha256": "ba2db2c9116c0f7c510b25467f16e871edb590795d3703946253d1b3633f01b7",
+      "bytes": 43986,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/bit_stream.h": {
+      "sha256": "287dbd1d0ede22d5d6ecb6a58d1b208cc6690e8247aa96fdf190a816c91874a2",
+      "bytes": 17505,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/bitset.h": {
+      "sha256": "2a584c33b7b9eefcda9f205adbb84fa81833c9f3ec791329054567f2f7754df7",
+      "bytes": 33475,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/bloom_filter.h": {
+      "sha256": "2c98c16643e0d1f37d98cfb21f268f9ff316b86cb8f7b605dd96d1670598e689",
+      "bytes": 6220,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/callback.h": {
+      "sha256": "08a3991988d6aff55b95f80fa1128b07e3d7a64c889e0de91de644c71357f13f",
+      "bytes": 2520,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/callback_service.h": {
+      "sha256": "d35c5762275005741ef03ccc565d9c8ce2817c5bc979ca5c46e8f2a9fdea16fb",
+      "bytes": 5858,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/callback_timer.h": {
+      "sha256": "82f81aef40a423e14961db120223d8a7510d78e6115dfbbd0472f757f37412bc",
+      "bytes": 22344,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/char_traits.h": {
+      "sha256": "a80e6c23d0c2f448f8735eed1f5eb02aafc2f303f0a8d3cf443456130f6b020b",
+      "bytes": 7162,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/checksum.h": {
+      "sha256": "7cb2f8bc663d4de4e48efe51647a119165317afdaf114c301b42604f8c0872ac",
+      "bytes": 7480,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/combinations.h": {
+      "sha256": "5fd96545417421981d73d9af4430f7da98811e859b5a60c23a413076d8a1e9fc",
+      "bytes": 2002,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/compare.h": {
+      "sha256": "d6fadd0c4ea31ef36acf8677028852de4450a55f3d665228c78c5445841f8708",
+      "bytes": 2704,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/constant.h": {
+      "sha256": "600832e14acb7cd0778d7f746fe57e3c1cf15a1441357eed1d8f3e82b02391ec",
+      "bytes": 1867,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/container.h": {
+      "sha256": "0b96114e3e892ad711d5def6cb2f3a47f9ae554c5a770feb124ccb6f00713e84",
+      "bytes": 11750,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc16.h": {
+      "sha256": "fd1035ea4037695811fc2874ea1594e457b8aaab012b91c081154c7078f8bd50",
+      "bytes": 5338,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc16_ccitt.h": {
+      "sha256": "d775af9dfe0aeffbc7ac886bc98321c305e1ac0eddaa5a0df5b2123847cbe4a5",
+      "bytes": 5433,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc16_kermit.h": {
+      "sha256": "f3fc1498942efbe58d6c2e8e92ee87ad604dce7b21b613a482e5f08a0c6c2d3e",
+      "bytes": 5434,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc16_modbus.h": {
+      "sha256": "bfdcd6e0221f4474b11795332460bf6c40e0cf547cd3f984205b83e641aa6220",
+      "bytes": 5572,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc32.h": {
+      "sha256": "22afba331f3d2450a75c53a4dcd8c7b2c61b220af197570fe2b6a38babc13639",
+      "bytes": 6520,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc32_c.h": {
+      "sha256": "d5fcf67bec44959c32fc0dea5b37f8e8def0b4f651f232d25984f008e31ef07b",
+      "bytes": 6817,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc64_ecma.h": {
+      "sha256": "826463497bf2150568235f8a216288aaece441a235f751121262b60d0cad8fc7",
+      "bytes": 8883,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/crc8_ccitt.h": {
+      "sha256": "e8e8372628ba168b964dbb2fb43502f128e28af8bbed3346743405e925bd57ff",
+      "bytes": 4892,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/cstring.h": {
+      "sha256": "4099d5a597cda8e164e9bcc1a8b8a61f808348f236237f015654968a7d208403",
+      "bytes": 9250,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/cumulative_moving_average.h": {
+      "sha256": "a24bdc701ba891f9b0c0a94c18f2050fbed3f2ef99220a4f8864effa0af2c091",
+      "bytes": 11885,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/cyclic_value.h": {
+      "sha256": "263ff08619322668f66c47823daa950920e87f40d7f5e2e3d4ec2f1392829c29",
+      "bytes": 17581,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/debounce.h": {
+      "sha256": "8f26b942d40b29afc27621f2f63ef926bdfca8781f2c273802f120f7138a260d",
+      "bytes": 18486,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/debug_count.h": {
+      "sha256": "7dad9607fa6674ef8e69b0d95fc6846986061347238f7a3f62a598d5f40a98f1",
+      "bytes": 3307,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/delegate.h": {
+      "sha256": "137356f111eef2b2dce84dca2ac3de6c13b9ca9fdf1f674c20d5d37cde382916",
+      "bytes": 15076,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/delegate_service.h": {
+      "sha256": "4092c217a494935d041446b7b5a67f0e95bdd167734e134961554589e3f5322f",
+      "bytes": 5841,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/deprecated/factory.h": {
+      "sha256": "a84c5fa3ddbdebf108de91df995f58936b03223f1556de23e2695e43463a9e4f",
+      "bytes": 16936,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/deque.h": {
+      "sha256": "aa6c345eae831500e81252562299e5541c2c91383db553b01dc07a4903b55209",
+      "bytes": 78600,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/doxygen.h": {
+      "sha256": "76e3ba836ed382a894b07e50056cfaf5a4d090e272b160f9882456ea39f9e9ad",
+      "bytes": 1821,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/endianness.h": {
+      "sha256": "bc9583cf9e75f5c9944d9dc17d9023105b34dd35c28ac5927c3a573f2f3936d6",
+      "bytes": 4795,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/enum_type.h": {
+      "sha256": "eab61ead81d37e3b334febd1a13a6b3606cd439c0b17828c64d231de1a25869b",
+      "bytes": 4718,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/error_handler.h": {
+      "sha256": "d28f0e51b2926557f708f8f06e63ca2413689da74c2952f0cb383cc1cc6c167c",
+      "bytes": 7345,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/exception.h": {
+      "sha256": "3e282afac1ca6d2c26baeb183e8435c7f9029be62e98daf653cc1113aa4c812d",
+      "bytes": 3854,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/experimental/atomic.h": {
+      "sha256": "29d2b136b309570c8a3f71f1e93d5c90cc45f69d0666b84cbb50b3f5bb1ce0b0",
+      "bytes": 1949,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/factorial.h": {
+      "sha256": "563aca6a0439e019c24e86ce996afa363d25d9a1247a45cc13de68c2a2bc43fb",
+      "bytes": 2249,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/fibonacci.h": {
+      "sha256": "7c9d58394b11ce8537a1393b4279222cbda87c9230a8336f6290b2c7aaa6ffd8",
+      "bytes": 2544,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/file_error_numbers.txt": {
+      "sha256": "a9a79f16b20b77cb8b2511d44e5a0144ca81d65e8eff0f9f2fd82e4a665cb026",
+      "bytes": 810,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/fixed_iterator.h": {
+      "sha256": "1770ccf24ca49609a995a12672946fba1cb2214497cb31aac972f18053868aa0",
+      "bytes": 10062,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/flat_map.h": {
+      "sha256": "ee883558a9f63348ff8f59c09a7f6fcb868200cc5b7c2d265fd6e86ea350d821",
+      "bytes": 32046,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/flat_multimap.h": {
+      "sha256": "d803c179d6586c111e53f2d916a9108a0a49f52a6affdb5d4b0818ecabb6da08",
+      "bytes": 30111,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/flat_multiset.h": {
+      "sha256": "2065e00501498310d1ce5de3d871098b82517121bc347ce18a98976026b648fa",
+      "bytes": 28087,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/flat_set.h": {
+      "sha256": "f0303f3289bf41dc11a52d1c043a1e7ff950097a02cd570ff8dcc203ce175b46",
+      "bytes": 29391,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/fnv_1.h": {
+      "sha256": "586da76ca3c0bbb385d13dc006f62e97f3c2d21c473e4f2af145d1438d44ba0f",
+      "bytes": 8311,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/format_spec.h": {
+      "sha256": "26e001122c3fab5a45b0fcec8def66c10ac91f5544ada8f65530724030d4dbf3",
+      "bytes": 1577,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/forward_list.h": {
+      "sha256": "0abb07f6fa6a56615e0d015c7c7de85158ed577d5c425abfabe6a0b581abb07d",
+      "bytes": 64034,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/frame_check_sequence.h": {
+      "sha256": "0fc99616af3de115a314323f14d594d8ccaf54b8631e6a6c07dfe30ff96ade9b",
+      "bytes": 4879,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/fsm.h": {
+      "sha256": "6fe6c0d0906560596db712258f213359e74a0334553115d59c1694352d63592b",
+      "bytes": 50531,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/fsm_generator.h": {
+      "sha256": "aa1b0b9ee78664541d80896d6ab8181623a517f64dd7e3f5b937e3a1e84f7d3d",
+      "bytes": 19158,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/function.h": {
+      "sha256": "781657775ab617cdddf613896e113866a093bba29526f4aa8e2023f4288fb464",
+      "bytes": 16603,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/functional.h": {
+      "sha256": "3a23e69520d82ed60e77349211677a4ca13d6032e6d07d54f609d0adef39838c",
+      "bytes": 3032,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate.bat": {
+      "sha256": "53fd0dca2be895a291e7e421096e096cc8cb30fd20cde2f36050e12424106e2f",
+      "bytes": 507,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_fsm.bat": {
+      "sha256": "9eaa27edfde56f5ad6854b2e8fb10e3c5b1612d1e031e8ea548c8c602dba5697",
+      "bytes": 62,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_largest.bat": {
+      "sha256": "a8067e2510dd1be898a93a2d3ebeadea3e7bbec46add4719ae29468ef015f39e",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_message_router.bat": {
+      "sha256": "1be5f9d8ede0090169f7e4b0ae4130292a241502205ea7c40635670389f3cbf1",
+      "bytes": 84,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_smallest.bat": {
+      "sha256": "d07735e4b742df18bca32e2c80950155d5a83d3829f69f4ee06fa3436d45922e",
+      "bytes": 69,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_type_lookup.bat": {
+      "sha256": "e7c3248eb437c4a62c88b0d0ddf24ad68e10fa15374fa4065242d22393c8f8a7",
+      "bytes": 75,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_type_select.bat": {
+      "sha256": "767dd59d1bcf495418bfaa11574adbc2fbe5c8dda2e21aab4da7212f002fcfbc",
+      "bytes": 75,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_type_traits.bat": {
+      "sha256": "dac5c08b9d69a315e950e416a6a6698c7b64ee23bd57ecdea08e7994dc727846",
+      "bytes": 76,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/generate_variant_pool.bat": {
+      "sha256": "a87c0d9574bb4ff226032a8e269e2fa328d6d4e22feb8dc57f03842ce0881ffa",
+      "bytes": 77,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/hash.h": {
+      "sha256": "a9872e8737b7a94cc2225bfd1d126f08b15e4821a11b92593f40fed190d0d994",
+      "bytes": 12453,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/icache.h": {
+      "sha256": "0eecfdfc1f926eeb7cc197c1ba2242ac47a9a0792333f79a7e8ddafe737811ef",
+      "bytes": 4517,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/ihash.h": {
+      "sha256": "b017476ebbfc72d8734791311a7fab8acdf42aec93795f360b345094d19164e1",
+      "bytes": 2609,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/indirect_vector.h": {
+      "sha256": "0263da0e3a8aa0a557900c553b7f28d8498ed19ca42216e71a248d17f6c00466",
+      "bytes": 57480,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/instance_count.h": {
+      "sha256": "45bd6d1a647857f01dbf6d21dd07495eb7e0c62b9ee847a12f9e535171395248",
+      "bytes": 3481,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/integral_limits.h": {
+      "sha256": "5da01f6d2acf4a1a4823cfb266b68c9f73935229f43a08f16fd7dbbf5cd87f40",
+      "bytes": 8160,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/intrusive_forward_list.h": {
+      "sha256": "9b24906d8b4825e457a3d0b8dbab5aa72dd74c100510f7e20554eea21df8eaac",
+      "bytes": 34011,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/intrusive_links.h": {
+      "sha256": "00baabd0d0366bd34200abe2dad787a75ff1d722faba73a20a65e20b1546dd58",
+      "bytes": 19794,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/intrusive_list.h": {
+      "sha256": "bb8923abf39febe12c640975bb7d4d628bc3e42e2c3710b60f581d2e9856c7b5",
+      "bytes": 34886,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/intrusive_queue.h": {
+      "sha256": "3672585d1eab013cc0ecef45904bd09e7d451bdcb61cf596e50a67b64e3fb9fb",
+      "bytes": 9508,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/intrusive_stack.h": {
+      "sha256": "e869de3e2be916a342d5f842c5f027970e88a444cd62b1bdad4b940a9e59dfd0",
+      "bytes": 8867,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/io_port.h": {
+      "sha256": "3898cbcfcb0c113dc2c979921b99f53a1b27f3e92515235012fd2e31a5fa0b13",
+      "bytes": 16335,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/iterator.h": {
+      "sha256": "898c2fb7d32a9b753a852acf6c891ee979c4c184978e388667fcd478e9ee1c27",
+      "bytes": 4555,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/jenkins.h": {
+      "sha256": "cdbd6ddb301e37a1fb0e8d37ce14517c6f007cd6fd683a2be22c012532e8681c",
+      "bytes": 3484,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/largest.h": {
+      "sha256": "469c707db9fc2540e3fd3fcdfe5490958cadacd58418e6f676a3ee0a7eaa938e",
+      "bytes": 13971,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/largest_generator.h": {
+      "sha256": "bd89db2ce5e9fc974ae3fcc8eca6ce373368a9aaafe24e612f67b994de422d87",
+      "bytes": 15779,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/list.h": {
+      "sha256": "0b07d47bec788ab77174b89f272f9539d2e9c8ba379befc841a860695af9219b",
+      "bytes": 75257,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/log.h": {
+      "sha256": "005f0ca78e85ad435ef92e14a4c190feb6d2ec94e95437bdeb8303ffde218d83",
+      "bytes": 3644,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/macros.h": {
+      "sha256": "71769921accd72c5a63e52fd3b9c8b8c74498ec1b8cd5aba693f68cf8e5d5268",
+      "bytes": 1716,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/map.h": {
+      "sha256": "3b41ed81ecee1cd058ac9699f436fa5b9292a1ff8cb3075806e7571d9d75046a",
+      "bytes": 76809,
+      "executable": true
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/math_constants.h": {
+      "sha256": "3682017efc3d475032b59ccd188a62bb27b08df8eba060c8d562b09e0a551f42",
+      "bytes": 2006,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/memory.h": {
+      "sha256": "bf25a4f971803efc86c025303a1f52ec8bc39926c04dca2f3f7c1c57e51114db",
+      "bytes": 42076,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/memory_model.h": {
+      "sha256": "4cb46b0a95260c1749a066f71c5583eb6bab0ce6041625530a36d510d8559c08",
+      "bytes": 2285,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/message.h": {
+      "sha256": "3152875cf9d9204a31779e263571497bfe0cefd164ace61307c0e6c34b1db164",
+      "bytes": 2898,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/message_bus.h": {
+      "sha256": "3164a9050b7836d329c3b17440bb8d4da8e14ba8ca2c1bd37bf4dc6c5ec9609b",
+      "bytes": 12189,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/message_router.h": {
+      "sha256": "f2c77f03f582b3640e9eb7c1abea072fefa715393e974f9da113f64d93d480fe",
+      "bytes": 110591,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/message_router_generator.h": {
+      "sha256": "07557db2cf68cdf5857ea5a6b769da6af26c57be7c39a1092fbc9c7e9871ede8",
+      "bytes": 24771,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/message_timer.h": {
+      "sha256": "6357b2e3d17c169851040ba440c0c42c49d62f23acd6fd4481240a58cc1d8dc6",
+      "bytes": 18813,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/message_types.h": {
+      "sha256": "6d4f6b7e257ef0b85a4671241b13dfd4284a04b846559cd90ba26407d94a1515",
+      "bytes": 1678,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/multi_array.h": {
+      "sha256": "b55ca1c48af62c55449af2e7de1031d71d8d327b3078abb24c8f7f6cd98174b0",
+      "bytes": 2119,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/multimap.h": {
+      "sha256": "fd4be1ff718a739f4028f41c341ad20b7f690449a6c9c1d1d13fdf9e350e01ef",
+      "bytes": 75128,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/multiset.h": {
+      "sha256": "61c7e0fd822df456f7b3637a502af81b28ad0bc1b129ac6b2bd6de529aaa0999",
+      "bytes": 72844,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/murmur3.h": {
+      "sha256": "895dbb2205724bec5a32d40e1c0897ed65d5cf0a2e2df58b223e5653f1d15566",
+      "bytes": 7228,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/mutex/mutex_arm.h": {
+      "sha256": "fe83e312547af41d7e73c7403438072b1a2685366e280be7c0bbb568c10d2de4",
+      "bytes": 1418,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/mutex/mutex_gcc_sync.h": {
+      "sha256": "bec7df92a9d69ed787b48d96cbb45221aa257c3defa52ca762d82505ba7eccaa",
+      "bytes": 2150,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/mutex/mutex_std.h": {
+      "sha256": "9721bd044f553fa3c7810eb849e9e41661ed97cae7d6879b2112f60effa3a34f",
+      "bytes": 1977,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/mutex.h": {
+      "sha256": "c30cf9b8d084db4cd5023ced68edc560fbe03dceee9d63ecf1fd0831c8ea4ae7",
+      "bytes": 1737,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/negative.h": {
+      "sha256": "1dedd43ca519be12715695698eee91c4d65fd4f25685550d07c0c32d8d96ad46",
+      "bytes": 2104,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/null_type.h": {
+      "sha256": "5cf21acf88e077245a5f232c7c8d4dd961b75422fa40be83d681da5aef11f46f",
+      "bytes": 1619,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/nullptr.h": {
+      "sha256": "b1b0630e5ddedb5ccc1b30303ab5b3f0c6abc23aaeb1dd164ecf72f66d2e391c",
+      "bytes": 2710,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/numeric.h": {
+      "sha256": "d703429d509ff43f4b8c89922764e870d703ff47fd42aab96e89cf3f01262c33",
+      "bytes": 2140,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/observer.h": {
+      "sha256": "413cedc15bab8f362fea755f99ab94473138a253075c0b6e5eb89067c1627d84",
+      "bytes": 13079,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/optional.h": {
+      "sha256": "2c90d86cd5fb131ae0ef0beb9a4407c2113100a5b24dc4acd72d534131599dd5",
+      "bytes": 24627,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/packet.h": {
+      "sha256": "6b5864bc58d6d80ce51d98c242d59603802726f5c78bd5c2866f9965a17cc25e",
+      "bytes": 4773,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/parameter_type.h": {
+      "sha256": "9b4e22bdeba002f0ebf749246a4b890ce4573fa75e1558139060285e0eaf4b53",
+      "bytes": 1978,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/pearson.h": {
+      "sha256": "cbb2f8fa7731d2130e178031df83bea7b89f29a88041c9a809a8235f75dcb992",
+      "bytes": 6407,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/permutations.h": {
+      "sha256": "62be9a494e99d3b1943e37f77a640f32082286f53513a5a113a94833cf2f1481",
+      "bytes": 2261,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/platform.h": {
+      "sha256": "871abee0851cf535620dab721d9fea2a03f4e08a0ffedf37432a17b957e4fc14",
+      "bytes": 3603,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/pool.h": {
+      "sha256": "06b3a805ab0909f29d1f6bb80b0d42f95d09b1e07b7a2465afffff8c6c8de9a1",
+      "bytes": 29027,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/power.h": {
+      "sha256": "eacd478e7b810894ea572b83ec51c9a19a84c575c5f4d3bdabf78ff5e8bd4d65",
+      "bytes": 5505,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/priority_queue.h": {
+      "sha256": "ef68e692a91654d910568c726c32320b41d1ac5ad3e029fb2034299b36abb231",
+      "bytes": 18080,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/choose_namespace.h": {
+      "sha256": "f1b3fbee68cd0d5f2cecc31ab5d5fd68774ad33860fd8ffe1806d932ab2b6210",
+      "bytes": 1665,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/choose_pair_types.h": {
+      "sha256": "b3e23b089bdaad816fc0682d16231fe4bf7c3560066f7b1c38085f66b7ec3585",
+      "bytes": 1787,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/choose_tag_types.h": {
+      "sha256": "44779b267ab0068baac5a4f3ef39773bb435befcf4ab22783b2640db8f1f4680",
+      "bytes": 2337,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/ivectorpointer.h": {
+      "sha256": "5077267f89becc1cf8a9f190a9dd340e3b0da0cb10828f2ee175ae00b6d5e55e",
+      "bytes": 40009,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/minmax_pop.h": {
+      "sha256": "49aa1b584f50ffe7313a47ae3b35e720b86723706e5a2f8a0ba350487f655074",
+      "bytes": 1548,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/minmax_push.h": {
+      "sha256": "26d0d13547714b34bc04095db906d98390193011274d520166fdf9bd61e4b1c6",
+      "bytes": 1572,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/pvoidvector.h": {
+      "sha256": "a03af59e71bd3127995aa9d98b9d057c40f7c90a444f9101487261c1386ca3d6",
+      "bytes": 24736,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/to_string_helper.h": {
+      "sha256": "615931b0d27fcaaf35700f12b3a540b5888d11ba50ffeee7c13cc2b6beb37e1f",
+      "bytes": 19516,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/private/vector_base.h": {
+      "sha256": "a1671ac7b1c2528b115b2604a035970df87798a2dae32e1771053949daed5b5f",
+      "bytes": 5633,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/arduino_arm.h": {
+      "sha256": "7c890cbaef5250e717ecc2856ec54d3b56253091fec721542469a54d30af3624",
+      "bytes": 1865,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/armv5.h": {
+      "sha256": "daad8121654fc48150f4839a1d06716b224cfa4ebcd91600e0f8dda8741cb63a",
+      "bytes": 1918,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/armv5_no_stl.h": {
+      "sha256": "48122b7bf87c28d163f6c71f516fd398a290617b2790a9c8a29a60552915bf17",
+      "bytes": 1952,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/armv6.h": {
+      "sha256": "cc918594d4cbd417b0c7e2b4fff4cc4e7d3e89475a4b8ff42437e9dfd6f9111c",
+      "bytes": 1875,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/armv6_no_stl.h": {
+      "sha256": "14adeb376c15244adeb916270850297632a4c85daee5d0e52efcda86a266ac86",
+      "bytes": 1907,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/armv7.h": {
+      "sha256": "162e9a8b5db7101ce0d7626096f6993ec073db4c200af7396de0cd8d95a28f8b",
+      "bytes": 1875,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/armv7_no_stl.h": {
+      "sha256": "0df3d8c9880086ed673e79605956401359ba3ef28e4990b7619f3f87c2e4f76b",
+      "bytes": 1908,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/clang_generic.h": {
+      "sha256": "4ee0b188deef4a6f34f094a87c68b4b785e1cbf34694797ac9376989359b72a1",
+      "bytes": 2298,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp03.h": {
+      "sha256": "ca2098425886bbce2025109111fdc75c33184b074bbd2b1a47e2c43f0674e4ff",
+      "bytes": 1875,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp03_no_stl.h": {
+      "sha256": "c0d2bdf75a74761fefd9b59d5bd66cdbef93049eaaf54f88f62876126d55d25c",
+      "bytes": 1908,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp11.h": {
+      "sha256": "477c10aa66d4d1f681ed2646e4999502556e9e1a1a23eb243c90aa84b0b94422",
+      "bytes": 1872,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp11_no_stl.h": {
+      "sha256": "1a67521dd2701239155f7be588ff1d6246eacbf0768a01c6042dd6eb1b187295",
+      "bytes": 1905,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp14.h": {
+      "sha256": "14785028dff79cd0fc045b061e3ade46df28958fd641f732d49d6e4a9069c42b",
+      "bytes": 1872,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp14_no_stl.h": {
+      "sha256": "8fb9ab58c60a0d9a49dbb3db9d850fe3cccd4c9f08bac82c0705b85dacfad015",
+      "bytes": 1905,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp17.h": {
+      "sha256": "e7c8f25fc34bbd96971c1e736bd4bd8cfc6bbaa76d1f524032e26e24fb7da91e",
+      "bytes": 1872,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/cpp17_no_stl.h": {
+      "sha256": "4dd5c8b60e2572a85d2525922faa7b712afd42ffaaca303e0a7fa3a6933ad2ff",
+      "bytes": 1925,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/etl_profile.h": {
+      "sha256": "e95c3456963039d19104c623b5a8cad1f5896ab2998f8898e28645a438493e8d",
+      "bytes": 2363,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/gcc_generic.h": {
+      "sha256": "c44dd26b0521a1a46d19b15ba8bf0dd6c512c8885c39424b028bcbe72a8c8a9f",
+      "bytes": 2292,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/gcc_linux_x86.h": {
+      "sha256": "ad69301419328592b8c5a3f96394aa6c754cf32553ef197b87e4464363fd274e",
+      "bytes": 2293,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/gcc_windows_x86.h": {
+      "sha256": "0e06d8372210fb8f6887a26871e2d7b169460cab19c7395439ffb27543fc8508",
+      "bytes": 2299,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/msvc_x86.h": {
+      "sha256": "4fee40a3dc01d30fc9b16b0ee6459e139dce4b03e2cff71ebff24638abe20161",
+      "bytes": 2102,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/segger_gcc_stlport.h": {
+      "sha256": "3b0bf4da31c5dfaecbcf742eab3c0800f0d58414c29a23b12c2cbec2c08ec9f2",
+      "bytes": 2306,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/profiles/ticc.h": {
+      "sha256": "b2130e2d9bf2d45d7f655f9b0d821d804486b267a673f93f172180cd1abd54de",
+      "bytes": 1886,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/queue.h": {
+      "sha256": "51f5836098ce858d4c8eb63a2177185d077d27dc213d6167b1841ecce58ebf62",
+      "bytes": 21054,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/queue_mpmc_mutex.h": {
+      "sha256": "33e66de85ff580744134aaf9cd94405953af4b76ceeb1ac95f5abe4bb673c729",
+      "bytes": 18162,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/queue_spsc_atomic.h": {
+      "sha256": "07fa3e90a278664264e406071eac404d37ab44359b7943edfead2a8f379553e9",
+      "bytes": 16022,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/queue_spsc_isr.h": {
+      "sha256": "9ca5970892e97b53ef43f39aceab6ab8955287061801c0414d636f5826b18d54",
+      "bytes": 22205,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/queue_spsc_locked.h": {
+      "sha256": "d5f17656a68476d055c7d39e43c8c728aa20c1f5a11694f48d674e13aeb19678",
+      "bytes": 22178,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/radix.h": {
+      "sha256": "22aa726f02d9bf8d0812d3d5c2f02efec74fbdab206c2f56980d7385936a397b",
+      "bytes": 2024,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/random.h": {
+      "sha256": "e3c7d8088900ee027a460e68e8e74d0afac9a16036ae111f4f90d4310c88e62e",
+      "bytes": 19437,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/ratio.h": {
+      "sha256": "0961ee43e43c2750b751ab95643d8a5eae3cfffc71ff342ac01a1b001bc968a7",
+      "bytes": 3121,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/reference_flat_map.h": {
+      "sha256": "2fd7a202734689ef18b5b44eb1274054203c02f1b57e1252dbccec7e16376b35",
+      "bytes": 32888,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/reference_flat_multimap.h": {
+      "sha256": "feffdae114bd8ae3f1e2f6e4ba2f91fb1215bd578b881d3c71977d359528caac",
+      "bytes": 29794,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/reference_flat_multiset.h": {
+      "sha256": "09caaf9f0e83338b269d6a9cde653a462e2493d6de98356d5474c58e82eaa8d5",
+      "bytes": 29719,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/reference_flat_set.h": {
+      "sha256": "b806ce01edd5420e36d7b2f3d653715b0e2caf27c330d3a2b3807f427d1dfd00",
+      "bytes": 28663,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/scaled_rounding.h": {
+      "sha256": "f593cda90f7bb035c0af0bc2dbf7698b85ae83fcc5f989a7bc803b2acfa38557",
+      "bytes": 12856,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/scheduler.h": {
+      "sha256": "3043d104f46205b204523ffc877436a3787a06379f640f8502ee283f759ac606",
+      "bytes": 12057,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/set.h": {
+      "sha256": "db42b0928aace14422dec09658f853d5bdac5cb3281c0bd8a3d96335a095fcbc",
+      "bytes": 73720,
+      "executable": true
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/smallest.h": {
+      "sha256": "eb23cb845599e00a7460784999cb9972d5c68846605232d1c69be37772a9a051",
+      "bytes": 12979,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/smallest_generator.h": {
+      "sha256": "3d60089964f3e02747a12a558b2cc051fad70a4c64284fa0e097970ec894d88a",
+      "bytes": 14035,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/spsc_queue.h": {
+      "sha256": "b6e34a5100146db9fd9c81f99fc476f77069d49f3badd3919fe061d322a1c28f",
+      "bytes": 1608,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/sqrt.h": {
+      "sha256": "c62fec883a845a725b826324244f75ff2330e102fe1beb0ef35ba0f4386bf6cb",
+      "bytes": 2118,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stack.h": {
+      "sha256": "0da55edfcefeada8a373ba06bbf2d2d99f48e2313a3978fe650d62b523951694",
+      "bytes": 18787,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/state_chart.h": {
+      "sha256": "82765afb005a65d0961d0c67d2a3ecb8d9ee397d4369f80ba5f9527b03bd83da",
+      "bytes": 13601,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/static_assert.h": {
+      "sha256": "3f622a8be426ae9a09a529d30ad76504e341fa882b7b1404c9cd27e91c8f1690",
+      "bytes": 1914,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/algorithm.h": {
+      "sha256": "cb231ae37323c6510cfee85cf2ff1758fc29e959482d53dbdc3090013a928955",
+      "bytes": 1654,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/alternate/algorithm.h": {
+      "sha256": "910b7057e3a046ad27501805ceb909a2564fe4480e19d32db9750c2f6c8e28d3",
+      "bytes": 25235,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/alternate/functional.h": {
+      "sha256": "2ac1be8b954dd896776712adb7a758df6a6ad022376174c1e7607f86163bee5f",
+      "bytes": 3619,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/alternate/iterator.h": {
+      "sha256": "1b37b1ac99cb4e7f30e29c49f0cbffa5d6e0cd127c1bf6c676710944cb967e4c",
+      "bytes": 11104,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/alternate/limits.h": {
+      "sha256": "5de82ea46b1c5bd5d88f0b095a576a1cda35b9d4655ed7f224c34dab3f631bbd",
+      "bytes": 20530,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/alternate/utility.h": {
+      "sha256": "b41f1690a4825e5c178d3c2500828bd36a783d6875867d73352b7e3392799841",
+      "bytes": 4534,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/functional.h": {
+      "sha256": "3459574edaf01607cca11d0461d3489512ff0477b42ebb46a3855c7b374ae550",
+      "bytes": 330,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/iterator.h": {
+      "sha256": "68bc039027c6f3552a65e6b6f31c9f647d2053397a2bd948137b110c21212d43",
+      "bytes": 1651,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/limits.h": {
+      "sha256": "5e7c21c066a73db33f84cbd1387c69f9789f7a5bc456f3f8a3a4967c7dae4152",
+      "bytes": 1642,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/stl/utility.h": {
+      "sha256": "28c9947aa0676650de6ef7a3e87ace73610efb32a020756c432827608bff9f25",
+      "bytes": 1646,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/string_view.h": {
+      "sha256": "234bbe5c75968a68caf6f14327445cbe59a502719fa8a09439c31652a311947f",
+      "bytes": 29765,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/task.h": {
+      "sha256": "aae2455aad0a0281ecae188db434ab986f01bbab03c78896d515f8a11d0587fc",
+      "bytes": 3857,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/temp.h": {
+      "sha256": "678bd44e42edbe0126026acd2bfbc82575db68686bf3637c8e6cc4acfd633ff2",
+      "bytes": 34712,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/timer.h": {
+      "sha256": "ca9c88009bb5bc1ae6ab8a944dc305f1357a02fb6643f4f99fa7e57d4c8f907b",
+      "bytes": 2606,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/to_string.h": {
+      "sha256": "1521a0701430ea0af490574e620a3a5c16f3eed5ff607cef5be892353cf8e0a8",
+      "bytes": 2397,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/to_u16string.h": {
+      "sha256": "b8d24c76587beb570c4cf7da77f91155ac96a9a03748f4faba18622f46b09645",
+      "bytes": 2425,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/to_u32string.h": {
+      "sha256": "b833019b089e485178dd3f92a982ddd398a9ba75dc3360a47730d0fd9aa424bb",
+      "bytes": 2425,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/to_wstring.h": {
+      "sha256": "ffe4d79047bc2d71a07ec60323ac312a5e15f674634de6bb0f168807adcb9e64",
+      "bytes": 2405,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_def.h": {
+      "sha256": "d8727c187331ea4a9df7838950faf9d8658084b75318b26f8e7fd92aa2decc7b",
+      "bytes": 9277,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_lookup.h": {
+      "sha256": "98bb009576e7dfe355498718a3e56ad55813137842adeed9cf867a4cd2e68276",
+      "bytes": 10966,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_lookup_generator.h": {
+      "sha256": "198f863db72f4fb19d5e81a4510af30885c798d2bc4de6d6e293360247162fb1",
+      "bytes": 6807,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_select.h": {
+      "sha256": "c13b5e41e174a9889fcb8a7ee77615ce0c4129624dd15f88854b3ecb7df63afb",
+      "bytes": 20439,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_select_generator.h": {
+      "sha256": "7780438929272f4db5b93afd6873536b3aa7b88dc80d2d3202d833594eb1e826",
+      "bytes": 4548,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_traits.h": {
+      "sha256": "b151124407a94ea0e8445caa007cb9ba6f120cd895efa78932f43514f199c40c",
+      "bytes": 25228,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/type_traits_generator.h": {
+      "sha256": "2121430eec810b5038a8f637408a1a47242a91418f5fb8db43e764e734fe2661",
+      "bytes": 24438,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/u16format_spec.h": {
+      "sha256": "4d0e2bf4e08e7a7cfb5a447ef6e42eafa618061711343daada7e4682f896ed53",
+      "bytes": 1591,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/u16string.h": {
+      "sha256": "bb227b7ee17de13e574a9d70ee15862908054734fe3ae3bfcf9f80fee52967ec",
+      "bytes": 9370,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/u32format_spec.h": {
+      "sha256": "d9ff4d2d646420cacffb8eff44f722b7c96f9ea9cb1172fd298e84fa04635058",
+      "bytes": 1591,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/u32string.h": {
+      "sha256": "a34382e69220c8923838181eb830f7555d55cb937651a9a0c40b67862944f2a7",
+      "bytes": 9370,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/unordered_map.h": {
+      "sha256": "315cd8dfde36d65c3ef419038cc86dd6d5dbbf10cb007a47004477209bc9e8ab",
+      "bytes": 48157,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/unordered_multimap.h": {
+      "sha256": "000440537c79c8f5bcba028b1750c15edae243df5fa66ff09f9f969a0c86d8be",
+      "bytes": 45516,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/unordered_multiset.h": {
+      "sha256": "27f4699f6f679a40b4381cdf2a0f689c6c16a9e6034c8cbd5462df7c31b05ba9",
+      "bytes": 44913,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/unordered_set.h": {
+      "sha256": "cb2ba127cc670aa6d817d657965ebe60f8251741aa42ed4bf482558ed95308cc",
+      "bytes": 44019,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/user_type.h": {
+      "sha256": "ddf1f565e8cf4bca8acca405edeb7e0c6bdc048f26a831e3291d332e88064c71",
+      "bytes": 5372,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/utility.h": {
+      "sha256": "3f08e54660b680edafcb555482c6cc012c99361dfbb1a2b44b8186f24343a9c3",
+      "bytes": 2135,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/variant.h": {
+      "sha256": "10c4d6223c9fa8532dd2c685bb9a87b3fbe7edd65275a26eb2c37d1eebb50c23",
+      "bytes": 42359,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/variant_pool.h": {
+      "sha256": "8fe0f7f215f240b51e608f8a8b37fbc37276b84b96affc76a854b282bf914c8f",
+      "bytes": 12806,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/variant_pool_generator.h": {
+      "sha256": "c07138e6b801beb08b4775b2f71a28ab5254aa3442e54be532489e3ded0f9cd3",
+      "bytes": 13993,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/vector.h": {
+      "sha256": "8e22b0b32011865b8804d3f36244f009232d672943581bee08ce2e94120906d5",
+      "bytes": 61488,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/version.h": {
+      "sha256": "06440101dbd27ce128ec5eefd304984cf1d8f2b229824c7b53c5adf018a5daf5",
+      "bytes": 2235,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/visitor.h": {
+      "sha256": "2bfe7a347e9df3de8553ab792a1a47cf90371a72a5fef60796355a767fedba13",
+      "bytes": 17687,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/wformat_spec.h": {
+      "sha256": "8cf11f9b19f9889ff7e9d821e3ec2efdd15e646c8f5ccb1505c8856242f8918a",
+      "bytes": 1581,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/include/etl/wstring.h": {
+      "sha256": "3ee0ad57a9538d1aa348a9ef74e4aff9c1491f8bfd738e86533b7cdfb0d73a11",
+      "bytes": 9276,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/library.json": {
+      "sha256": "7e1b7ea910f034b630e19c61245ec74f6bf026ce4d8f7a9909fef4a4d5622be6",
+      "bytes": 471,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/library.properties": {
+      "sha256": "6aa9d157ef8f9dfcf48454a1d8c4971b903c51ab67ba517ad78644635a116985",
+      "bytes": 300,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/Class diagrams.docx": {
+      "sha256": "4e52f00dd346328a2687881f6f30ef3264526bfdce19d163cd2d29d342497a79",
+      "bytes": 26284,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/Flat map class diagram.odg": {
+      "sha256": "1bda7482d5089db289b321a800170351692d50946f289e2e6b5429ce83ba7793",
+      "bytes": 15195,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/Flat_map_class_diagram.doc": {
+      "sha256": "9478d37549ed20a2d97a886344f47686bc841d4818bd157b51a44951083701cf",
+      "bytes": 62153,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/List class diagram.odg": {
+      "sha256": "b34e6d3dabdd176d447c99397a06bc101b13c5729cef7e01468bb42aa78784cf",
+      "bytes": 17818,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/List_class_diagram.doc": {
+      "sha256": "60e9d32005a5353e90f2703861f7a1ec4d584ccbbf6534141e390fa77776fc9d",
+      "bytes": 75018,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/Release notes.txt": {
+      "sha256": "b69b563b7986c4d2c925cd0daac6502930a28015b1e22eddd542e5649809bc08",
+      "bytes": 25122,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/support/avr-stl-1.1.1.zip": {
+      "sha256": "27e069fac653f70f900993cc50804611b676745b2fd274a2e4fd63d97a69e376",
+      "bytes": 202024,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/temp/.gitignore": {
+      "sha256": "7ad6a802825e771ee356778b493f753cd1ed64dafa9c223dbac4e8aa43fc0370",
+      "bytes": 47,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/todo.txt": {
+      "sha256": "1ac07063b25fa59b6805930bc729168d54985557016493583866ef02b2abe0a6",
+      "bytes": 155,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/uml/FSM example.png": {
+      "sha256": "7dee794d7004b796633dbfca0c6221da54a2afd47be589f44c792db57c6c121a",
+      "bytes": 3455,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/uml/Framework.png": {
+      "sha256": "aab35846b262399000286456e9f5618362df8d979d7ebe92f14ab108502b0607",
+      "bytes": 4445,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/uml/MessageFramework.png": {
+      "sha256": "6d4b2708e76c291bd9b6435eef73259e2978bd3a4ad9980a3ddd174fedf5cf7d",
+      "bytes": 8529,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/uml/source/FSM example.zargo": {
+      "sha256": "7e0baeb211cc36826bea8ea5f18b885b533116fb3b83fc628e98b692d4344a3a",
+      "bytes": 6601,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/Embedded Template Library_ID930/uml/source/Message Framework.zargo": {
+      "sha256": "5d7c807330782466c89196480631a9e5d48d1a4d0562b44d7b5c31c65a06e65c",
+      "bytes": 9028,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/.library.json": {
+      "sha256": "a721affd50aa146c2e24c0beaa503303354640b6f053641d0af7f1aea2cae5d7",
+      "bytes": 985,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/Dhcp.cpp": {
+      "sha256": "ea1abffe2bcad1eab6b8de0d87f611c8faa15cf01bb92998c417955da6d71d0d",
+      "bytes": 18465,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/Dhcp.h": {
+      "sha256": "2021c32a68835e23af9ed346b76f42c268b643a3a63cc463cf13dfec2cc0da8d",
+      "bytes": 4321,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/Dns.cpp": {
+      "sha256": "0d983f76937850621a428c78bb29b1efb29a9f62f280c72dec95487909055dbd",
+      "bytes": 14162,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/Dns.h": {
+      "sha256": "c0a6856644516c1eaaea9cad4c0f718ae838d07911a958c34bc2fcd050a5bb04",
+      "bytes": 1330,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/README.md": {
+      "sha256": "8ec05ec89b4fcb5812a695fe752c058005fe55839ded50a91bd7045e7da302a3",
+      "bytes": 2955,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/README.ori": {
+      "sha256": "4d0fdbaf48cadc51324bdc164fef5408b46395a44111880e3283bf0aece6361c",
+      "bytes": 9592,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPClient.cpp": {
+      "sha256": "aa7475a6a7550e9b71c1b4f28d3504889683ae37328166ee5fe1cc2f725d8bd2",
+      "bytes": 20227,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPClient.h": {
+      "sha256": "2972741fbc5cc8bf18d2c7f07a53eba78a0133c6bd478694a63ba136a271315b",
+      "bytes": 3761,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPEthernet.cpp": {
+      "sha256": "409aae0de900f338551e1f1cfcde7a7d1f47af8bccb368eb4e311d79bd5c6ed8",
+      "bytes": 18016,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPEthernet.h": {
+      "sha256": "6507f5ed307e23225715f88464a21dfabce8c226bbb80bf1f7171ff97dc21b09",
+      "bytes": 4280,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPServer.cpp": {
+      "sha256": "5de9adfd659139fb15df1629bf3689c33d7ae6287a01065fce016a126b5868d8",
+      "bytes": 2130,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPServer.h": {
+      "sha256": "e8d49506863fa7a9addcb5d43d7246878d04b8c98823893c596e40700d100dce",
+      "bytes": 1781,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPUdp.cpp": {
+      "sha256": "d9d5f6b1f36e580b798d260b9dab62cd0ec45510961ecbba745e7af5c65ae44f",
+      "bytes": 13815,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/UIPUdp.h": {
+      "sha256": "92ea941c1286ca13bce472c89681fa4e558e83ac0a1a70e8838c000b0ea4b4ba",
+      "bytes": 4526,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/ethernet_comp.h": {
+      "sha256": "44ca211ac46a04036826e3140bb706d71da6789fdeeadf433232ec67c112a6e1",
+      "bytes": 188,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/examples/AdvancedChatServer/AdvancedChatServer.ino": {
+      "sha256": "c5d8c88bcc816053a2bd1700e940ea3e279b9d8e0d407b8ebbee5d5581d0a4a4",
+      "bytes": 5468,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/examples/EchoServer/EchoServer.ino": {
+      "sha256": "9770268564708034c061bf76feb3b5ee42facfa44f8877c2c2337a277dde636c",
+      "bytes": 2597,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/examples/TcpClient/TcpClient.ino": {
+      "sha256": "4b76ce75469eeec25dc78c90b860109930c3d4a02149a392b57d777cd7dfb8e9",
+      "bytes": 4331,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/examples/TcpServer/TcpServer.ino": {
+      "sha256": "ce2d14b29acbc0636d8ade295b2a3236529fdfd4088251e15a175ce7d9462858",
+      "bytes": 2711,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/examples/UdpClient/UdpClient.ino": {
+      "sha256": "bd75d3dea151809ae87091153d88693873677f660333032e614efdb520914c98",
+      "bytes": 3668,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/examples/UdpServer/UdpServer.ino": {
+      "sha256": "b29b95e17c2e6f262ffa628c5f9b38ccc1f6ae82d28fd32718ef1c24f028c8ad",
+      "bytes": 3729,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/keywords.txt": {
+      "sha256": "622e5e006b323e36452c39d90455dff93d1f388948a46caa284c287b4870777a",
+      "bytes": 1328,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/library.json": {
+      "sha256": "62e5e3103d979fd8a2c4d3dfb309529d80892bf6d2f28aa24dbd7a6e55b8bae1",
+      "bytes": 727,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/library.properties": {
+      "sha256": "7cae8bd84185a3f91d1ed8e691c0dbc9fa6895813b93e7fece0149ad3e4557e0",
+      "bytes": 478,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/Client.h": {
+      "sha256": "49414eb4250a0c961f5bfacc8702e52d4900ef971b6deeb38a4ea1c44005772a",
+      "bytes": 1928,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/IPAddress.cpp": {
+      "sha256": "10cf2b1afb033c3925640bf478446218381f9768c859ec6003c46991429b475d",
+      "bytes": 3237,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/IPAddress.h": {
+      "sha256": "52883f725c94ab6400ff26ca67e3f5c98f8b55e2adffbfbee749bfd64d79cbc5",
+      "bytes": 3171,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/Print.cpp": {
+      "sha256": "27e7200a5e639d729807d9343d97844c36e012a937081c196efb71d02b739344",
+      "bytes": 5707,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/Print.h": {
+      "sha256": "cab3d5c7f2553dd3d00337ccb8b9d214dacf723a23e485048c19380414052b3e",
+      "bytes": 3072,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/Printable.h": {
+      "sha256": "ece028c144ce62bcc0bac8d4319344e7514ed3550fc230f07dbad8f700cf5ff8",
+      "bytes": 1472,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/Server.h": {
+      "sha256": "0c03b29112eebc2dda0bb8bceb367c7d5f0da81a197abdf5703c67b0ac22bdd5",
+      "bytes": 1133,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/Udp.h": {
+      "sha256": "a82f63a6ebba5e51ac903d6078cc18baf98f41d73a999a100ffe2a136cfbea61",
+      "bytes": 4813,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/WString.cpp": {
+      "sha256": "516597a74643e3507a6e22414970f3ddf0334f9de5615ea49182d68a59a5c57e",
+      "bytes": 19187,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/WString.h": {
+      "sha256": "f79dfe4c4b4a0891c5ce9477aa4d600ab22c325c7969481694eab2fa3d063fd4",
+      "bytes": 10693,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/dtostrf.c": {
+      "sha256": "371a6064a772ed5c0a6e041a522c15fd019b2e4c604ae593d7a3b6c7f602608c",
+      "bytes": 1185,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/dtostrf.h": {
+      "sha256": "e0cca97c3443e19dc4d8837eec0ab978945c9dfef03f0ce589a80f19c3ff831b",
+      "bytes": 1133,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/itoa.c": {
+      "sha256": "43267b1dd92c57d85e03e41c3a7cc8e43ca2425301cd037cf6e5ea041f105935",
+      "bytes": 3181,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/itoa.h": {
+      "sha256": "180034649265595fbb1ee23b144cc3f1c298a06d075e99c1b543db642a94e822",
+      "bytes": 1376,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/millis.cpp": {
+      "sha256": "6c73cf4c3c7fa8c932f2e2f013fc9eb793d7ab231aea5545e3a385a59854be65",
+      "bytes": 1289,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/millis.h": {
+      "sha256": "9a7e206461c2c7ac5291e1513dd17563a3968b82415be8daebec1a366b09eef4",
+      "bytes": 895,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/mbed/pgmspace.h": {
+      "sha256": "d82dc6a92c1efe7da407a9f0ed0e737ec3b79da1a48f9774afec47dead22e7af",
+      "bytes": 1557,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/Enc28J60Network.cpp": {
+      "sha256": "b4b60333eeb90695bea3c495f247661e69a2cac267333700a4510e5cb996db50",
+      "bytes": 38814,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/Enc28J60Network.h": {
+      "sha256": "5a8d099b27d61e81e0095570c74fab85c78dc8a7ff24c4a23511332af44a4781",
+      "bytes": 11863,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/clock-arch.cpp": {
+      "sha256": "2af18c59fd752019beeb24017e78731edb7b0c82e1c0859bc966bfc3dece8a65",
+      "bytes": 1110,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/clock-arch.h": {
+      "sha256": "2b673fc0bf5e4e70e41dff75e4ebe40cf63986631f967418d85f1c569eab8d44",
+      "bytes": 1075,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/enc28j60.h": {
+      "sha256": "0ad99f5175feca944e9ff514b7c1d7cd5bf721128da88e59b40b23998c597a13",
+      "bytes": 9121,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/logging.h": {
+      "sha256": "4541877d472e9a8a08cf1ceda4cd33c96e15f66cd638420af82ac27905337a11",
+      "bytes": 2626,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/mempool.cpp": {
+      "sha256": "4cc8a9d20c80da135bf98453cdab78a47a1630b447dad2738c56ec0ddaa2d5d9",
+      "bytes": 6149,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/mempool.h": {
+      "sha256": "69db92a787a5b4df813e05af4402e945c4bad188cf27868ca8c86535ef152f70",
+      "bytes": 1497,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/mempool_conf.h": {
+      "sha256": "fa1d2a2bb6345177e16b54fa81a86f54838d3a6cc1b96d3c77e27e754253879c",
+      "bytes": 848,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip-conf.h": {
+      "sha256": "0f0b844f2f9ef2f0a44c5be5184b95fe3b8051e792bbfaff5f1dbaf30db46acc",
+      "bytes": 4575,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip.c": {
+      "sha256": "d77ea5d95accfd214c8e95aca0c3dc86cc26fff1126ac9aac8269b8aab1fb283",
+      "bytes": 60272,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip.h": {
+      "sha256": "52b1d43e4673b1e6d323147ea31d0e6cda477fcf9645676629be997e10e10c43",
+      "bytes": 46704,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_arch.h": {
+      "sha256": "8e44c0417849a9d6793fc7a911c1b0ed6237b02a38e7f14954804a77aa308c47",
+      "bytes": 4607,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_arp.c": {
+      "sha256": "947abc0288611fe143dfd110fe1c0c037aad1d5ed1cd9ddf7084497ff5ed735e",
+      "bytes": 15162,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_arp.h": {
+      "sha256": "bad51409bb3807c5f546e66eca61a92856c51c372fbf76b1522bad7b8bf1466f",
+      "bytes": 5594,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_clock.h": {
+      "sha256": "e572884566767a48adfe614a3ff67752bd764478d5f22665412835d4da3edbe4",
+      "bytes": 2998,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_debug.cpp": {
+      "sha256": "d91a17d185fbc267b77cf4f83d47a420e34f99df77bd5030139822861a2ae541",
+      "bytes": 5984,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_debug.h": {
+      "sha256": "6827f13c5e41efb62710ad06fa90ede662d86366c71b833eef8b235bcaf5b05a",
+      "bytes": 326,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_timer.c": {
+      "sha256": "1081f5528e291009c8472c078f7487ba56ad23d10c502ca655964d565aec43a5",
+      "bytes": 4211,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uip_timer.h": {
+      "sha256": "2ce277bff933ef5a1466052cb6420cd1dc660a38dc240b4a8c9d61f2df93c0f7",
+      "bytes": 3020,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uipethernet-conf.h": {
+      "sha256": "a316b15cdd9c9186c4bcea492a63f0db025a838af58265afe971fc8e37bfa72b",
+      "bytes": 1360,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/UIPEthernet_ID1484/utility/uipopt.h": {
+      "sha256": "ba31e82d20a75464ab6fd27142ff0cbbfe1f206b2b2982f440b73e07110544aa",
+      "bytes": 16553,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/mega/integrity.dat": {
+      "sha256": "45b0f651fc2cd0516c615b824cf796ae0760149e6a96d903cc17cdb34abcc050",
+      "bytes": 78,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Adafruit Unified Sensor_ID31/.gitignore": {
+      "sha256": "12f50794f95e6891a4b1f3f7baee71cf5920ac8b53d1fa0b69b5004a476bbca3",
+      "bytes": 1273,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Adafruit Unified Sensor_ID31/Adafruit_Sensor.h": {
+      "sha256": "50c172f06abdacd0bc6ef657e934b4b84c25b88f1ce73d71e926f8f5f9a3ae9e",
+      "bytes": 7067,
+      "executable": true
+    },
+    "legacy/.pio/libdeps/uno/Adafruit Unified Sensor_ID31/README.md": {
+      "sha256": "313d1d395da24c26cea526ee46f996d54af6de9132ee0ec5ddf7e579cfefe19d",
+      "bytes": 10363,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Adafruit Unified Sensor_ID31/library.properties": {
+      "sha256": "6ff81ca2bf8b90fb62bd8ccde25c4f7c6552cd8e2da236e487b684be6e4b065d",
+      "bytes": 379,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/.github/ISSUE_TEMPLATE.md": {
+      "sha256": "60387287586189ad227cf94cea78ae09939007ad7cb01572b8ebcd148cb86aee",
+      "bytes": 2624,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/.github/PULL_REQUEST_TEMPLATE.md": {
+      "sha256": "750454b578623fc9db1fb59060c702a1eb1fe0bc9b12153d79b9dd48dd530596",
+      "bytes": 1415,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/.gitignore": {
+      "sha256": "b18f3453bba95833b579804925e175fe08e814515a947a9de23146f89f76871b",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/.library.json": {
+      "sha256": "9416fced4693f178bbc4a4751e66166395b799a31ab61d8841118172b3257974",
+      "bytes": 1126,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/.travis.yml": {
+      "sha256": "4d1784baad45d4454d9e40cae04201ac41a33eb2a7520e47af19d0faac89d32a",
+      "bytes": 679,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/DHT.cpp": {
+      "sha256": "4199f44271eb5bb3b08dbf77a5f05a0cf3890c3f2e2cd19d9de49188662ad969",
+      "bytes": 11765,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/DHT.h": {
+      "sha256": "108535ad92d32cd4980bace6ac927d76830cde68e5fc9f65a10ba1f44ef09532",
+      "bytes": 2519,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/DHT_U.cpp": {
+      "sha256": "0eb4ea4ffcb0f82e4fa519980026fa89fd55a21f2c96eb1aef5bddc8953fa497",
+      "bytes": 6733,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/DHT_U.h": {
+      "sha256": "208ce55874d9cfcb5652397d454aa4248eed0298206f6625cf8752a8170d9746",
+      "bytes": 3078,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/README.md": {
+      "sha256": "97a23630ddf5b79ae3401f3f80b6dcf0ffeabd23985f8cb4f951c6739c2de747",
+      "bytes": 1080,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/examples/DHT_Unified_Sensor/DHT_Unified_Sensor.ino": {
+      "sha256": "1ca27ca31f57cf492f5fc1bf1ea21eea1b72dc0369554ec6bbd9326e21bbce37",
+      "bytes": 3294,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/examples/DHTtester/DHTtester.ino": {
+      "sha256": "19e6973e324806b7baf9c62ab6d366e27eb1b28acc868d13d225374e4e01a89f",
+      "bytes": 2539,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/keywords.txt": {
+      "sha256": "811689e0a1ca66d0a1f3c127f28962171ff1bc920228e931f1a117a050cfc9cd",
+      "bytes": 529,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/DHT sensor library_ID19/library.properties": {
+      "sha256": "aa8df36c6ce3712f1dc9464be2ce544bfb4bb6e97f339d1017f304ce165cf5f2",
+      "bytes": 353,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/.gitattributes": {
+      "sha256": "45a7cbb7d9942ba7ffce0b20bc8dbe2d1196533bc6e4bd245871d77fb1eedfdc",
+      "bytes": 2518,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/.gitignore": {
+      "sha256": "0e056fad15e800ceda41d6b103be51978ed418264514fa1a2bd8b4bda9cb14be",
+      "bytes": 3000,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/.gitmodules": {
+      "sha256": "8430c23d483a2287eb83ed40196ba0ad75c553a3cf45a00480846018ce8e0cdb",
+      "bytes": 104,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/CMakeLists.txt": {
+      "sha256": "70d418cabd91aa84c5397eea89304260e3d9035aff0dfc7653618c6ddc12d82a",
+      "bytes": 1812,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/Doxyfile": {
+      "sha256": "169e830b9671381e8581809dde108c3306f5164a8cc0a75e2f25616b7fef087b",
+      "bytes": 104572,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/LICENSE": {
+      "sha256": "0856a99dd67fc63e465cd0fed322b10e7fd1b1c1c6ea4fab8e1d1a7d6bcf9ce5",
+      "bytes": 1130,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/README.md": {
+      "sha256": "6922327f8f76fcec303d8a2b2ebd0f1ab26061e62389871661d005c28830aae4",
+      "bytes": 3210,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl.ico": {
+      "sha256": "5a4107d16aa19bf058d777b321753510195855bb3eafc8e6c97a990e9ab0fe1b",
+      "bytes": 1150,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl.png": {
+      "sha256": "a75f58cdc585450d220fd6a6e4a9bff676f717d7626297faabe3de5f8e5530ca",
+      "bytes": 20267,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl.pspimage": {
+      "sha256": "a6566ad3cc42ca49f9ae9c5fd261bd0620a942092db0b603e4e78f789ba6fbd4",
+      "bytes": 11544,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl.xar": {
+      "sha256": "3dbd2ffe4aa1b4a33ae42eb37855039a1b605c67e97188da4a3017acac1fee4a",
+      "bytes": 28896,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl16.png": {
+      "sha256": "09d7d537e18c06225bb71b1604477f1c43af3ae7ef60cc4513ee448a9dfb7be4",
+      "bytes": 15993,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl32.png": {
+      "sha256": "a0ab1b5ac54b50b2c7c3498ece5a6aa71e730a579e555f83dc9a40acae7edf14",
+      "bytes": 19081,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/etl48.png": {
+      "sha256": "61a57683c0239e5ecaf8d8fc8d072fba95900156e2beabb8fa0b1bbacfb373f5",
+      "bytes": 24217,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks/RTE/Device/STM32F401RETx/startup_stm32f401xe.s": {
+      "sha256": "6d45d1be43ba8def2bae8cc65bd3e01124248ac47fdd93b8d45083e8f77362ac",
+      "bytes": 25999,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks/RTE/_Target_1/RTE_Components.h": {
+      "sha256": "ed6e2e97e11281f529f7cee5f1914a73cd780acd19e663cff7d7b3fa08eb9661",
+      "bytes": 410,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C/ArmTimerCallbacks.uvoptx": {
+      "sha256": "761bd2555999921010e7b2ddd4c250f7cb85660b41fddc31fbeb191e3645b3c8",
+      "bytes": 8695,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C/ArmTimerCallbacks.uvprojx": {
+      "sha256": "2a4864000c89e603698c5bf16d7ed12f766f2717bedd12c4d4f66d44674393b8",
+      "bytes": 18076,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C/RTE/Device/STM32F401RETx/startup_stm32f401xe.s": {
+      "sha256": "6d45d1be43ba8def2bae8cc65bd3e01124248ac47fdd93b8d45083e8f77362ac",
+      "bytes": 25999,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C/RTE/Device/STM32F401RETx/system_stm32f4xx.c": {
+      "sha256": "f1941844accc423847b19906509cc5f573aafe3b5bce42610ef1f360f0e7dd79",
+      "bytes": 27470,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C/ecl_user.h": {
+      "sha256": "2b93bb326482f30af734da969173306aac16d6f33600b2ba6f54c1e8dbba4a7c",
+      "bytes": 1650,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C/main.c": {
+      "sha256": "a6627f2fbd8e72aaae0a2c948a4ba09c1dbf46a4ac7654c56c34f7b07eae9428",
+      "bytes": 4154,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/ArmTimerCallbacks.uvoptx": {
+      "sha256": "c625f0797fd80d60beea12f376c59047e39b7ef334bdd4c7694b97e8fbc0b68b",
+      "bytes": 7939,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/ArmTimerCallbacks.uvprojx": {
+      "sha256": "6f915979394d9dd071e2c34592628b9d824018e7ebbf604261ad09b7071b0803",
+      "bytes": 17712,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/RTE/Device/STM32F401RETx/startup_stm32f401xe.s": {
+      "sha256": "6d45d1be43ba8def2bae8cc65bd3e01124248ac47fdd93b8d45083e8f77362ac",
+      "bytes": 25999,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/RTE/Device/STM32F401RETx/system_stm32f4xx.c": {
+      "sha256": "f1941844accc423847b19906509cc5f573aafe3b5bce42610ef1f360f0e7dd79",
+      "bytes": 27470,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/etl_profile.h": {
+      "sha256": "e6a009b8581715018cb8c8baa790344de4bfe9c1355f828754c081073fb33114",
+      "bytes": 403,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/ArmTimerCallbacks - C++/main.cpp": {
+      "sha256": "c695f6a4b6ea193ab60ac2993205b9bff0bbe15a2be3d8b9e827a7b22a29301a",
+      "bytes": 4215,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/Blink/Blink1/__vm/.gitignore": {
+      "sha256": "00bfc0e29518405be8edb5a3b54beacfe66d22a9cd8c9018646a482ebd991085",
+      "bytes": 25,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/BlinkList/BlinkList.ino": {
+      "sha256": "b8371d28dcaf9dd36f8547c78aabcad2bf15650d68f22820f866deb11d763f96",
+      "bytes": 1500,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/BlinkList.sln": {
+      "sha256": "98beee5fabe5cb31e42320b9297acd453ee2e1a5a763132e5f8072ec94fbf8a4",
+      "bytes": 923,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/BlinkList.vcxproj": {
+      "sha256": "95e48afe8be154bb2b7ee00fcd5db727f8517c54fbcae3a172bf48e9a92ec3e8",
+      "bytes": 23703,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/BlinkList.vcxproj.filters": {
+      "sha256": "ff7da4ce6098a63265ab13c1dc56148882a9a568815561cb3ea69075b4fe4223",
+      "bytes": 1132,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/BlinkList/VisualMicro/__vm/.gitignore": {
+      "sha256": "5134beb0bb7fe93a2bb9d5bca47b3c13794102fea0e8bdbd21e6afa1c1fc04fd",
+      "bytes": 14,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/BlinkList/__vm/.gitignore": {
+      "sha256": "874545edfb71e904853391a0de4b3bb5ba63308c870572cb53920babee85ebad",
+      "bytes": 11,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/Debounce/Debounce.ino": {
+      "sha256": "94065fbf3b9f0af8e59b907a00fb78e85ff6ffe4e1bd4bf73310a81646d71c74",
+      "bytes": 1542,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/Debounce/Debounce.sln": {
+      "sha256": "ebfadcbf39f27dc8b5a6ca035f0362d96d01aea00272065906a10970b91b1470",
+      "bytes": 1269,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/Debounce/Debounce.vcxproj": {
+      "sha256": "3868da04011f3fd052ec02fdba0bc765fd3fd1d5f6a74bcb43091df9ea7ed548",
+      "bytes": 8843,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/Debounce/Debounce.vcxproj.filters": {
+      "sha256": "80fabbd2c7258837caff3e82662e0636280dea88ce3cfeb71ff7057a73747f46",
+      "bytes": 1018,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/FunctionInterruptSimulation.cpp": {
+      "sha256": "2f04e679197a753079a0ee4ec8985985fd2e8c35de5342fc52c26d401f93fab5",
+      "bytes": 3548,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/etl_profile.h": {
+      "sha256": "580bb01420abf96ecf05fa7d93fec06791d29b9d9a1827152213b49f8d66690e",
+      "bytes": 1702,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/vs2017/FunctionInterruptSimulation.sln": {
+      "sha256": "98dcaf4d609c54a92d5f126fd66ac60b7dcbd5672d8c23e460cccee31fa5a9e2",
+      "bytes": 1434,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/vs2017/FunctionInterruptSimulation.vcxproj": {
+      "sha256": "68b0d37b40f3bde81776e336edff3a6a1969ebd254d67901e6c277ab5813c111",
+      "bytes": 7540,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/FunctionInterruptSimulation/vs2017/FunctionInterruptSimulation.vcxproj.filters": {
+      "sha256": "e57d32a9be4a31b16648b60f17e5a781fe02340b59aec19cf038ed7553b07826",
+      "bytes": 1086,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/QueuedMessageRouter/QueuedMessageRouter.cpp": {
+      "sha256": "043da026bf0472c947e7f05183587bbfbb80e9f4b069e4f6a74e1066d8e97599",
+      "bytes": 4118,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/.vs/QueuedMessageRouter.sqlite": {
+      "sha256": "ed0a4c490dfcd96911b6cbe3fc700fc8e98f9e8b13ee3931b5206d6bd00d7e74",
+      "bytes": 278528,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/QueuedMessageRouter.sln": {
+      "sha256": "a21c676950bd273466310b24357d4c32d9d30fcb00a2539ceab2c382bc3b9acd",
+      "bytes": 1418,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/QueuedMessageRouter.vcxproj": {
+      "sha256": "80bb3fd51e6c7e61515c2227731cbd69bec4e7dae1d01fe5bbcded5410ead7d0",
+      "bytes": 7587,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/QueuedMessageRouter.vcxproj.filters": {
+      "sha256": "405f464c2cfb4393445348dbd2f06b91e18477cd040d035c70dade3b04641ac7",
+      "bytes": 1075,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/examples/QueuedMessageRouter/vs2017/etl_profile.h": {
+      "sha256": "580bb01420abf96ecf05fa7d93fec06791d29b9d9a1827152213b49f8d66690e",
+      "bytes": 1702,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/favicon.ico": {
+      "sha256": "cccf550c60087462562fe0c810dd5b213d6527932274ea7ee11c3eac2ac97e07",
+      "bytes": 1150,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/library.json": {
+      "sha256": "59d51a6eb441275c78aa4ed6c71ae0a7d46d533ad0a81954a0c50edd0f1dcc93",
+      "bytes": 1210,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/library.properties": {
+      "sha256": "bd2232594c93ea9cb80a49d8d8242cc1fca683d741e4ddc403d021eb31523979",
+      "bytes": 490,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/.vscode/settings.json": {
+      "sha256": "7a9973cae1af9eee33431a5cd0c94e3423d5db9051d4c80cb3692ac7a55ec276",
+      "bytes": 857,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/algorithm.h": {
+      "sha256": "be771043427569ed7771c29e0414a9ce04c67173f86100e6a648acfcaaff869c",
+      "bytes": 37491,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/alignment.h": {
+      "sha256": "a650001459441b1e0d0a1fca96b6f12089042046f3fc8ec006c836ffd595bf22",
+      "bytes": 7454,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/array.h": {
+      "sha256": "edfdbd0237f790c2e3a68743e453a3adb3a022e8ce59a32e6de864eb493291b9",
+      "bytes": 26097,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/array_view.h": {
+      "sha256": "2f9e6acca7ca186aaa9369bb1ec6eed43795d4ef9619b6c16d83ffafad199f87",
+      "bytes": 33005,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/array_wrapper.h": {
+      "sha256": "b441241e2cb16947121f4c7635bbfa190469ffcde9c3046d5955fa91e788922b",
+      "bytes": 16295,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/atomic/atomic_arm.h": {
+      "sha256": "84fb8d301efbb254220d1b18cd5ed8d82f5860da9ac797d21697bd5db870c6a0",
+      "bytes": 1406,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/atomic/atomic_gcc.h": {
+      "sha256": "d0b9bbd8a93fe91c553bd1a6671ea48779bd59098b6e72c989aab22543b81ee5",
+      "bytes": 13584,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/atomic/atomic_windows.h": {
+      "sha256": "99016172975b2bb72f201009a9aa2087ae28639ee707623f21d59174865e4546",
+      "bytes": 2488,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/atomic.h": {
+      "sha256": "52292daec28f0319d6c3a1f42e7b0c76161d5252e4005c59634f63f54cbd501d",
+      "bytes": 1774,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/basic_string.h": {
+      "sha256": "fe2003e4eefef9ca21dfbbb9da124eb4e2518ab93620ba3312d56ca1ea9a5e21",
+      "bytes": 77080,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/binary.cpp": {
+      "sha256": "3420437e7ffff473385216205708a942084249614c22f9c49e22d9b905d707ce",
+      "bytes": 13396,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/binary.h": {
+      "sha256": "9f6835f81e17070908cdbb4d45a32a18a4c4e9d1524529d44bc6ecf711ccff77",
+      "bytes": 23006,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/bitset.h": {
+      "sha256": "a41da735b6b672ba5f58352ae223371434d383170cc205ddf7cd4c4e8cf58b4e",
+      "bytes": 28857,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/bloom_filter.h": {
+      "sha256": "310126d29903ee64818f305ce83f8cca27e4e3661299dfdf17576c8a0ce3940c",
+      "bytes": 6226,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/c/ecl_timer.c": {
+      "sha256": "37d4668210a2e53c5113f580efc31e4b66561a39cc7a9429b877bfd0e0ec6c4b",
+      "bytes": 14017,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/c/ecl_timer.h": {
+      "sha256": "44dae5ee55c9696802ef6f350b8b72b822f8fb086f93b115df8b84ddc00c7b17",
+      "bytes": 3837,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/callback.h": {
+      "sha256": "94cce1a29d3fb165548c580ad490ae5e918ffd8324b6cf1755d92f85eac6b525",
+      "bytes": 2517,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/callback_timer.h": {
+      "sha256": "aabc68f03cec95f8166e099a1ca5aa507fc971036ed62f2d9f7c9f3b0d2d8f87",
+      "bytes": 19583,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/char_traits.h": {
+      "sha256": "6c80b81a5af6ee84f6813899328988d74276682ca7039265297e5f5b6b05e916",
+      "bytes": 6945,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/checksum.h": {
+      "sha256": "54666125686b690cef982df8674daed868b7989e525c32f5a67caca395c1460b",
+      "bytes": 7469,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/compare.h": {
+      "sha256": "9b7fd61ab3598379a02379e22f1a5b96bfca0e1a9e790f7a4dafbe7dc18b154e",
+      "bytes": 2685,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/constant.h": {
+      "sha256": "f961f8e09c5566bdbce689adaad7858beb03d8d06ec5f9bb1b359c80890035c0",
+      "bytes": 1857,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/container.h": {
+      "sha256": "05c41bed8a6f2c09c23a33fd93e1e9e717ae0c1fd304e24690815c7cecf8aa72",
+      "bytes": 11692,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc16.cpp": {
+      "sha256": "3c273bf0a81051189faf951484c2ceb1d2e4122d6c72ca75bcceddbae0668dc3",
+      "bytes": 3743,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc16.h": {
+      "sha256": "4ed3f65a49e00c9e1500d4fcbe0221bbc53453fcf3429143431109c931a895f6",
+      "bytes": 3326,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc16_ccitt.cpp": {
+      "sha256": "3a4a913d523d38ab127cf9cdfdcf2083b0bf5a58c68bd8c94aa0e9f4fc3dd9fe",
+      "bytes": 3757,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc16_ccitt.h": {
+      "sha256": "bee9130884e545b9dc09646a6893c2a00c6a8ca11c188e31618aa805cbcfc5c3",
+      "bytes": 3427,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc16_kermit.cpp": {
+      "sha256": "cd33fdc1a6f8cc666d941e63ea47408b6530a872ec6fb46a95cfcdc18fd34b10",
+      "bytes": 3760,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc16_kermit.h": {
+      "sha256": "98ba4ac5ddfe78729ab3650eef6ee89fae8c6e396d1afd33990f8408dc284127",
+      "bytes": 3421,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc32.cpp": {
+      "sha256": "fdb4b11923d9b65beaafabdd95fe98816c98b5fc251e06657700613d11060749",
+      "bytes": 4831,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc32.h": {
+      "sha256": "fb60e9ff08aa74f53c027c4079cfb8ef6108090fbe328be72e3654e00ac1266b",
+      "bytes": 3352,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc64_ecma.cpp": {
+      "sha256": "dab726e91be06e1d57b74584da2f78577eacf47faad7bf9a7961f48fa5263690",
+      "bytes": 7022,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc64_ecma.h": {
+      "sha256": "a0308bbad363f8d1b8aa5cf08df589a9500498945044a0da084bb61b85e9f178",
+      "bytes": 3421,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc8_ccitt.cpp": {
+      "sha256": "71102848d83db5dfc85d54dbc848dcdc9378f4092747f32b52e5589057cc4ab6",
+      "bytes": 3366,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/crc8_ccitt.h": {
+      "sha256": "2427edea0e927d56edea255f49aa1163fb72d247624a9b7acc272f0e44f487ab",
+      "bytes": 3363,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/cstring.h": {
+      "sha256": "06e6c88eaff32a16588e492f0f09f0aae5f7ee5e431608397bcf68c7e6484978",
+      "bytes": 8029,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/cyclic_value.h": {
+      "sha256": "d8363de701ddc9bd77fdeb73b9a05b0a515857112ca48470458a2b90419cbc94",
+      "bytes": 17680,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/debounce.h": {
+      "sha256": "c01b4905bb32400da468dd0a0e99919913088c5912229ca132657a995a315698",
+      "bytes": 18495,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/debug_count.h": {
+      "sha256": "611206702da06b20bbb4fdcb3a6ec315fc00f8117b556d1f67c9be58ba0cd87e",
+      "bytes": 3127,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/deque.h": {
+      "sha256": "69c47db0cdabaf74cfe6b01911b05c160e9e5f1e0b2d05b9a4b084f1aefd22ee",
+      "bytes": 70146,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/doxygen.h": {
+      "sha256": "76e3ba836ed382a894b07e50056cfaf5a4d090e272b160f9882456ea39f9e9ad",
+      "bytes": 1821,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/endianness.h": {
+      "sha256": "7414b5fffa4f361610e2a64d4bfef55df93e79747ab5cba6084d85956d91caab",
+      "bytes": 2809,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/enum_type.h": {
+      "sha256": "438c604d0c138794467be3410ac8c0436892090a80b1d1394fe668fa39fd83e5",
+      "bytes": 4707,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/error_handler.cpp": {
+      "sha256": "5968bd0dc96a547b2428251f047faa61afe2b1ab71196826a714360013c9a237",
+      "bytes": 2435,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/error_handler.h": {
+      "sha256": "d61877331499904f55581d388125279650e56da5454137119a1667c1a6e3938b",
+      "bytes": 5505,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/etl_profile.h": {
+      "sha256": "27e947a6f36bb5f1b898682541db840e40223688f94d6de441dcc5e9605c4fc2",
+      "bytes": 150,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/exception.h": {
+      "sha256": "eeb04c3d461bff902f92c48a8f1593381467fd41dfa44a02c4cf46df0d3acc6a",
+      "bytes": 3843,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/factorial.h": {
+      "sha256": "a0fa7c6826766319cb5333ce9f78e76197482bba2e8244207edfe435abc76f44",
+      "bytes": 2239,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/factory.h": {
+      "sha256": "063224e13b52c842dd02f07bb19c6d5b396bc13bcf6d7f672ecda8de1325a4f3",
+      "bytes": 16936,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/fibonacci.h": {
+      "sha256": "0f84ec5c5ee4d3a474ad6494dae144a5e081b09ca642cbbd656e35689718af50",
+      "bytes": 2534,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/file_error_numbers.txt": {
+      "sha256": "ee4dabb8732e7b871655c036c1c8563b1605ee9bbe8dcc547a62b56c8a4d09ea",
+      "bytes": 615,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/fixed_iterator.h": {
+      "sha256": "1546c097e73e2cd9f73f8cc1dbd8782d6f19cc80f9020d5695ceba34553a209f",
+      "bytes": 9834,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/flat_map.h": {
+      "sha256": "3495afbb70963003a709e0f41ae14148ceaa8f6e7c40f99be5376b7a9118b116",
+      "bytes": 31596,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/flat_multimap.h": {
+      "sha256": "aa3c5f333684b8bb295ba6e119ebe6f4bc79bfc324d257a684363c7b6f95f345",
+      "bytes": 28720,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/flat_multiset.h": {
+      "sha256": "e59fcc22aeede1cf48ff30ccfc00eee533151fd13b7ff0328f33ea69eef07a41",
+      "bytes": 26828,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/flat_set.h": {
+      "sha256": "5fc1c78eb9b3fc6d6c125eec8101a3f0da4227930a97333a918527eece4d45ea",
+      "bytes": 27753,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/fnv_1.h": {
+      "sha256": "d5434394fa9040ecba1e75f63982e454b2df409ec683eee0b46e1ca27a332762",
+      "bytes": 8297,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/forward_list.h": {
+      "sha256": "74c74c6b800ddfffd4f28e172059a8ad91f1e6a382bf013a36f632b8bf896067",
+      "bytes": 49640,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/frame_check_sequence.h": {
+      "sha256": "40630fcb9f10ab20a865038e05d65e8d9acfaf584c127b507ad697347bdf3703",
+      "bytes": 4817,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/fsm.h": {
+      "sha256": "26339d13bb6ba08ba90886af01781d75c118f90fc781d2ec0742852e280c20dc",
+      "bytes": 48767,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/fsm_generator.h": {
+      "sha256": "ced991d1a498d5799d2f45b762c113ceebefc746a444de9a369a131cae4672e2",
+      "bytes": 17662,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/function.h": {
+      "sha256": "5401aee490c88e548d7ca0c2313b06889ce856840ea94da9646aee03696c36e1",
+      "bytes": 16458,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/functional.h": {
+      "sha256": "fd5b8a46666776c33e2d41c97cddfb043395efc39292446d551ff11b903abeed",
+      "bytes": 3025,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate.bat": {
+      "sha256": "2608d3200892e61a9aef7d430290a3dad5219e76aa9906133710f6830843bcef",
+      "bytes": 432,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_fsm.bat": {
+      "sha256": "9eaa27edfde56f5ad6854b2e8fb10e3c5b1612d1e031e8ea548c8c602dba5697",
+      "bytes": 62,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_largest.bat": {
+      "sha256": "a8067e2510dd1be898a93a2d3ebeadea3e7bbec46add4719ae29468ef015f39e",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_message_router.bat": {
+      "sha256": "1be5f9d8ede0090169f7e4b0ae4130292a241502205ea7c40635670389f3cbf1",
+      "bytes": 84,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_smallest.bat": {
+      "sha256": "a8067e2510dd1be898a93a2d3ebeadea3e7bbec46add4719ae29468ef015f39e",
+      "bytes": 67,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_type_lookup.bat": {
+      "sha256": "e7c3248eb437c4a62c88b0d0ddf24ad68e10fa15374fa4065242d22393c8f8a7",
+      "bytes": 75,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_type_traits.bat": {
+      "sha256": "dac5c08b9d69a315e950e416a6a6698c7b64ee23bd57ecdea08e7994dc727846",
+      "bytes": 76,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/generate_variant_pool.bat": {
+      "sha256": "a87c0d9574bb4ff226032a8e269e2fa328d6d4e22feb8dc57f03842ce0881ffa",
+      "bytes": 77,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/hash.h": {
+      "sha256": "0c0a6b4167db6c1c4ca095d12490e7bde70bfb3a8d38fbdf0ac7713993948aad",
+      "bytes": 12450,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/icache.h": {
+      "sha256": "c6b9837de737f5abda58f6de97fbae771a77f26b1d011a0638719516cea38a21",
+      "bytes": 4518,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/ihash.h": {
+      "sha256": "d3fa6631fdd118daa411c0703b9da326a91e8bcc5b4387e067ea7beb04c518ac",
+      "bytes": 2590,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/instance_count.h": {
+      "sha256": "8286b2f1a9b57da670bfd7acd1e6b473ebbb56e15356f7b2306d9181f9c71c29",
+      "bytes": 3470,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/integral_limits.h": {
+      "sha256": "abf4b17a3cfdb03f25cf353cdd1c04cc5e0ee92b1327537348da9649a8625cb9",
+      "bytes": 8266,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/intrusive_forward_list.h": {
+      "sha256": "2176e717761388838503609cc4cded06b9de788bfdc32d724c31840c4206f24b",
+      "bytes": 32902,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/intrusive_links.h": {
+      "sha256": "131cba800f5dddc171281f16711aa9992ef37021f6e40955a17cec8be978c681",
+      "bytes": 19810,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/intrusive_list.h": {
+      "sha256": "bf4bb37178d61b9065cb77ddc7714f5a7615f60b69b316bdea73dbb6961373b1",
+      "bytes": 33785,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/intrusive_queue.h": {
+      "sha256": "319512d7dcfc14280201d46f90480dfc8c5eba18edf81f89ced561388038161c",
+      "bytes": 9482,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/intrusive_stack.h": {
+      "sha256": "08a42b4bdda7fa27eefcafde0bb207e01abf8d25dfc201849ce34c63836f0df8",
+      "bytes": 8841,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/io_port.h": {
+      "sha256": "23a92b7f43842d76efa6ac441d34df1f01448b1bfbeaba8a57055becbcff6635",
+      "bytes": 16322,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/iterator.h": {
+      "sha256": "9118df3e7fd28be8574ddb20afa28564f605257356272bd73d6f1cd1461b0fea",
+      "bytes": 3826,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/jenkins.h": {
+      "sha256": "e416df23fe63fb916b3f804478a7586c96df510399ec3fbcf5d470208d116ffe",
+      "bytes": 3466,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/largest.h": {
+      "sha256": "77c6ff652a539d39acb1fa6e62d5c43b29d743d7a434d47e726a5e81b2d81697",
+      "bytes": 9842,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/largest_generator.h": {
+      "sha256": "09db18db5f878e95d8c7a984bc010a04f5d795ccbb1069a4bac18a353c1b4264",
+      "bytes": 11650,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/list.h": {
+      "sha256": "25d7b4365d33370d302d92008da450b7f3bce3c0c4d58f0c79d2ac9390ec21f6",
+      "bytes": 56601,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/log.h": {
+      "sha256": "62bac6f6307ab808ab7516f2aad5a81bfc43e9defe77629bd43da9ccf0dd5000",
+      "bytes": 3634,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/map.h": {
+      "sha256": "4323d611a81ee54737dca5208e78897caf054a76369e8f1bff612576f4b82697",
+      "bytes": 75973,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/memory.h": {
+      "sha256": "a90b7c7a283553e9841a365fcd288ba7e26c0cfd366154cb538dac1360dfb34a",
+      "bytes": 30379,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/message.h": {
+      "sha256": "6330737a84f4736e6da7241e1e7282b6bedc4c896baba7c2579f5fc635d8eb38",
+      "bytes": 2911,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/message_bus.h": {
+      "sha256": "4c9fbd1c11d98777c8b8ebb159e60de02854d7b7dfae892b587ad2d1eb11d8ea",
+      "bytes": 12683,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/message_router.h": {
+      "sha256": "5c3aa75eee3f5dcde6e2e9c42993b99918e2ad21ec7db165ebdb51a7e09e7a7b",
+      "bytes": 102720,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/message_router_generator.h": {
+      "sha256": "e5f8084c5d95d00c0e5d2a955fbd5d95701c29d0ff226ec5badc8bff0380864a",
+      "bytes": 23107,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/message_timer.h": {
+      "sha256": "9353ee87bec083c9602dd5eb3bfb2653c9847e200ca65d17392f6776b8f867d4",
+      "bytes": 18964,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/message_types.h": {
+      "sha256": "31a0146b02c0b4a3377c0b10505bdab7901904ed29d447424c1e969641178cb7",
+      "bytes": 1668,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/multimap.h": {
+      "sha256": "3adad66697304a6f2d8388c0f920da31bb5fd02214916005a08b78535dac15d6",
+      "bytes": 74317,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/multiset.h": {
+      "sha256": "1ed9a8725dba386643beedacf04b168f8eee068c36bc98b9a9db77966558d486",
+      "bytes": 72265,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/murmur3.h": {
+      "sha256": "2f45683ae4f40b78b053501805c7b9f155c2bbb7c755e566e411991c020a0f15",
+      "bytes": 7197,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/nullptr.h": {
+      "sha256": "bf174e5731d26499e2240bfbd1cc0915e46c73a231c31b225f3f0547c4aca78a",
+      "bytes": 2817,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/numeric.h": {
+      "sha256": "2f63ba6569863e5406d8b8193cf61323de028ace77717a6362a84299d8d52b4b",
+      "bytes": 2130,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/observer.h": {
+      "sha256": "e25bf3f93dbbe8895e5197311e438ac9653938b647e488065ebc297fd6166aa7",
+      "bytes": 11769,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/optional.h": {
+      "sha256": "fb3abc2070375a5e594144ef1058d93bdfcc134fde8ac0de80314ccd4c192910",
+      "bytes": 20854,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/packet.h": {
+      "sha256": "72031204629cb30729f3249daca5186f1dd923c3f4de753e133c5205ee46401b",
+      "bytes": 4739,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/parameter_type.h": {
+      "sha256": "125875ee1c371b9646f4782089cfa737f80f7a828e0b13d3fc57e6425c940bf6",
+      "bytes": 1967,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/pearson.cpp": {
+      "sha256": "77200727c294f0d63d8db419c2e81a5b49590c3d74c7d732ac2a8d4e7126f31d",
+      "bytes": 3122,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/pearson.h": {
+      "sha256": "ec19e2900f831bfaf9f2c9e2cff3d73290bfbec2cee0ce6da14c74f59b01bf5e",
+      "bytes": 5157,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/platform.h": {
+      "sha256": "2264d2b92f753d83be10a02d8f8786c6afbd22b88f5cbc986ea759e673c38e29",
+      "bytes": 2111,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/pool.h": {
+      "sha256": "4b86024ea63320a8f16b4cba956301c4203890b59f346ff18b963da0d20bf092",
+      "bytes": 29684,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/power.h": {
+      "sha256": "7058e66a1ab0f0c4de166f0d7f0d9043faeaeabf15b36f727281f3926a287ae8",
+      "bytes": 5495,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/priority_queue.h": {
+      "sha256": "dfa790bd502619a74bf96bf31c30fe3271ca0c3d5020017ebc9345c2129dec75",
+      "bytes": 17084,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/private/ivectorpointer.h": {
+      "sha256": "f760b6749a7e742c6f99a15bb70aa7cee18d1886a3b60622b9974b34a2bd88a4",
+      "bytes": 22748,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/private/pvoidvector.cpp": {
+      "sha256": "c13fcfe5d58dd8b48d26c1aed2f80bdac8067343331875a25c56694ffed95c3d",
+      "bytes": 4653,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/private/pvoidvector.h": {
+      "sha256": "d0573692119ae40abedd2f1295d927e1d742bb6197fe470eca0dab0f5f4130ab",
+      "bytes": 22364,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/private/vector_base.h": {
+      "sha256": "f2afa94358386220889f9d3555b9b7cf156b397e9eb088b3d8ac924e16d3ba3d",
+      "bytes": 5630,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/arduino_arm.h": {
+      "sha256": "ee4fd88bf57cf91d7a256174d016c240d971e970fd12f2f42ba970823efd432f",
+      "bytes": 1907,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/armv5.h": {
+      "sha256": "6d4501f863a63c0ac012697ec394c55a5ded7ba85e4f0a9d018264e675be8558",
+      "bytes": 1915,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/armv6.h": {
+      "sha256": "4b9639e2ebe5e52d2f5eb01e619c701a260cbc062a23d90485fde4cde2c8ffec",
+      "bytes": 1916,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/cpp03.h": {
+      "sha256": "e89aaf46c927353b8cb79f25fdfc3cb924cf020df20fb11552d653e3ac2dc1e6",
+      "bytes": 1917,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/cpp11.h": {
+      "sha256": "370c24786621ee3d64e7b606dc56f0c13f8e34e4f236589d1e8c389b7ba4f20f",
+      "bytes": 1914,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/cpp14.h": {
+      "sha256": "86a50815add16cac530dd84508e40349d4d4d16704f236e6f7d1d3b0a65ba2ac",
+      "bytes": 1914,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/etl_profile.h": {
+      "sha256": "14c8eb312219053a69578071deae1a123b6232dcb65520f2f85f0f44a596c3bd",
+      "bytes": 2136,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/gcc_generic.h": {
+      "sha256": "125da9d1b089c47816e517af8161bff1aaf9d7b5b4feaf3811a69e66e6d67a9e",
+      "bytes": 2335,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/gcc_linux_x86.h": {
+      "sha256": "c52e32c778826cf8dfc02c9fa5a603ff6dab3001578842c539330c41f589a38c",
+      "bytes": 2332,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/gcc_windows_x86.h": {
+      "sha256": "cddd0f15a843937697b2fdb71fd5cb06a1dc49e0c66b4af9ff1e71188bbcf9e6",
+      "bytes": 2334,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/msvc_x86.h": {
+      "sha256": "9cf72ffbdee374c21ef3781dd04013d0fc6d09c585c31c60fd87652d08dc5da9",
+      "bytes": 2159,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/profiles/ticc.h": {
+      "sha256": "339a11904f19ac90021e96633cd1736e2c718cc80bd7ee0ff8fd89fc0e778f52",
+      "bytes": 1928,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/queue.h": {
+      "sha256": "839554dea292e619639ba3861322e211ccf194b68329f92e3b0e3576b6b0425a",
+      "bytes": 19917,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/radix.h": {
+      "sha256": "4499fcab94c3188140fa3ea982095ed6fa0b9413307a6d453c7ac8e261a86633",
+      "bytes": 2013,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/random.cpp": {
+      "sha256": "ebfcff56762d9541d320d35fd1a8663652b0edc3c17dd19c0ada715c3b976792",
+      "bytes": 12353,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/random.h": {
+      "sha256": "6e0269809b3a0f72cfde3264eee76d351b4dbe901b2727c6c5e76efe6daad924",
+      "bytes": 5032,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/ratio.h": {
+      "sha256": "3d6588a20194f3632e75a81e9b65a1024cc3f4fa5c3e291087fb1fc49bba2fa8",
+      "bytes": 3120,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/reference_flat_map.h": {
+      "sha256": "c918436089a2e6d84fb2449ed9ffd31f9d20d89b950d3acbc110d089a8005699",
+      "bytes": 32660,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/reference_flat_multimap.h": {
+      "sha256": "c7b89fc8263290848ff6de8f63b1714f1a50e4b31d8f8d6277a8e2ec3bcd3356",
+      "bytes": 29655,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/reference_flat_multiset.h": {
+      "sha256": "b107e3c7ec268351dbb635aba8d3fd8e12962eda0528b787a4cf3ee6871e8f4b",
+      "bytes": 29615,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/reference_flat_set.h": {
+      "sha256": "afc9758891339d7b508ef5e60e3125b6926ba16a9e5b88bfbb801925caf64042",
+      "bytes": 28508,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/scheduler.h": {
+      "sha256": "eeb815b77d96595fa52f7ce164eec7fb3c591a4934c4026c5cf88dccf8228b6a",
+      "bytes": 12096,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/set.h": {
+      "sha256": "a7d22d0f3580a4f1ba56a46de66c2ad920991e68eeb8413e1be626f38bb6c8e7",
+      "bytes": 73072,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/smallest.h": {
+      "sha256": "247e4b3941ee6b6b022fdda12d0c45951d7661fa6bf0f84a0fe75520c4c73f31",
+      "bytes": 11278,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/smallest_generator.h": {
+      "sha256": "984712813b9d59e34a78d4ed69fbedf51531a3dbf776f555b90f5a0ca910be44",
+      "bytes": 12334,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/sqrt.h": {
+      "sha256": "fb222b2edeb05beceb86c0cf1feea68d573fa530ea3c97d3b0f3890958486132",
+      "bytes": 2108,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/stack.h": {
+      "sha256": "24cf403c97e75508198cc8f3ddeb0fda7ed07e9786cf9b472adeda26829e8d26",
+      "bytes": 18773,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/static_assert.h": {
+      "sha256": "9f6d4e1a79c671772d45e5ae0aa74507294c1189bf65022a3b96aebc44fa5896",
+      "bytes": 1863,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/string_view.h": {
+      "sha256": "174f54f18bfec0daf63720b059f4e2ee2a5f7fc003537c922c6d35edb2adf9cc",
+      "bytes": 29362,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/task.h": {
+      "sha256": "d3abfc783c204e6d0b2ab3a9b5f184b1ad8813b696638995daf3a7b617c36452",
+      "bytes": 3846,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/temp.h": {
+      "sha256": "678bd44e42edbe0126026acd2bfbc82575db68686bf3637c8e6cc4acfd633ff2",
+      "bytes": 34712,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/timer.h": {
+      "sha256": "62db41cf87df16ecafb6d334a8492fbcd25114d18eddbcce441bccb31cdb82fe",
+      "bytes": 2596,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/type_def.h": {
+      "sha256": "a3932692c27985994319163d68af97cc98591c3b735ff37b4fe3cf4afe9e0cbd",
+      "bytes": 9266,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/type_lookup.h": {
+      "sha256": "0fbcf803d59a5ad23edf74de50ef939d5151d85d0dbb1a7beeddaa26789989dc",
+      "bytes": 10993,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/type_lookup_generator.h": {
+      "sha256": "f59bb636f6b7fe32bc6c20eda811d513f93edeccbc5e7f442408162f8b6d0428",
+      "bytes": 6746,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/type_traits.h": {
+      "sha256": "a55cfeaba6dd72e083f55e5eab3f193afe3dfeecd9ad813bca762520f35cd089",
+      "bytes": 23394,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/type_traits_generator.h": {
+      "sha256": "a188836c319770adda4dc845bc23c86ae578e445dcf61b672fc25fa4c0bfeac2",
+      "bytes": 23076,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/u16string.h": {
+      "sha256": "0af9ea147491468c37fbd245f14068da43ac480b904c574e7654c8d1123bd443",
+      "bytes": 8279,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/u32string.h": {
+      "sha256": "807efbbd8978402bf998b3a976fce19a9af2d01601284374d9f95875325c8eca",
+      "bytes": 8281,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/unordered_map.h": {
+      "sha256": "84605e338dc5fc878a637bff8a53f202f369b1d48090b1fdc2aa979a6ae6c859",
+      "bytes": 46618,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/unordered_multimap.h": {
+      "sha256": "b4c0a6fd2dac0dd883bfcef69405b41af2f3c471789f5d5355b6d3eed2a061e9",
+      "bytes": 43981,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/unordered_multiset.h": {
+      "sha256": "3eefd265358e565e34fa7b6a547396844af453eec63dd1781969a96abdbee6d5",
+      "bytes": 43296,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/unordered_set.h": {
+      "sha256": "8f7714f11f5366854c4d2200ac2441566f9afd20e4aeb7892f12503abb3b73af",
+      "bytes": 42413,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/user_type.h": {
+      "sha256": "443bff1870370a60ff19560a1ce52f6816461908d99e0755c4437f7bdf96e15c",
+      "bytes": 5361,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/utility.h": {
+      "sha256": "024c25057a0babda92bb967961941058ddc90a5ff92e305cea36470ebfadefea",
+      "bytes": 2458,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/variant.h": {
+      "sha256": "99fd38826da464caa991a8eb31468631f89e921cd2fa74cdfed0d94da3214cf5",
+      "bytes": 42348,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/variant_pool.h": {
+      "sha256": "76bd6c2ac490c6694fda0b6c6da2af34e4dd13a34b740df6f6849fb658b5efc3",
+      "bytes": 12733,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/variant_pool_generator.h": {
+      "sha256": "b4740678edf646b0a7ce6af6dc9558295ff4a3c74370fd54f2e7586f1cbc52c2",
+      "bytes": 13920,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/vector.h": {
+      "sha256": "229eb2e636d4b98bea1478c0d7c2a67bfe416661f438fc82d922840e03c063a8",
+      "bytes": 44844,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/version.h": {
+      "sha256": "fce96b732b0e3ab4b754bce2886f275e0e2bb0f9af5ff7b56aa8024a1d368c14",
+      "bytes": 1612,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/visitor.h": {
+      "sha256": "03a7a98fb8c109b1256a4e6ef86cb77c4bc37508930378f0ed25aa8fa866740d",
+      "bytes": 16105,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/src/wstring.h": {
+      "sha256": "6c3cbf688cb320d88729400492c9f577e9a2a856470b7934698fa9afc19d13d0",
+      "bytes": 8177,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/Class diagrams.docx": {
+      "sha256": "4e52f00dd346328a2687881f6f30ef3264526bfdce19d163cd2d29d342497a79",
+      "bytes": 26284,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/Flat map class diagram.odg": {
+      "sha256": "1bda7482d5089db289b321a800170351692d50946f289e2e6b5429ce83ba7793",
+      "bytes": 15195,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/Flat_map_class_diagram.doc": {
+      "sha256": "9478d37549ed20a2d97a886344f47686bc841d4818bd157b51a44951083701cf",
+      "bytes": 62153,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/List class diagram.odg": {
+      "sha256": "b34e6d3dabdd176d447c99397a06bc101b13c5729cef7e01468bb42aa78784cf",
+      "bytes": 17818,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/List_class_diagram.doc": {
+      "sha256": "60e9d32005a5353e90f2703861f7a1ec4d584ccbbf6534141e390fa77776fc9d",
+      "bytes": 75018,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/Release notes.txt": {
+      "sha256": "bced2c313a6a32db96f2f5499cec09e69bdb0a22f2f55b38aa80f954d44928e7",
+      "bytes": 4620,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/support/avr-stl-1.1.1.zip": {
+      "sha256": "27e069fac653f70f900993cc50804611b676745b2fd274a2e4fd63d97a69e376",
+      "bytes": 202024,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/temp/message_router.h": {
+      "sha256": "6924ef511bcc46b95068b874de3584592b7417bc9fefe00f1463f0da1fac7bc9",
+      "bytes": 41227,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/uml/FSM example.png": {
+      "sha256": "7dee794d7004b796633dbfca0c6221da54a2afd47be589f44c792db57c6c121a",
+      "bytes": 3455,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/uml/Framework.png": {
+      "sha256": "aab35846b262399000286456e9f5618362df8d979d7ebe92f14ab108502b0607",
+      "bytes": 4445,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/uml/MessageFramework.png": {
+      "sha256": "6d4b2708e76c291bd9b6435eef73259e2978bd3a4ad9980a3ddd174fedf5cf7d",
+      "bytes": 8529,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/uml/source/FSM example.zargo": {
+      "sha256": "7e0baeb211cc36826bea8ea5f18b885b533116fb3b83fc628e98b692d4344a3a",
+      "bytes": 6601,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/Embedded Template Library_ID930/uml/source/Message Framework.zargo": {
+      "sha256": "5d7c807330782466c89196480631a9e5d48d1a4d0562b44d7b5c31c65a06e65c",
+      "bytes": 9028,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/.library.json": {
+      "sha256": "a721affd50aa146c2e24c0beaa503303354640b6f053641d0af7f1aea2cae5d7",
+      "bytes": 985,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/Dhcp.cpp": {
+      "sha256": "ea1abffe2bcad1eab6b8de0d87f611c8faa15cf01bb92998c417955da6d71d0d",
+      "bytes": 18465,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/Dhcp.h": {
+      "sha256": "2021c32a68835e23af9ed346b76f42c268b643a3a63cc463cf13dfec2cc0da8d",
+      "bytes": 4321,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/Dns.cpp": {
+      "sha256": "0d983f76937850621a428c78bb29b1efb29a9f62f280c72dec95487909055dbd",
+      "bytes": 14162,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/Dns.h": {
+      "sha256": "c0a6856644516c1eaaea9cad4c0f718ae838d07911a958c34bc2fcd050a5bb04",
+      "bytes": 1330,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/README.md": {
+      "sha256": "8ec05ec89b4fcb5812a695fe752c058005fe55839ded50a91bd7045e7da302a3",
+      "bytes": 2955,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/README.ori": {
+      "sha256": "4d0fdbaf48cadc51324bdc164fef5408b46395a44111880e3283bf0aece6361c",
+      "bytes": 9592,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPClient.cpp": {
+      "sha256": "aa7475a6a7550e9b71c1b4f28d3504889683ae37328166ee5fe1cc2f725d8bd2",
+      "bytes": 20227,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPClient.h": {
+      "sha256": "2972741fbc5cc8bf18d2c7f07a53eba78a0133c6bd478694a63ba136a271315b",
+      "bytes": 3761,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPEthernet.cpp": {
+      "sha256": "409aae0de900f338551e1f1cfcde7a7d1f47af8bccb368eb4e311d79bd5c6ed8",
+      "bytes": 18016,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPEthernet.h": {
+      "sha256": "6507f5ed307e23225715f88464a21dfabce8c226bbb80bf1f7171ff97dc21b09",
+      "bytes": 4280,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPServer.cpp": {
+      "sha256": "5de9adfd659139fb15df1629bf3689c33d7ae6287a01065fce016a126b5868d8",
+      "bytes": 2130,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPServer.h": {
+      "sha256": "e8d49506863fa7a9addcb5d43d7246878d04b8c98823893c596e40700d100dce",
+      "bytes": 1781,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPUdp.cpp": {
+      "sha256": "d9d5f6b1f36e580b798d260b9dab62cd0ec45510961ecbba745e7af5c65ae44f",
+      "bytes": 13815,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/UIPUdp.h": {
+      "sha256": "92ea941c1286ca13bce472c89681fa4e558e83ac0a1a70e8838c000b0ea4b4ba",
+      "bytes": 4526,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/ethernet_comp.h": {
+      "sha256": "44ca211ac46a04036826e3140bb706d71da6789fdeeadf433232ec67c112a6e1",
+      "bytes": 188,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/examples/AdvancedChatServer/AdvancedChatServer.ino": {
+      "sha256": "c5d8c88bcc816053a2bd1700e940ea3e279b9d8e0d407b8ebbee5d5581d0a4a4",
+      "bytes": 5468,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/examples/EchoServer/EchoServer.ino": {
+      "sha256": "9770268564708034c061bf76feb3b5ee42facfa44f8877c2c2337a277dde636c",
+      "bytes": 2597,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/examples/TcpClient/TcpClient.ino": {
+      "sha256": "4b76ce75469eeec25dc78c90b860109930c3d4a02149a392b57d777cd7dfb8e9",
+      "bytes": 4331,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/examples/TcpServer/TcpServer.ino": {
+      "sha256": "ce2d14b29acbc0636d8ade295b2a3236529fdfd4088251e15a175ce7d9462858",
+      "bytes": 2711,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/examples/UdpClient/UdpClient.ino": {
+      "sha256": "bd75d3dea151809ae87091153d88693873677f660333032e614efdb520914c98",
+      "bytes": 3668,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/examples/UdpServer/UdpServer.ino": {
+      "sha256": "b29b95e17c2e6f262ffa628c5f9b38ccc1f6ae82d28fd32718ef1c24f028c8ad",
+      "bytes": 3729,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/keywords.txt": {
+      "sha256": "622e5e006b323e36452c39d90455dff93d1f388948a46caa284c287b4870777a",
+      "bytes": 1328,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/library.json": {
+      "sha256": "62e5e3103d979fd8a2c4d3dfb309529d80892bf6d2f28aa24dbd7a6e55b8bae1",
+      "bytes": 727,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/library.properties": {
+      "sha256": "7cae8bd84185a3f91d1ed8e691c0dbc9fa6895813b93e7fece0149ad3e4557e0",
+      "bytes": 478,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/Client.h": {
+      "sha256": "49414eb4250a0c961f5bfacc8702e52d4900ef971b6deeb38a4ea1c44005772a",
+      "bytes": 1928,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/IPAddress.cpp": {
+      "sha256": "10cf2b1afb033c3925640bf478446218381f9768c859ec6003c46991429b475d",
+      "bytes": 3237,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/IPAddress.h": {
+      "sha256": "52883f725c94ab6400ff26ca67e3f5c98f8b55e2adffbfbee749bfd64d79cbc5",
+      "bytes": 3171,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/Print.cpp": {
+      "sha256": "27e7200a5e639d729807d9343d97844c36e012a937081c196efb71d02b739344",
+      "bytes": 5707,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/Print.h": {
+      "sha256": "cab3d5c7f2553dd3d00337ccb8b9d214dacf723a23e485048c19380414052b3e",
+      "bytes": 3072,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/Printable.h": {
+      "sha256": "ece028c144ce62bcc0bac8d4319344e7514ed3550fc230f07dbad8f700cf5ff8",
+      "bytes": 1472,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/Server.h": {
+      "sha256": "0c03b29112eebc2dda0bb8bceb367c7d5f0da81a197abdf5703c67b0ac22bdd5",
+      "bytes": 1133,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/Udp.h": {
+      "sha256": "a82f63a6ebba5e51ac903d6078cc18baf98f41d73a999a100ffe2a136cfbea61",
+      "bytes": 4813,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/WString.cpp": {
+      "sha256": "516597a74643e3507a6e22414970f3ddf0334f9de5615ea49182d68a59a5c57e",
+      "bytes": 19187,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/WString.h": {
+      "sha256": "f79dfe4c4b4a0891c5ce9477aa4d600ab22c325c7969481694eab2fa3d063fd4",
+      "bytes": 10693,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/dtostrf.c": {
+      "sha256": "371a6064a772ed5c0a6e041a522c15fd019b2e4c604ae593d7a3b6c7f602608c",
+      "bytes": 1185,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/dtostrf.h": {
+      "sha256": "e0cca97c3443e19dc4d8837eec0ab978945c9dfef03f0ce589a80f19c3ff831b",
+      "bytes": 1133,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/itoa.c": {
+      "sha256": "43267b1dd92c57d85e03e41c3a7cc8e43ca2425301cd037cf6e5ea041f105935",
+      "bytes": 3181,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/itoa.h": {
+      "sha256": "180034649265595fbb1ee23b144cc3f1c298a06d075e99c1b543db642a94e822",
+      "bytes": 1376,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/millis.cpp": {
+      "sha256": "6c73cf4c3c7fa8c932f2e2f013fc9eb793d7ab231aea5545e3a385a59854be65",
+      "bytes": 1289,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/millis.h": {
+      "sha256": "9a7e206461c2c7ac5291e1513dd17563a3968b82415be8daebec1a366b09eef4",
+      "bytes": 895,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/mbed/pgmspace.h": {
+      "sha256": "d82dc6a92c1efe7da407a9f0ed0e737ec3b79da1a48f9774afec47dead22e7af",
+      "bytes": 1557,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/Enc28J60Network.cpp": {
+      "sha256": "b4b60333eeb90695bea3c495f247661e69a2cac267333700a4510e5cb996db50",
+      "bytes": 38814,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/Enc28J60Network.h": {
+      "sha256": "5a8d099b27d61e81e0095570c74fab85c78dc8a7ff24c4a23511332af44a4781",
+      "bytes": 11863,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/clock-arch.cpp": {
+      "sha256": "2af18c59fd752019beeb24017e78731edb7b0c82e1c0859bc966bfc3dece8a65",
+      "bytes": 1110,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/clock-arch.h": {
+      "sha256": "2b673fc0bf5e4e70e41dff75e4ebe40cf63986631f967418d85f1c569eab8d44",
+      "bytes": 1075,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/enc28j60.h": {
+      "sha256": "0ad99f5175feca944e9ff514b7c1d7cd5bf721128da88e59b40b23998c597a13",
+      "bytes": 9121,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/logging.h": {
+      "sha256": "4541877d472e9a8a08cf1ceda4cd33c96e15f66cd638420af82ac27905337a11",
+      "bytes": 2626,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/mempool.cpp": {
+      "sha256": "4cc8a9d20c80da135bf98453cdab78a47a1630b447dad2738c56ec0ddaa2d5d9",
+      "bytes": 6149,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/mempool.h": {
+      "sha256": "69db92a787a5b4df813e05af4402e945c4bad188cf27868ca8c86535ef152f70",
+      "bytes": 1497,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/mempool_conf.h": {
+      "sha256": "fa1d2a2bb6345177e16b54fa81a86f54838d3a6cc1b96d3c77e27e754253879c",
+      "bytes": 848,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip-conf.h": {
+      "sha256": "0f0b844f2f9ef2f0a44c5be5184b95fe3b8051e792bbfaff5f1dbaf30db46acc",
+      "bytes": 4575,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip.c": {
+      "sha256": "d77ea5d95accfd214c8e95aca0c3dc86cc26fff1126ac9aac8269b8aab1fb283",
+      "bytes": 60272,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip.h": {
+      "sha256": "52b1d43e4673b1e6d323147ea31d0e6cda477fcf9645676629be997e10e10c43",
+      "bytes": 46704,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_arch.h": {
+      "sha256": "8e44c0417849a9d6793fc7a911c1b0ed6237b02a38e7f14954804a77aa308c47",
+      "bytes": 4607,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_arp.c": {
+      "sha256": "947abc0288611fe143dfd110fe1c0c037aad1d5ed1cd9ddf7084497ff5ed735e",
+      "bytes": 15162,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_arp.h": {
+      "sha256": "bad51409bb3807c5f546e66eca61a92856c51c372fbf76b1522bad7b8bf1466f",
+      "bytes": 5594,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_clock.h": {
+      "sha256": "e572884566767a48adfe614a3ff67752bd764478d5f22665412835d4da3edbe4",
+      "bytes": 2998,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_debug.cpp": {
+      "sha256": "d91a17d185fbc267b77cf4f83d47a420e34f99df77bd5030139822861a2ae541",
+      "bytes": 5984,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_debug.h": {
+      "sha256": "6827f13c5e41efb62710ad06fa90ede662d86366c71b833eef8b235bcaf5b05a",
+      "bytes": 326,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_timer.c": {
+      "sha256": "1081f5528e291009c8472c078f7487ba56ad23d10c502ca655964d565aec43a5",
+      "bytes": 4211,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uip_timer.h": {
+      "sha256": "2ce277bff933ef5a1466052cb6420cd1dc660a38dc240b4a8c9d61f2df93c0f7",
+      "bytes": 3020,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uipethernet-conf.h": {
+      "sha256": "a316b15cdd9c9186c4bcea492a63f0db025a838af58265afe971fc8e37bfa72b",
+      "bytes": 1360,
+      "executable": false
+    },
+    "legacy/.pio/libdeps/uno/UIPEthernet_ID1484/utility/uipopt.h": {
+      "sha256": "ba31e82d20a75464ab6fd27142ff0cbbfe1f206b2b2982f440b73e07110544aa",
+      "bytes": 16553,
+      "executable": false
+    },
+    "legacy/.project": {
+      "sha256": "64fdeb92289d49e9ebba7a98090d87f17b2d1ed20d072dc50b065482b22de225",
+      "bytes": 823,
+      "executable": false
+    },
+    "legacy/.settings/PlatformIO Debugger.launch": {
+      "sha256": "062db2d343a58ca0c8425324f724a9e7b9fa20cd4a557f96b3221357fd42a134",
+      "bytes": 2929,
+      "executable": false
+    },
+    "legacy/.settings/language.settings.xml": {
+      "sha256": "135ccdc8170819dd35ec8fdd24fe4b23c107f5b7d692f3d06395d863a354ddb8",
+      "bytes": 2929,
+      "executable": false
+    },
+    "legacy/.settings/org.eclipse.cdt.arduino.core.prefs": {
+      "sha256": "e84a218d194526d9b699351a5bf2e92ae16c1b15a9145f68bcdeed90d56afff1",
+      "bytes": 415,
+      "executable": false
+    },
+    "legacy/.settings/org.eclipse.cdt.codan.core.prefs": {
+      "sha256": "611de0ba918654b929733bbad9c535183f332e234193b42952db2429c867d8fa",
+      "bytes": 20482,
+      "executable": false
+    },
+    "legacy/.settings/org.eclipse.cdt.core.prefs": {
+      "sha256": "870545db3ebf16b57cedf1182865b5e4c9c5477424e29a3f520aeef41ea4fd5f",
+      "bytes": 20829,
+      "executable": false
+    },
+    "legacy/.travis.yml": {
+      "sha256": "927631400d7f8ee2369c89ae57ff08094c3515977af35eaa1644f5bc7be47649",
+      "bytes": 1557,
+      "executable": false
+    },
+    "legacy/README.md": {
+      "sha256": "198c5a9e4b6e1999c4106ae30f08ec4ad080cdb324c7259ad7aeff46be003b03",
+      "bytes": 84,
+      "executable": false
+    },
+    "legacy/Readme.md": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "legacy/extra_script.py": {
+      "sha256": "04b32697370397f6918439fc49d9ab22ec2e731028a133bbd435590daf766dcd",
+      "bytes": 456,
+      "executable": false
+    },
+    "legacy/include/README": {
+      "sha256": "af0e186680b645fa539e1db9ec876c13bc54478bbd967c1a916bf486f15a11c4",
+      "bytes": 1386,
+      "executable": false
+    },
+    "legacy/include/main.h": {
+      "sha256": "a051ad67dc4d94d8388c74986d29bf7d7fc091bedc40b24af21f1130c221746b",
+      "bytes": 862,
+      "executable": false
+    },
+    "legacy/include/project-defines.h": {
+      "sha256": "4db4150236d97dfcb754e9f163406caf43b7fd8f02bf7e301657f587f888d5d6",
+      "bytes": 543,
+      "executable": false
+    },
+    "legacy/lib/README": {
+      "sha256": "5ccf01dc5777aa95fb4489f4bcbac3ab8d0372151d2c194c8bfc464e180c807f",
+      "bytes": 1037,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/4BCProtocol/4BCPContainer.cpp": {
+      "sha256": "f7391ee6ca3f454c7e1bb02a4ee4028495cc89bf6e23bc7db0c331d245d42c03",
+      "bytes": 4412,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/4BCProtocol/4BCPContainer.h": {
+      "sha256": "37d60bc8eaad359633857bfe61efa1e08db440348d37e5c1e74244ddd0f94ab4",
+      "bytes": 2604,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/LocalBuffers.cpp": {
+      "sha256": "80239bbc41ea5c05a03f475f4fff890a70351643406b6732e248f270cda7c48d",
+      "bytes": 285,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/LocalBuffers.h": {
+      "sha256": "64c046035104fdfccf5d79740b86d17ad5ba25f97f901e1601bb95168827e40c",
+      "bytes": 1546,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/MachineState.cpp": {
+      "sha256": "b2f44425f3570f47ba7517d3cfda833766275df9c4913171efa29779f0786210",
+      "bytes": 1232,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/MachineState.h": {
+      "sha256": "f937be0ab5dd8601ef74ec6633da1b70eff5705dabe1807948ecccbb4a2812de",
+      "bytes": 1045,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/Responses.cpp": {
+      "sha256": "b5c35be807664cbc1b1f06ca6525d2741f8e93fc9985a83510ad3db8d83ba4a2",
+      "bytes": 18713,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/Responses.h": {
+      "sha256": "875ad6ff888babbdb567a6a2eb635fd3fe3904adb63c595a7219fdcf0b418c9a",
+      "bytes": 2884,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/commands/CommandBase.cpp": {
+      "sha256": "b9733ac66c771bce91e227489c397e1b8a42f06881330cd37933166803c36ccc",
+      "bytes": 1333,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/commands/CommandBase.h": {
+      "sha256": "fbada6d1d0627f362299f64f477bce24ca48fd144ca3225bf842bebfcd48553d",
+      "bytes": 584,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/commands/CommandsHandler.cpp": {
+      "sha256": "2a96ac4cdd599d6d3a322e6775572e13f0597dccd625f9d8b00f126466c384ab",
+      "bytes": 9130,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/commands/CommandsHandler.h": {
+      "sha256": "7c0954467240bff4fa3a8e2f87896396c364173052b277f9590e6da2a22b5a63",
+      "bytes": 1654,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/commands/SetActuatorCommand.cpp": {
+      "sha256": "033f4649292e1e8255db9f681127172b6159d018218af58dc9cbb096735a9811",
+      "bytes": 2718,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/commands/SetActuatorCommand.h": {
+      "sha256": "c7aef0c69d63197ac0a55b416fd94c65d7ef82842a7335985d0506e45d64f7f8",
+      "bytes": 782,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/defines/commands_map.h": {
+      "sha256": "5df8f1f4faa3f8f729959ac4848d8acee8d5fad023d62a34905cf3fbb7e891f2",
+      "bytes": 3551,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/defines/devices.h": {
+      "sha256": "0394f8b365cc79acf7d09a47c32eb78966b9cfbaf53543d0ad337bf8cc8d1fa9",
+      "bytes": 2099,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/defines/errors_code.h": {
+      "sha256": "fa6c6a4f691564e4b3b29e90a18ff83ea06f6b9c8f39f9c868cb8cf89902588f",
+      "bytes": 1784,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/defines/module_string.h": {
+      "sha256": "879f673598d6506b438f2244714af7c0bd15814373c200cfc8e989644c9c6a92",
+      "bytes": 7932,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/defines/msgpack_defines.h": {
+      "sha256": "1e6b8add7a5dec5c0ebc0325fa35f2cbdfe44372abbe33947b2dc3fe8af4a0c7",
+      "bytes": 1953,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/defines/sintaxes-framework-defines.h": {
+      "sha256": "59f840acbb62af8398fd9a3b7364c5809dc4934e2770f3dabc1d19353440222b",
+      "bytes": 1127,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/ActuatorBase.cpp": {
+      "sha256": "7dc708bd152b6a00acc2499a804d810bd10e439dd94511dc4ea8e34b194bdbd3",
+      "bytes": 902,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/ActuatorBase.h": {
+      "sha256": "ed0d2eb2ea362fa1edd12b0002b72386c187e672432bb0ded53033d4a8e4b13d",
+      "bytes": 999,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/SintaxesSensors.cpp": {
+      "sha256": "32411d00c9ea9eaa5d436384606d8e31653a82128d7dd6b30bfbb30dc4570943",
+      "bytes": 255,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/SintaxesSensors.h": {
+      "sha256": "e192832ecc6c8623038574680dc6e859a56abfe8a77f1f0526435fce06c1d606",
+      "bytes": 533,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/types/BoschME280.cpp": {
+      "sha256": "391b7eed2d0f0d2aa3ef57fb8071244931c7f47c2f5703d1cc9d9549c5dec2f4",
+      "bytes": 390,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/types/BoschME280.h": {
+      "sha256": "1f544e9e9ad608330d3941cef74c8819bfcc8c3fa554b90c5d2280725880e317",
+      "bytes": 554,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/types/DHT21.cpp": {
+      "sha256": "def4ed77a60fa964f8eef14deba68641a61d7d7c576581595a1abf7cad02b669",
+      "bytes": 382,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/types/DHT21.h": {
+      "sha256": "de477da3ed972a2f6002418512ef2eebe77b0f67db7a1ba7c0babc19b20e50e5",
+      "bytes": 540,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/types/DN20.cpp": {
+      "sha256": "8a77971549106e6d0b711cffb813b6805286e88e75894ec061bfe3a559a3c2ae",
+      "bytes": 199,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/devices/types/DN20.h": {
+      "sha256": "6814f6780c254cb4b3a2fd120c782df51ec89d826a0424dd214b8728f8d004a4",
+      "bytes": 538,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/keywords.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/library.json": {
+      "sha256": "18d17a68dec666c8c418a8135f6e4b118a127d80e610c8a812147fe825d73807",
+      "bytes": 958,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/library.properties": {
+      "sha256": "8aa3f3dbfcaa13efa887ffaeee00ee05ad2da8780d2c3e6a7987dbf7637314d4",
+      "bytes": 231,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/memory/ApplianceMemmoryHandler.cpp": {
+      "sha256": "1b083966f0c332e34a89208681b03c94d961a9e80f2bba72d8dc1e72ae3cf5ce",
+      "bytes": 3659,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/memory/ApplianceMemmoryHandler.h": {
+      "sha256": "22c01702039319480475a05810db75f1e354686aa66678efa8fd8b3f8f357aca",
+      "bytes": 1481,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/memory/memory.hpp": {
+      "sha256": "9b5edbe98e145f8ebadd63ad7c8f3a8f7b4b0cba38d4aa99bc5e5891ee8c77d0",
+      "bytes": 2619,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/msgpack/MsgPackDataTypes.cpp": {
+      "sha256": "0b4ce18543c16b29b8d94172832c84d099d8c7c499535c27e5a35ac8e652e33b",
+      "bytes": 1051,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/msgpack/MsgPackDataTypes.h": {
+      "sha256": "d76c702bd4265de23413f521d71d4085359beae6e16a2f15cb0b6534a9c0b3f9",
+      "bytes": 566,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/msgpack/MsgPackHandler.cpp": {
+      "sha256": "b277254860ba1a4f0d64abc17c84225f3894f74797b87aaac17282cd3bce2a97",
+      "bytes": 49668,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/msgpack/MsgPackHandler.h": {
+      "sha256": "5ff02187d1155c01a606989a9e1642d8831490f98f8d6d15926d706972a9b0c0",
+      "bytes": 5129,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/sintaxes-lib.cpp": {
+      "sha256": "400ceaa742c89b41f3f6a8061682744bda83b96e055d4b51470ea5a638a5fbe3",
+      "bytes": 684,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/sintaxes-lib.h": {
+      "sha256": "6633a710bb6881de49adfbcfdb9723713b426a4e44daf354f47ad4483895a3a8",
+      "bytes": 796,
+      "executable": false
+    },
+    "legacy/lib/sintaxes-lib/subfolders_extra_script.py": {
+      "sha256": "6e97b5314fb1bef3389f3f605782238c42035ed712b463feb54994e371bb47c1",
+      "bytes": 607,
+      "executable": false
+    },
+    "legacy/literals_dictionary": {
+      "sha256": "2c0fec3ad0caefc404e5e12a49d50e4f72a578dac5079909bf17fc93f4ba4c7a",
+      "bytes": 102,
+      "executable": false
+    },
+    "legacy/platformio.ini": {
+      "sha256": "228bede488514dcc1b0032024a0ead8a179ac44eb828ba7c1b402162bf745ae9",
+      "bytes": 1079,
+      "executable": false
+    },
+    "legacy/src/.frama-c/frama_c_journal.ml": {
+      "sha256": "8b76f3b029a19128ac9451ba7320fd434c390436a216b71c869262f11a946a34",
+      "bytes": 802,
+      "executable": false
+    },
+    "legacy/src/main.cpp": {
+      "sha256": "3646e5e65360f2ab4a71ab04ad9b53c0cae19f0cd6af4a14e00108cc5aee5e15",
+      "bytes": 10220,
+      "executable": false
+    },
+    "legacy/test/README": {
+      "sha256": "8e8b756bd2f85d101c1f131fdb8ee48d6099e338624589a9f8fafa0252368d69",
+      "bytes": 490,
+      "executable": false
+    },
+    "legacy/upload.sh": {
+      "sha256": "5f24c90fddca23d0477bd06ab194de62ead018425950e3d0a2abefd8e62dc77b",
+      "bytes": 730,
+      "executable": true
+    },
+    "prompts/CODEX_BOOTSTRAP.md": {
+      "sha256": "36e88f023835ad50237ae8edcca5dbadbdb3e2ec6d7263861711a857a779ce91",
+      "bytes": 939,
+      "executable": false
+    },
+    "prompts/CODEX_TO_WEB.md": {
+      "sha256": "3311d42410878d2c58b96ef996f8df9d4d7ea4aca785e004aeaf4af169e34a50",
+      "bytes": 515,
+      "executable": false
+    },
+    "prompts/STUFAS_CONTINUATION.md": {
+      "sha256": "57ef8cafd7c8ebaf7489a1301e597b056b925fe8e1fa6573b7e6c9b507bab9f4",
+      "bytes": 841,
+      "executable": false
+    },
+    "prompts/WEB_BOOTSTRAP.md": {
+      "sha256": "ada905874f420ba12a47ee000e73a9185bcdaaf9593f44b5cbf32b8846993320",
+      "bytes": 1134,
+      "executable": false
+    },
+    "prompts/WEB_IMPORT.md": {
+      "sha256": "60f20ca4efec03867084455b4f77921feb7fef65307b026e7205439cc74afdc8",
+      "bytes": 710,
+      "executable": false
+    },
+    "prompts/WEB_TO_CODEX.md": {
+      "sha256": "85b9b00beba42a868683361340d9436d527242b501bf55c0ab5a15a7083151e3",
+      "bytes": 800,
+      "executable": false
+    },
+    "protocol/CC-KEP.md": {
+      "sha256": "dd9dd77d8b1c923975f749eea7b3c3036c786d3f2ddeee8587f13be6209ad946",
+      "bytes": 3943,
+      "executable": false
+    },
+    "runtime/.gitkeep": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "schemas/manifest.example.json": {
+      "sha256": "351e590f26d6351e46c3dc63ec599c321d861718a36f54f671ba6042e5b27ac9",
+      "bytes": 454,
+      "executable": false
+    },
+    "scripts/benchmark.py": {
+      "sha256": "3c0e63bd1d2c8f571bd95c01cf5d7330732b40b0f68d1b92e478e92dae2bac4d",
+      "bytes": 11522,
+      "executable": false
+    },
+    "scripts/cc.py": {
+      "sha256": "8c8cff5d26dd17f69d830072068e0bf9136d4616d8e4de4e5d5d0111ad79a047",
+      "bytes": 16679,
+      "executable": false
+    },
+    "scripts/doctrine_engine.py": {
+      "sha256": "9ac42b2a0cba193219d206f7d933d901bd99a2ebe9daa6e36da3b51eb6931098",
+      "bytes": 6409,
+      "executable": false
+    },
+    "scripts/git_revisions.py": {
+      "sha256": "87fdaf1c3e354784de1644fc22e8117a301542aa341d79f6b876776d7769115f",
+      "bytes": 2918,
+      "executable": false
+    },
+    "scripts/kb_audit.py": {
+      "sha256": "47f6b3cdead71508fb767099e6bad76e3826c80f60e19b504543d0cd6e0d7e7a",
+      "bytes": 4031,
+      "executable": false
+    },
+    "scripts/kb_inspect.py": {
+      "sha256": "f2636459308feef39d8747579529bd965cd1a6bcc14f587adebd2a71b9bebbb5",
+      "bytes": 1863,
+      "executable": false
+    },
+    "scripts/review_overlay.py": {
+      "sha256": "bac96b3fc8bcc12787b9b6eb2a5d859bbc3f3d403fea6d79361eafce3eb2b123",
+      "bytes": 4833,
+      "executable": false
+    },
+    "scripts/verify_initial_import.py": {
+      "sha256": "48acd09d7f87da52183e73de5dc6c051a2118233c0b7222bfc8f06ae66df1c1c",
+      "bytes": 3960,
+      "executable": false
+    },
+    "scripts/workflow.py": {
+      "sha256": "897ff455e22f31bd16f068cbe5f6e3d8c1e61646df727fa617c726428562ee3e",
+      "bytes": 15359,
+      "executable": false
+    },
+    "tests/test_benchmark.py": {
+      "sha256": "ffc7f12443b9ce3d83ada556a54d29cce98ec4d3f0af37c60a5b13eae0422ea7",
+      "bytes": 4196,
+      "executable": false
+    },
+    "tests/test_cc.py": {
+      "sha256": "6d81cb68e88a95b8d736bc57c7d42e6da44d7dea055a979e8f8814c4dab128d1",
+      "bytes": 1126,
+      "executable": false
+    },
+    "tests/test_doctrine_engine.py": {
+      "sha256": "9b99cc484fd388ba4a8a7a4d331a6456dd0b0027976b1ca6a1c5d48501ebf48d",
+      "bytes": 5758,
+      "executable": false
+    },
+    "tests/test_git_revisions.py": {
+      "sha256": "48845dd216148899f56b99b6fa1cfc57bad9aa0b7f2fa4fb6e47d1db5cb12e05",
+      "bytes": 2487,
+      "executable": false
+    },
+    "tests/test_kb_audit.py": {
+      "sha256": "fa037467698aed6e44638df173dfaab5aa43d53df28d3d65bc531488cacec619",
+      "bytes": 2201,
+      "executable": false
+    },
+    "tests/test_portable_workflow.py": {
+      "sha256": "60cd29a6f6e6edb0fe601983c3b199dadd96ac38f30939e9bff3956334361d35",
+      "bytes": 5927,
+      "executable": false
+    },
+    "tests/test_readiness.py": {
+      "sha256": "813520efaad12a3bb84a46b8f956e4c9f82e753a8ed7bbe4d3f9d9158a733473",
+      "bytes": 1516,
+      "executable": false
+    }
+  },
+  "note": "Manifest excludes its own hash; outer ZIP SHA256 independently reported. Initial import only; no prior Git HEAD."
+}

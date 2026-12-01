@@ -1,0 +1,12 @@
+{
+  "protocol": "CC-KEP",
+  "protocol_version": "0.1.0",
+  "package_id": "REPLACE_WITH_UNIQUE_ID",
+  "generated_at": null,
+  "direction": "web-to-codex",
+  "scope": {"context_labels": [], "categories": [], "subjects": []},
+  "completeness": "partial",
+  "documents": [],
+  "required_documents": ["protocol/CC-KEP.md", "bootstrap/WEB.md", "bootstrap/CODEX.md"],
+  "provenance": {"source_system": "chatgpt-web", "git_head": null, "git_state": "unknown"}
+}

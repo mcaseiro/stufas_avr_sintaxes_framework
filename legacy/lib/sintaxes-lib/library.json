@@ -1,0 +1,50 @@
+{
+    "name": "Sintaxes Lib", 
+    "version": "0.0.1", 
+    "keywords": [
+        "data", 
+        "processing"
+    ], 
+    "description": "This is a library sintaxes Stufas Modules", 
+    "frameworks": [
+        "arduino"
+    ], 
+    "platforms": [
+        "atmelavr"
+    ], 
+    "authors": [
+        {
+            "email": "mcl.devel@gmail.com", 
+            "url": null, 
+            "maintainer": true, 
+            "name": "Sintaxes"
+        }
+    ], 
+    "repository": {
+        "type": "git", 
+        "url": ""
+    }, 
+    "homepage": null, 
+    "export": {
+        "include": [
+    	], 
+        "exclude": [
+            "extras", 
+            "docs", 
+            "tests", 
+            "test", 
+            "*.doxyfile", 
+            "*.pdf"
+        ]
+    }, 
+    "build": {
+	    "flags": [
+	        "-I defines",
+        	"-I msgpack",
+        	"-I msgpack/type_value"
+	    ],
+	     "extraScript": "subfolders_extra_script.py"
+	},
+
+    "id": 9995
+}

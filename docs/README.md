@@ -1,0 +1,3 @@
+# Sintaxes AVR Framework documentation
+
+Initial import only. Read [developer guide](developer-guide.md), [architecture](architecture/overview.md), [protected memory and SD recovery](architecture/protected-memory-and-sd-recovery.md), [integration](integration/README.md), [roadmap](roadmap.md), [original review](history/20261130-two-repository-architecture-review.md), [provenance and publication gate](provenance/README.md). [Acceptance and Git instructions](initial-import.md). Future changes must add stage-specific `/docs` usage and acceptance evidence before publication. No implementation or build claim.
