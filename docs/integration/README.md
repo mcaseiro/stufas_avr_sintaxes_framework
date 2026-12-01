@@ -17,3 +17,6 @@ Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REP
 
 ## Revision 6 — STF-01-A
 Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF01A.md), [4BCP contract](../../protocol/4bcp/README.md), [validation](../validation/stf-01-a.md) and [roadmap](../roadmap.md). A2-B accepted; STF-01-A pending acceptance.
+
+## Revision 7 — STF-01-B
+Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF01B.md), [validation](../validation/stf-01-b.md), [compatibility fixtures](../../protocol/4bcp/compatibility.json) and [roadmap](../roadmap.md). STF-01-A accepted; STF-01-B pending acceptance.

@@ -21,3 +21,6 @@ Read [validation](validation/stf-00-a2-b.md), revision 5 integration and roadmap
 
 ## STF-01-A
 Run `make protocol-check` at repository root. AVR requires g++ with ASan/UBSan; Core requires javac/java; Web requires 64-bit PHP CLI. All offline, no device, database or dependency downloads. See protocol/4bcp/README.md and docs/validation/stf-01-a.md.
+
+## STF-01-B
+Run `make protocol-check` then `make protocol-compatibility` in each repository. No device, service, dependency download or SQL. See docs/validation/stf-01-b.md.

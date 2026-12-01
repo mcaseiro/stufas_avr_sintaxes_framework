@@ -1,0 +1,1447 @@
+{
+  "schema": "stufas-4bcp-compatibility-1",
+  "profile": "mock-serial-v0",
+  "registry_sha256": "d57f9ce94fec0c6eb8306a9a1d2ba39aa60ab1fb8d8d0877a73ef263b083008e",
+  "vectors_sha256": "9f643abb5333f9ec14a708db4e87d8eafe3a69f995e804676fae7959d83f89ce",
+  "scenarios": [
+    {
+      "name": "fragmented_get",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "53"
+        },
+        {
+          "op": "feed",
+          "time": 499,
+          "hex": "340011"
+        },
+        {
+          "op": "feed",
+          "time": 998,
+          "hex": "82CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 2,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "expiry_and_no_mutation",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002483CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CCFFCEFFFF0013C3"
+        },
+        {
+          "op": "feed",
+          "time": 1,
+          "hex": "5334002483CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CCFFCEFFFF0013C2"
+        },
+        {
+          "op": "feed",
+          "time": 254,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        },
+        {
+          "op": "feed",
+          "time": 255,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        },
+        {
+          "op": "feed",
+          "time": 256,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C2CEFFFFF002CE00000000CEFFFF0013C3"
+        },
+        {
+          "op": "feed",
+          "time": 257,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,1,255",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 1,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        },
+        {
+          "step": 2,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 3,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 4,
+          "decoder": "0 4294903809 1 0,0,0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 5,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "invalid_length_discard_idle",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "533400DD"
+        },
+        {
+          "op": "feed",
+          "time": 499,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        },
+        {
+          "op": "tick",
+          "time": 998
+        },
+        {
+          "op": "tick",
+          "time": 999
+        },
+        {
+          "op": "feed",
+          "time": 1000,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "1 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":1}\n"
+        },
+        {
+          "step": 4,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "zero_length",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "53340000"
+        },
+        {
+          "op": "tick",
+          "time": 500
+        },
+        {
+          "op": "feed",
+          "time": 500,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "1 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":1}\n"
+        },
+        {
+          "step": 2,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "timeout_boundary",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182"
+        },
+        {
+          "op": "tick",
+          "time": 499
+        },
+        {
+          "op": "tick",
+          "time": 500
+        },
+        {
+          "op": "feed",
+          "time": 500,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 2,
+          "decoder": "7 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":7}\n"
+        },
+        {
+          "step": 3,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "timeout_on_next_byte",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "53"
+        },
+        {
+          "op": "feed",
+          "time": 500,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 1,
+          "decoder": "7 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":7}\n"
+        },
+        {
+          "step": 1,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "wraparound_timeout",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 4294967040,
+          "hex": "5334"
+        },
+        {
+          "op": "tick",
+          "time": 243
+        },
+        {
+          "op": "tick",
+          "time": 244
+        },
+        {
+          "op": "feed",
+          "time": 245,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 2,
+          "decoder": "7 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":7}\n"
+        },
+        {
+          "step": 3,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "wraparound_expiry",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 4294967168,
+          "hex": "5334002483CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CCFFCEFFFF0013C3"
+        },
+        {
+          "op": "feed",
+          "time": 126,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        },
+        {
+          "op": "feed",
+          "time": 127,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,1,255",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 1,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 2,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "noise_overlapping_magic",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "AA00535334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "hardware_abort_discard",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CE"
+        },
+        {
+          "op": "abort",
+          "time": 1
+        },
+        {
+          "op": "feed",
+          "time": 2,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        },
+        {
+          "op": "tick",
+          "time": 502
+        },
+        {
+          "op": "feed",
+          "time": 503,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 1,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        },
+        {
+          "step": 4,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "maximum_ingress_invalid_grammar",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "533400DC00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "op": "feed",
+          "time": 1,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        },
+        {
+          "step": 1,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "offline_coalesced_frames",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C35334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        },
+        {
+          "step": 0,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_get_data",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294901793 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_on_fixint",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002383CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF00201CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,1,1",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":1},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_on_uint8",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002483CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CCFFCEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,1,255",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":255},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_on_uint16",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002583CEFFFF0001CEFFFF0801CEFFFF200282CEFFFFF002CD0100CEFFFFF001C3CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 1,1,256",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":true,\"duration_ms\":256},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_on_uint32",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200382CEFFFFF001C3CEFFFFF002CE000927C0CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 2,1,600000",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":true,\"duration_ms\":600000}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_off_zero",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C2CEFFFFF002CE00000000CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,0,0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_off_nonzero",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF002CE000927C0CEFFFFF001C2CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,0,600000",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":600000},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_nonminimal_unsigned",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CE00000001CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 1 0,1,1",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":true,\"duration_ms\":1},{\"id\":4294909954,\"on\":false,\"duration_ms\":0},{\"id\":4294909955,\"on\":false,\"duration_ms\":0}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_three_targets",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334004A85CEFFFF0001CEFFFF0801CEFFFF200382CEFFFFF0027FCEFFFFF001C3CEFFFF200182CEFFFFF001C2CEFFFFF002CC00CEFFFF200282CEFFFFF001C3CEFFFFF002CD07D0CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "0 4294903809 3 2,1,127 0,0,0 1,1,2000",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":true,\"durable\":false,\"sensors\":[{\"id\":4294905857,\"temperature_centi_c\":2550,\"humidity_centi_pct\":7750},{\"id\":4294905858,\"temperature_centi_c\":-1050,\"humidity_centi_pct\":10000},{\"id\":4294905861,\"temperature_centi_c\":2410,\"humidity_centi_pct\":8010},{\"id\":4294905862,\"temperature_centi_c\":2490,\"humidity_centi_pct\":7900}],\"actuators\":[{\"id\":4294909953,\"on\":false,\"duration_ms\":0},{\"id\":4294909954,\"on\":true,\"duration_ms\":2000},{\"id\":4294909955,\"on\":true,\"duration_ms\":127}]}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_map16",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "53340013DE0002CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_array",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001192CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_wrong_first_key",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0013CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_get_state_unsupported",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0020CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "3 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":3}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_process_flow_unsupported",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0022CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "3 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":3}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_unknown_command",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0FFFCEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "3 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":3}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_false_execute",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0021CEFFFF0013C2"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_missing_execute",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334000B82CEFFFF0001CEFFFF0021"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_trailing_byte",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001282CEFFFF0001CEFFFF0021CEFFFF0013C300"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_wrong_count",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001183CEFFFF0001CEFFFF0021CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_unknown_actuator",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200482CEFFFFF001C3CEFFFFF002CE00000064CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "4 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":4}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_sensor_as_actuator",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF100182CEFFFFF001C3CEFFFFF002CE00000064CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "4 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":4}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_duplicate_target",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334003584CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF00201CEFFFF200182CEFFFFF001C2CEFFFFF00200CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "5 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":5}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_zero_on_duration",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002383CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF00200CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "6 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":6}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_above_max",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CE000927C1CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "6 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":6}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_off_above_max",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C2CEFFFFF002CE000927C1CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "6 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":6}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_signed_duration",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002D200000064CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_bad_state_type",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF00101CEFFFFF002CE00000064CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_duplicate_argument",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF001CE00000064CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "5 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":5}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_unknown_argument",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334002783CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF003CE00000064CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_truncated_duration",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001E83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CE00"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    },
+    {
+      "name": "golden_set_no_targets",
+      "steps": [
+        {
+          "op": "feed",
+          "time": 0,
+          "hex": "5334001182CEFFFF0001CEFFFF0801CEFFFF0013C3"
+        }
+      ],
+      "expected": [
+        {
+          "step": 0,
+          "decoder": "2 0 0",
+          "response": "{\"profile\":\"mock-serial-v0\",\"ok\":false,\"error\":2}\n"
+        }
+      ]
+    }
+  ],
+  "responses": [
+    {
+      "name": "fragmented_get_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "expiry_and_no_mutation_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjI1NX0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "expiry_and_no_mutation_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "expiry_and_no_mutation_2",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjI1NX0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "expiry_and_no_mutation_3",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjoyNTV9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": true
+    },
+    {
+      "name": "expiry_and_no_mutation_4",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "expiry_and_no_mutation_5",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "invalid_length_discard_idle_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoxfQo=",
+      "valid": true
+    },
+    {
+      "name": "invalid_length_discard_idle_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "zero_length_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoxfQo=",
+      "valid": true
+    },
+    {
+      "name": "zero_length_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "timeout_boundary_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo3fQo=",
+      "valid": true
+    },
+    {
+      "name": "timeout_boundary_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "timeout_on_next_byte_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo3fQo=",
+      "valid": true
+    },
+    {
+      "name": "timeout_on_next_byte_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "wraparound_timeout_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo3fQo=",
+      "valid": true
+    },
+    {
+      "name": "wraparound_timeout_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "wraparound_expiry_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjI1NX0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "wraparound_expiry_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjI1NX0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "wraparound_expiry_2",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjoyNTV9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": true
+    },
+    {
+      "name": "noise_overlapping_magic_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "hardware_abort_discard_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "hardware_abort_discard_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "maximum_ingress_invalid_grammar_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "maximum_ingress_invalid_grammar_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "offline_coalesced_frames_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "offline_coalesced_frames_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "golden_get_data_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "golden_on_fixint_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjF9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": true
+    },
+    {
+      "name": "golden_on_uint8_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjI1NX0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_on_uint16_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjI1Nn0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_on_uint32_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjYwMDAwMH1dfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_off_zero_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "golden_off_nonzero_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjo2MDAwMDB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": true
+    },
+    {
+      "name": "golden_nonminimal_unsigned_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjF9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": true
+    },
+    {
+      "name": "golden_three_targets_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjIwMDB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjp0cnVlLCJkdXJhdGlvbl9tcyI6MTI3fV19Cg==",
+      "valid": true
+    },
+    {
+      "name": "golden_map16_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_array_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_wrong_first_key_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_get_state_unsupported_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjozfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_process_flow_unsupported_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjozfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_unknown_command_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjozfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_false_execute_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_missing_execute_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_trailing_byte_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_wrong_count_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_unknown_actuator_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo0fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_sensor_as_actuator_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo0fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_duplicate_target_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo1fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_zero_on_duration_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo2fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_above_max_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo2fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_off_above_max_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo2fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_signed_duration_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_bad_state_type_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_duplicate_argument_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo1fQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_unknown_argument_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_truncated_duration_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "golden_set_no_targets_0",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "error_1",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoxfQo=",
+      "valid": true
+    },
+    {
+      "name": "error_2",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyfQo=",
+      "valid": true
+    },
+    {
+      "name": "error_3",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjozfQo=",
+      "valid": true
+    },
+    {
+      "name": "error_4",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo0fQo=",
+      "valid": true
+    },
+    {
+      "name": "error_5",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo1fQo=",
+      "valid": true
+    },
+    {
+      "name": "error_6",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo2fQo=",
+      "valid": true
+    },
+    {
+      "name": "error_7",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo3fQo=",
+      "valid": true
+    },
+    {
+      "name": "reordered_fields",
+      "line_b64": "eyJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV0sInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJkdXJhYmxlIjpmYWxzZSwib2siOnRydWUsInByb2ZpbGUiOiJtb2NrLXNlcmlhbC12MCJ9Cg==",
+      "valid": true
+    },
+    {
+      "name": "no_lf",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19",
+      "valid": false
+    },
+    {
+      "name": "crlf",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19DQo=",
+      "valid": false
+    },
+    {
+      "name": "extra_line",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cgo=",
+      "valid": false
+    },
+    {
+      "name": "oversize",
+      "line_b64": "ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsicHJvZmlsZSI6Im1vY2stc2VyaWFsLXYwIiwib2siOnRydWUsImR1cmFibGUiOmZhbHNlLCJzZW5zb3JzIjpbeyJpZCI6NDI5NDkwNTg1NywidGVtcGVyYXR1cmVfY2VudGlfYyI6MjU1MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3NzUwfSx7ImlkIjo0Mjk0OTA1ODU4LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjotMTA1MCwiaHVtaWRpdHlfY2VudGlfcGN0IjoxMDAwMH0seyJpZCI6NDI5NDkwNTg2MSwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQxMCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo4MDEwfSx7ImlkIjo0Mjk0OTA1ODYyLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDkwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc5MDB9XSwiYWN0dWF0b3JzIjpbeyJpZCI6NDI5NDkwOTk1Mywib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": false
+    },
+    {
+      "name": "whitespace",
+      "line_b64": "eyJwcm9maWxlIjogIm1vY2stc2VyaWFsLXYwIiwib2siOnRydWUsImR1cmFibGUiOmZhbHNlLCJzZW5zb3JzIjpbeyJpZCI6NDI5NDkwNTg1NywidGVtcGVyYXR1cmVfY2VudGlfYyI6MjU1MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3NzUwfSx7ImlkIjo0Mjk0OTA1ODU4LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjotMTA1MCwiaHVtaWRpdHlfY2VudGlfcGN0IjoxMDAwMH0seyJpZCI6NDI5NDkwNTg2MSwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQxMCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo4MDEwfSx7ImlkIjo0Mjk0OTA1ODYyLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDkwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc5MDB9XSwiYWN0dWF0b3JzIjpbeyJpZCI6NDI5NDkwOTk1Mywib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": false
+    },
+    {
+      "name": "duplicate_key",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsIm9rIjp0cnVlLCJkdXJhYmxlIjpmYWxzZSwic2Vuc29ycyI6W3siaWQiOjQyOTQ5MDU4NTcsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI1NTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg1OCwidGVtcGVyYXR1cmVfY2VudGlfYyI6LTEwNTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6MTAwMDB9LHsiaWQiOjQyOTQ5MDU4NjEsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0MTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6ODAxMH0seyJpZCI6NDI5NDkwNTg2MiwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQ5MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3OTAwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "escaped_profile",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtXHUwMDc2MCIsIm9rIjp0cnVlLCJkdXJhYmxlIjpmYWxzZSwic2Vuc29ycyI6W3siaWQiOjQyOTQ5MDU4NTcsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI1NTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg1OCwidGVtcGVyYXR1cmVfY2VudGlfYyI6LTEwNTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6MTAwMDB9LHsiaWQiOjQyOTQ5MDU4NjEsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0MTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6ODAxMH0seyJpZCI6NDI5NDkwNTg2MiwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQ5MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3OTAwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "malformed",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfQo=",
+      "valid": false
+    },
+    {
+      "name": "array_root",
+      "line_b64": "W10K",
+      "valid": false
+    },
+    {
+      "name": "profile",
+      "line_b64": "eyJwcm9maWxlIjoib3RoZXIiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": false
+    },
+    {
+      "name": "durable",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6dHJ1ZSwic2Vuc29ycyI6W3siaWQiOjQyOTQ5MDU4NTcsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI1NTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg1OCwidGVtcGVyYXR1cmVfY2VudGlfYyI6LTEwNTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6MTAwMDB9LHsiaWQiOjQyOTQ5MDU4NjEsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0MTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6ODAxMH0seyJpZCI6NDI5NDkwNTg2MiwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQ5MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3OTAwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "numeric_ok",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6MSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": false
+    },
+    {
+      "name": "extra_module",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV0sIm1vZHVsZV9pZCI6NDI5NDkxNDA0OX0K",
+      "valid": false
+    },
+    {
+      "name": "missing_sensor",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9XSwiYWN0dWF0b3JzIjpbeyJpZCI6NDI5NDkwOTk1Mywib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": false
+    },
+    {
+      "name": "extra_sensor",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH0seyJpZCI6NDI5NDkwNTg1NywidGVtcGVyYXR1cmVfY2VudGlfYyI6MjU1MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3NzUwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "duplicate_sensor",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTcsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI1NTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg2MSwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQxMCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo4MDEwfSx7ImlkIjo0Mjk0OTA1ODYyLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDkwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc5MDB9XSwiYWN0dWF0b3JzIjpbeyJpZCI6NDI5NDkwOTk1Mywib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": false
+    },
+    {
+      "name": "unknown_sensor",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU5LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": false
+    },
+    {
+      "name": "hex_sensor",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjoiMHhGRkZGMTAwMSIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI1NTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg1OCwidGVtcGVyYXR1cmVfY2VudGlfYyI6LTEwNTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6MTAwMDB9LHsiaWQiOjQyOTQ5MDU4NjEsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0MTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6ODAxMH0seyJpZCI6NDI5NDkwNTg2MiwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQ5MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3OTAwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "signed_sensor",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjotNjE0MzksInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI1NTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg1OCwidGVtcGVyYXR1cmVfY2VudGlfYyI6LTEwNTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6MTAwMDB9LHsiaWQiOjQyOTQ5MDU4NjEsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0MTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6ODAxMH0seyJpZCI6NDI5NDkwNTg2MiwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQ5MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3OTAwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "humidity_overflow",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAxfSx7ImlkIjo0Mjk0OTA1ODU4LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjotMTA1MCwiaHVtaWRpdHlfY2VudGlfcGN0IjoxMDAwMH0seyJpZCI6NDI5NDkwNTg2MSwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQxMCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo4MDEwfSx7ImlkIjo0Mjk0OTA1ODYyLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDkwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc5MDB9XSwiYWN0dWF0b3JzIjpbeyJpZCI6NDI5NDkwOTk1Mywib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": false
+    },
+    {
+      "name": "temperature_changed",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUxLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": false
+    },
+    {
+      "name": "float_temperature",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLjAsImh1bWlkaXR5X2NlbnRpX3BjdCI6Nzc1MH0seyJpZCI6NDI5NDkwNTg1OCwidGVtcGVyYXR1cmVfY2VudGlfYyI6LTEwNTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6MTAwMDB9LHsiaWQiOjQyOTQ5MDU4NjEsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0MTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6ODAxMH0seyJpZCI6NDI5NDkwNTg2MiwidGVtcGVyYXR1cmVfY2VudGlfYyI6MjQ5MCwiaHVtaWRpdHlfY2VudGlfcGN0Ijo3OTAwfV0sImFjdHVhdG9ycyI6W3siaWQiOjQyOTQ5MDk5NTMsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "duplicate_actuator",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": false
+    },
+    {
+      "name": "unknown_actuator",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTU2LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU0LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfSx7ImlkIjo0Mjk0OTA5OTU1LCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowfV19Cg==",
+      "valid": false
+    },
+    {
+      "name": "integer_state",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6MCwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "negative_duration",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjotMX0seyJpZCI6NDI5NDkwOTk1NCwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH0seyJpZCI6NDI5NDkwOTk1NSwib24iOmZhbHNlLCJkdXJhdGlvbl9tcyI6MH1dfQo=",
+      "valid": false
+    },
+    {
+      "name": "on_zero",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6dHJ1ZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "duration_overflow",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjo2MDAwMDF9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "float_duration",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6dHJ1ZSwiZHVyYWJsZSI6ZmFsc2UsInNlbnNvcnMiOlt7ImlkIjo0Mjk0OTA1ODU3LCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNTUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjc3NTB9LHsiaWQiOjQyOTQ5MDU4NTgsInRlbXBlcmF0dXJlX2NlbnRpX2MiOi0xMDUwLCJodW1pZGl0eV9jZW50aV9wY3QiOjEwMDAwfSx7ImlkIjo0Mjk0OTA1ODYxLCJ0ZW1wZXJhdHVyZV9jZW50aV9jIjoyNDEwLCJodW1pZGl0eV9jZW50aV9wY3QiOjgwMTB9LHsiaWQiOjQyOTQ5MDU4NjIsInRlbXBlcmF0dXJlX2NlbnRpX2MiOjI0OTAsImh1bWlkaXR5X2NlbnRpX3BjdCI6NzkwMH1dLCJhY3R1YXRvcnMiOlt7ImlkIjo0Mjk0OTA5OTUzLCJvbiI6ZmFsc2UsImR1cmF0aW9uX21zIjowLjB9LHsiaWQiOjQyOTQ5MDk5NTQsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9LHsiaWQiOjQyOTQ5MDk5NTUsIm9uIjpmYWxzZSwiZHVyYXRpb25fbXMiOjB9XX0K",
+      "valid": false
+    },
+    {
+      "name": "error_zero",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjowfQo=",
+      "valid": false
+    },
+    {
+      "name": "error_eight",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjo4fQo=",
+      "valid": false
+    },
+    {
+      "name": "error_string",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoiMiJ9Cg==",
+      "valid": false
+    },
+    {
+      "name": "error_with_state",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoyLCJkdXJhYmxlIjpmYWxzZX0K",
+      "valid": false
+    },
+    {
+      "name": "error_duplicate",
+      "line_b64": "eyJwcm9maWxlIjoibW9jay1zZXJpYWwtdjAiLCJvayI6ZmFsc2UsImVycm9yIjoxLCJlcnJvciI6Mn0K",
+      "valid": false
+    }
+  ],
+  "corpus": {
+    "algorithm": "prefix-xor-substitution-sha256-v1",
+    "count": 12648,
+    "result_sha256": "dfbea1c136315c3f64e222979081dec6a2b1834898f518d41597d7cba64165d2"
+  }
+}
