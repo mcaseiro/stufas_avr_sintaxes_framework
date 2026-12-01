@@ -158,3 +158,13 @@ scheduled-check:
 .PHONY: avr-scheduled-evidence
 avr-scheduled-evidence:
 	$(PYTHON) scripts/scheduled_evidence.py
+
+.PHONY: watermark-check
+watermark-check:
+	$(PYTHON) scripts/watermark_check.py
+
+.PHONY: avr-b1-review avr-watermark-evidence
+avr-b1-review:
+	$(PYTHON) scripts/b1_review.py --archive "$(EVIDENCE)"
+avr-watermark-evidence:
+	$(PYTHON) scripts/watermark_evidence.py

@@ -1,0 +1,28 @@
+{
+  "schema": "stufas-watermark-diagnostic-1",
+  "owner": "AVR",
+  "candidate": "STF-02-B2A",
+  "baseline_evidence_sha256": "f9bae1e492d5f4c7dc411e04cf5d35675d90518227429dda6397c7a84b201270",
+  "separate_image": true,
+  "normal_wire_profile_unchanged": true,
+  "uart_rx_enabled": false,
+  "workload_cycles": 128,
+  "max_request_bytes": 83,
+  "reserve_bytes_below_live_sp": 64,
+  "minimum_unchanged_prefix_bytes": 256,
+  "sentinel": "0xA5 XOR low byte of SRAM address",
+  "report_profile": "STUFAS-WM1",
+  "report_fields": [
+    "painted_bytes_hex",
+    "unchanged_prefix_bytes_hex",
+    "completed_cycles_hex",
+    "timer_ticks_hex",
+    "pass_0_or_1"
+  ],
+  "runtime_peak_measured": false,
+  "qualified_global_bound": false,
+  "physical_control_authority": false,
+  "upload_authorized": false,
+  "durable": false,
+  "module_id": null
+}

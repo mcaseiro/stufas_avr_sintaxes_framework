@@ -26,3 +26,6 @@ Read `docs/validation/stf-02-a.md` and integration revision 8; older continuatio
 
 ## STF-02-B1
 Read `docs/validation/stf-02-b1.md` and integration revision 9. Use `make scheduled-check`; AVR additionally `make avr-scheduled-evidence` (fresh target build, no upload). Log-first doctrine applies. Older NEXT sections historical.
+
+## STF-02-B2A
+Read `docs/validation/stf-02-b2a.md` and integration revision 10. Run `make watermark-check`; AVR replay exact B1 evidence and compile fresh diagnostic image, no upload. Log-first doctrine applies.
