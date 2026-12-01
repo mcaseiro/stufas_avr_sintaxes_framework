@@ -125,3 +125,9 @@ avr-serial-console:
 .PHONY: avr-resource-report
 avr-resource-report:
 	$(PYTHON) scripts/avr_resource_report.py
+
+# STF-00-A2-B: replay exact source-bound evidence; no compiler or device access.
+.PHONY: avr-evidence-review
+avr-evidence-review:
+	@test -n "$(EVIDENCE)" || { echo 'Supply EVIDENCE=/absolute/path/A2-o53ou7qh.zip'; exit 1; }
+	$(PYTHON) scripts/avr_review_evidence.py --archive "$(EVIDENCE)"

@@ -11,3 +11,6 @@ Read [current integration contract](../../knowledge/contexts/stufas/integration/
 
 ## Revision 4 — A2-A
 Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_A2.md), [acceptance](../validation/stf-00-a2-a.md), [local inventory](../validation/stf-00-a2-historical-inventory.md), [roadmap](../roadmap.md). H01 is accepted; A2-A is pending local evidence.
+
+## Revision 5 — A2-B
+Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_A2B.md), [review](../validation/stf-00-a2-b.md) and [roadmap](../roadmap.md). A2-A accepted; A2-B pending acceptance.

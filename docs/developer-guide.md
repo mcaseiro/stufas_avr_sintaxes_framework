@@ -15,3 +15,6 @@ See [H01 validation](validation/stf-00-a1-h01.md) and updated [serial bench](int
 
 ## A2-A evidence collection
 Read docs/validation/stf-00-a2-a.md and local historical inventory. AVR: run `make avr-resource-report` at AVR root; two builds without USB, evidence ZIP under runtime/avr-resource. Review reference match and provide ZIP to Web. Core/Web: no legacy application execution. Follow synchronized acceptance and publication gates.
+
+## A2-B compiled evidence review
+Read [validation](validation/stf-00-a2-b.md), revision 5 integration and roadmap. Run `make avr-evidence-review EVIDENCE=/absolute/path/A2-o53ou7qh.zip` (no USB/build). Runtime watermark and historical reproduction gaps retained.
