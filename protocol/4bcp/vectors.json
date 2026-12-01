@@ -1,0 +1,316 @@
+{
+  "schema": "stufas-4bcp-vectors-1",
+  "profile": "mock-serial-v0",
+  "registry_sha256": "d57f9ce94fec0c6eb8306a9a1d2ba39aa60ab1fb8d8d0877a73ef263b083008e",
+  "vectors": [
+    {
+      "name": "get_data",
+      "payload_hex": "82CEFFFF0001CEFFFF0021CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0021",
+      "operations": []
+    },
+    {
+      "name": "on_fixint",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF00201CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2001",
+          "on": true,
+          "duration_ms": 1,
+          "encoding_bytes": 0,
+          "reverse_args": false
+        }
+      ]
+    },
+    {
+      "name": "on_uint8",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CCFFCEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2001",
+          "on": true,
+          "duration_ms": 255,
+          "encoding_bytes": 1,
+          "reverse_args": false
+        }
+      ]
+    },
+    {
+      "name": "on_uint16",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200282CEFFFFF002CD0100CEFFFFF001C3CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2002",
+          "on": true,
+          "duration_ms": 256,
+          "encoding_bytes": 2,
+          "reverse_args": true
+        }
+      ]
+    },
+    {
+      "name": "on_uint32",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200382CEFFFFF001C3CEFFFFF002CE000927C0CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2003",
+          "on": true,
+          "duration_ms": 600000,
+          "encoding_bytes": 4,
+          "reverse_args": false
+        }
+      ]
+    },
+    {
+      "name": "off_zero",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C2CEFFFFF002CE00000000CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2001",
+          "on": false,
+          "duration_ms": 0,
+          "encoding_bytes": 4,
+          "reverse_args": false
+        }
+      ]
+    },
+    {
+      "name": "off_nonzero",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF002CE000927C0CEFFFFF001C2CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2001",
+          "on": false,
+          "duration_ms": 600000,
+          "encoding_bytes": 4,
+          "reverse_args": true
+        }
+      ]
+    },
+    {
+      "name": "nonminimal_unsigned",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CE00000001CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2001",
+          "on": true,
+          "duration_ms": 1,
+          "encoding_bytes": 4,
+          "reverse_args": false
+        }
+      ]
+    },
+    {
+      "name": "three_targets",
+      "payload_hex": "85CEFFFF0001CEFFFF0801CEFFFF200382CEFFFFF0027FCEFFFFF001C3CEFFFF200182CEFFFFF001C2CEFFFFF002CC00CEFFFF200282CEFFFFF001C3CEFFFFF002CD07D0CEFFFF0013C3",
+      "error": 0,
+      "command": "0xFFFF0801",
+      "operations": [
+        {
+          "target": "0xFFFF2003",
+          "on": true,
+          "duration_ms": 127,
+          "encoding_bytes": 0,
+          "reverse_args": true
+        },
+        {
+          "target": "0xFFFF2001",
+          "on": false,
+          "duration_ms": 0,
+          "encoding_bytes": 1,
+          "reverse_args": false
+        },
+        {
+          "target": "0xFFFF2002",
+          "on": true,
+          "duration_ms": 2000,
+          "encoding_bytes": 2,
+          "reverse_args": false
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "payload_hex": "",
+      "error": 1,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "oversize",
+      "payload_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "error": 1,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "map16",
+      "payload_hex": "DE0002CEFFFF0001CEFFFF0021CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "array",
+      "payload_hex": "92CEFFFF0001CEFFFF0021CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "wrong_first_key",
+      "payload_hex": "82CEFFFF0013CEFFFF0021CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "get_state_unsupported",
+      "payload_hex": "82CEFFFF0001CEFFFF0020CEFFFF0013C3",
+      "error": 3,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "process_flow_unsupported",
+      "payload_hex": "82CEFFFF0001CEFFFF0022CEFFFF0013C3",
+      "error": 3,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "unknown_command",
+      "payload_hex": "82CEFFFF0001CEFFFF0FFFCEFFFF0013C3",
+      "error": 3,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "false_execute",
+      "payload_hex": "82CEFFFF0001CEFFFF0021CEFFFF0013C2",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "missing_execute",
+      "payload_hex": "82CEFFFF0001CEFFFF0021",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "trailing_byte",
+      "payload_hex": "82CEFFFF0001CEFFFF0021CEFFFF0013C300",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "wrong_count",
+      "payload_hex": "83CEFFFF0001CEFFFF0021CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "unknown_actuator",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200482CEFFFFF001C3CEFFFFF002CE00000064CEFFFF0013C3",
+      "error": 4,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "sensor_as_actuator",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF100182CEFFFFF001C3CEFFFFF002CE00000064CEFFFF0013C3",
+      "error": 4,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "duplicate_target",
+      "payload_hex": "84CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF00201CEFFFF200182CEFFFFF001C2CEFFFFF00200CEFFFF0013C3",
+      "error": 5,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "zero_on_duration",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF00200CEFFFF0013C3",
+      "error": 6,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "above_max",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CE000927C1CEFFFF0013C3",
+      "error": 6,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "off_above_max",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C2CEFFFFF002CE000927C1CEFFFF0013C3",
+      "error": 6,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "signed_duration",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002D200000064CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "bad_state_type",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF00101CEFFFFF002CE00000064CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "duplicate_argument",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF001CE00000064CEFFFF0013C3",
+      "error": 5,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "unknown_argument",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF003CE00000064CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "truncated_duration",
+      "payload_hex": "83CEFFFF0001CEFFFF0801CEFFFF200182CEFFFFF001C3CEFFFFF002CE00",
+      "error": 2,
+      "command": null,
+      "operations": []
+    },
+    {
+      "name": "set_no_targets",
+      "payload_hex": "82CEFFFF0001CEFFFF0801CEFFFF0013C3",
+      "error": 2,
+      "command": null,
+      "operations": []
+    }
+  ]
+}

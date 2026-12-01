@@ -131,3 +131,8 @@ avr-resource-report:
 avr-evidence-review:
 	@test -n "$(EVIDENCE)" || { echo 'Supply EVIDENCE=/absolute/path/A2-o53ou7qh.zip'; exit 1; }
 	$(PYTHON) scripts/avr_review_evidence.py --archive "$(EVIDENCE)"
+
+# STF-01-A offline protocol contract witness; no device or service execution.
+.PHONY: protocol-check
+protocol-check:
+	$(PYTHON) scripts/protocol_check.py

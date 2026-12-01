@@ -1,0 +1,253 @@
+{
+  "schema": "stufas-4bcp-registry-1",
+  "revision": "STF-01-A",
+  "owner": "AVR",
+  "profile": "mock-serial-v0",
+  "entries": [
+    {
+      "id": "0xFFFF0001",
+      "legacy_names": [
+        "MODULE_COMMMAND_FLAG"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "request-key"
+    },
+    {
+      "id": "0xFFFF0002",
+      "legacy_names": [
+        "MODULE_COMMMAND_ARGS_FLAG"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF0013",
+      "legacy_names": [
+        "MODULE_COMMMAND_EXECUTE_FLAG"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "request-key"
+    },
+    {
+      "id": "0xFFFF0020",
+      "legacy_names": [
+        "MODULE_COMMMAND_GET_STATE"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF0021",
+      "legacy_names": [
+        "MODULE_COMMMAND_GET_DATA"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "command"
+    },
+    {
+      "id": "0xFFFF0022",
+      "legacy_names": [
+        "MODULE_COMMAND_GET_PROCESS_FLOW"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF0801",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ACTUATOR"
+      ],
+      "kind": "command_or_control",
+      "bench_role": "command"
+    },
+    {
+      "id": "0xFFFF1001",
+      "legacy_names": [
+        "MODULE_SENSOR_DTH21_1_1"
+      ],
+      "kind": "sensor",
+      "bench_role": "mock-sensor"
+    },
+    {
+      "id": "0xFFFF1002",
+      "legacy_names": [
+        "MODULE_SENSOR_DTH21_1_2"
+      ],
+      "kind": "sensor",
+      "bench_role": "mock-sensor"
+    },
+    {
+      "id": "0xFFFF1003",
+      "legacy_names": [
+        "MODULE_SENSOR_DTH21_1_3"
+      ],
+      "kind": "sensor",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF1005",
+      "legacy_names": [
+        "MODULE_SESNSOR_BME280_1_1"
+      ],
+      "kind": "sensor",
+      "bench_role": "mock-sensor"
+    },
+    {
+      "id": "0xFFFF1006",
+      "legacy_names": [
+        "MODULE_SESNSOR_BME280_1_2"
+      ],
+      "kind": "sensor",
+      "bench_role": "mock-sensor"
+    },
+    {
+      "id": "0xFFFF2001",
+      "legacy_names": [
+        "MODULE_ACTUATOR_DN20_1_1"
+      ],
+      "kind": "actuator",
+      "bench_role": "mock-target"
+    },
+    {
+      "id": "0xFFFF2002",
+      "legacy_names": [
+        "MODULE_ACTUATOR_DN20_1_2"
+      ],
+      "kind": "actuator",
+      "bench_role": "mock-target"
+    },
+    {
+      "id": "0xFFFF2003",
+      "legacy_names": [
+        "MODULE_ACTUATOR_DN20_1_3"
+      ],
+      "kind": "actuator",
+      "bench_role": "mock-target"
+    },
+    {
+      "id": "0xFFFF2004",
+      "legacy_names": [
+        "MODULE_ACTUATOR_DN20_1_4"
+      ],
+      "kind": "actuator",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF3001",
+      "legacy_names": [
+        "MODULE_AVR_CLIMATIZATION_1"
+      ],
+      "kind": "module",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF3002",
+      "legacy_names": [
+        "MODULE_AVR_CLIMATIZATION_2"
+      ],
+      "kind": "module",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF3003",
+      "legacy_names": [
+        "MODULE_AVR_CLIMATIZATION_3"
+      ],
+      "kind": "module",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFF3011",
+      "legacy_names": [
+        "MODULE_AVR_SOIL_1"
+      ],
+      "kind": "module",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFFF001",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS1"
+      ],
+      "kind": "argument",
+      "bench_role": "argument"
+    },
+    {
+      "id": "0xFFFFF002",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS2"
+      ],
+      "kind": "argument",
+      "bench_role": "argument"
+    },
+    {
+      "id": "0xFFFFF003",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS3"
+      ],
+      "kind": "argument",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFFF004",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS4"
+      ],
+      "kind": "argument",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFFF005",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS5"
+      ],
+      "kind": "argument",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFFF006",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS6"
+      ],
+      "kind": "argument",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFFF007",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS7"
+      ],
+      "kind": "argument",
+      "bench_role": "historical-only"
+    },
+    {
+      "id": "0xFFFFF008",
+      "legacy_names": [
+        "MODULE_COMMMAND_SET_ARGS8"
+      ],
+      "kind": "argument",
+      "bench_role": "historical-only"
+    }
+  ],
+  "sources": [
+    {
+      "module": "AVR",
+      "path": "legacy/lib/sintaxes-lib/defines/commands_map.h",
+      "sha256": "5df8f1f4faa3f8f729959ac4848d8acee8d5fad023d62a34905cf3fbb7e891f2"
+    },
+    {
+      "module": "AVR",
+      "path": "legacy/lib/sintaxes-lib/defines/devices.h",
+      "sha256": "0394f8b365cc79acf7d09a47c32eb78966b9cfbaf53543d0ad337bf8cc8d1fa9"
+    },
+    {
+      "module": "WEB",
+      "path": "legacy/app/Vger4BCPmap.php",
+      "sha256": "27bbc17245abfd79fb6ac7c886f8754bb904323aa8861550099b20cae97f42f1"
+    }
+  ],
+  "unassigned_namespace_notes": [
+    "FFFF4001..FFFF4FFF historical Web flag type range, no assigned IDs here; actual control keys FFFF0001/0002/0013 remain unchanged.",
+    "Registry describes historical vocabulary and mock capability, not discovered physical instances."
+  ]
+}
