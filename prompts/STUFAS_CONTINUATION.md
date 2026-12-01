@@ -1,5 +1,5 @@
 # STUFAS continuation — AVR
 
-Read ordered doctrine, integration/roadmap revision 11, B2B checkpoint and decision. B2A accepted; B2B physical pending.
+Read ordered doctrine, integration/roadmap revision 14 and STF-03-A decision/checkpoint. B2B accepted.
 
-Developer: apply all three STF-02-B2B overlays and run offline gates (no board access); then explicitly authorize the separate isolated USB-only bench, capture three diagnostic reset reports and 32 normal serial responses with exact pinned images, preserve complete logs and receipt. Stop on any failure; no automatic recovery or staging. Attach reviewed full logs, receipt and raw report/response evidence. Web: independently review physical evidence; only after GREEN issue exact staging/publication instructions, verify three clean published snapshots and record final qualification. STF-03-A remains blocked until that closure. Codex only with authorized disposable policy; no production control, GPIO, SQL, SD, or live network.
+Developer: apply, accept, stage, human commit/push, verify-published, snapshot, generate-evidence. Upload only files from printed multipart upload directory (two logical bundles, each physical attachment <40,000,000 bytes). Web: reconstruct and independently verify all evidence and three canonical source snapshots; then STF-03-B. Stop on any failure, preserve logs. No board, live network services, SQL or physical effects.

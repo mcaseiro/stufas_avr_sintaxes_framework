@@ -32,3 +32,6 @@ Read `docs/validation/stf-02-b2a.md` and integration revision 10. Run `make wate
 
 ## STF-02-B2B
 Shared qualification-plan.json SHA256 `c5095eef21d4f2f56d82fe95d6e9830c096011682c77afcab5150b79d5fcd9eb`. Diagnostic and normal image inputs pinned. No physical qualification result yet; no app or firmware source change.
+
+## STF-03-A
+B2B physical and publication gates closed. Read revision 14 and docs/validation/stf-03-a.md. Run `make transport-check`; no firmware/network/DB changes. Use reviewed helper through generate-evidence (two logical ZIPs, multipart <40MB).

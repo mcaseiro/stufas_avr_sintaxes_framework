@@ -178,3 +178,7 @@ qualification-check:
 .PHONY: avr-b2b-review
 avr-b2b-review:
 	$(PYTHON) scripts/b2b_review.py --diagnostic "$(DIAGNOSTIC)" --scheduled "$(SCHEDULED)"
+
+.PHONY: transport-check
+transport-check:
+	$(PYTHON) scripts/transport_check.py

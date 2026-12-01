@@ -1,0 +1,5 @@
+# Two logical ZIPs; bounded multipart transport
+
+- TWO_ZIP_HANDOFF: At final generate-evidence create two logical archives with matching pair identifier and per-member SHA256: all phase logs including failed attempts and relevant evidence, and three byte-preserved full Git source archives. Use milestone-prefixed log names and unique attempt paths. Preserve private originals; review before upload; exclude unrelated projects and secrets. Split either archive if needed into standalone ZIP envelopes with 39000000-byte chunks and actual attachment size strictly below 40000000 bytes. Include identical transport manifest, chunk SHA256/order, original size/hash, and reconstruction prompt. Reconstruct exact original bytes and verify both logical archives before accepting source. Do not silently drop logs or alter original snapshots. Final packaging log cannot contain its own final archive hash inside itself; retain outer log locally.
+
+Approved by developer 01/12/2026; applies globally via separate reviewed propagation. No claim other projects updated.

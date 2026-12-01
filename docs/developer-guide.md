@@ -36,3 +36,6 @@ Read `docs/validation/stf-02-b2a.md` and integration revision 10. Run `make wate
 
 ## STF-02-B2B
 Run `make qualification-check` offline. AVR only: `make avr-b2b-review DIAGNOSTIC=... SCHEDULED=...`; use separate explicit bare-board bench per validation and reviewed external helper. Do not stage before independent physical evidence review.
+
+## STF-03-A
+B2B physical and publication gates closed. Read revision 14 and docs/validation/stf-03-a.md. Run `make transport-check`; no firmware/network/DB changes. Use reviewed helper through generate-evidence (two logical ZIPs, multipart <40MB).
