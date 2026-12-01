@@ -8,3 +8,6 @@ Read [current integrated KB](../../knowledge/contexts/stufas/integration/THREE_R
 
 ## Revision 3 — H01
 Read [current integration contract](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_H01.md), [H01 witness](../validation/stf-00-a1-h01.md) and updated roadmap/database/serial docs. Rev2 historical; H01 cumulative correction pending acceptance.
+
+## Revision 4 — A2-A
+Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_A2.md), [acceptance](../validation/stf-00-a2-a.md), [local inventory](../validation/stf-00-a2-historical-inventory.md), [roadmap](../roadmap.md). H01 is accepted; A2-A is pending local evidence.

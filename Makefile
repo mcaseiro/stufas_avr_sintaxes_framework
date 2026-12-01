@@ -120,3 +120,8 @@ avr-ports:
 	$(PYTHON) scripts/avr_port.py --list
 avr-serial-console:
 	$(PYTHON) scripts/avr_serial_bench.py --port "$(PORT)" --approve "$(APPROVE)" --console
+
+# STF-00-A2: offline resource evidence only. No USB or legacy execution.
+.PHONY: avr-resource-report
+avr-resource-report:
+	$(PYTHON) scripts/avr_resource_report.py
