@@ -1,0 +1,23 @@
+{
+  "schema": "stufas-bare-board-qualification-1",
+  "owner": "AVR",
+  "candidate": "STF-02-B2B",
+  "diagnostic_archive_sha256": "821869f76a16eb4d1a92d32e228c0837eb51e5a12f65046881291bf113ec1ee9",
+  "diagnostic_hex_sha256": "b57f2974d5bdc16d318c1a962e714a0247c0ed50c7e77d2d3a7b6d6ed8c4e5f8",
+  "scheduled_archive_sha256": "f9bae1e492d5f4c7dc411e04cf5d35675d90518227429dda6397c7a84b201270",
+  "scheduled_hex_sha256": "5aa136dce6ebc04299a1be07951f836b9713d1cf0cfb573bdb7c1a68532f5c53",
+  "mcu": "atmega2560",
+  "cpu_hz": 16000000,
+  "baud": 115200,
+  "static_sram_bytes": 291,
+  "diagnostic_flash_bytes": 5898,
+  "scheduled_flash_bytes": 4534,
+  "expected_painted_bytes": 7830,
+  "diagnostic_runs": 3,
+  "normal_repeated_gets": 20,
+  "hardware_results": null,
+  "physical_control_authority": false,
+  "durable": false,
+  "module_id": null,
+  "qualified_global_bound": false
+}

@@ -33,3 +33,6 @@ Read `docs/validation/stf-02-b1.md` and integration revision 9. Use `make schedu
 
 ## STF-02-B2A
 Read `docs/validation/stf-02-b2a.md` and integration revision 10. Run `make watermark-check`; AVR replay exact B1 evidence and compile fresh diagnostic image, no upload. Log-first doctrine applies.
+
+## STF-02-B2B
+Run `make qualification-check` offline. AVR only: `make avr-b2b-review DIAGNOSTIC=... SCHEDULED=...`; use separate explicit bare-board bench per validation and reviewed external helper. Do not stage before independent physical evidence review.

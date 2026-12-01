@@ -168,3 +168,13 @@ avr-b1-review:
 	$(PYTHON) scripts/b1_review.py --archive "$(EVIDENCE)"
 avr-watermark-evidence:
 	$(PYTHON) scripts/watermark_evidence.py
+
+
+.PHONY: qualification-check
+qualification-check:
+	$(PYTHON) scripts/qualification_check.py
+
+
+.PHONY: avr-b2b-review
+avr-b2b-review:
+	$(PYTHON) scripts/b2b_review.py --diagnostic "$(DIAGNOSTIC)" --scheduled "$(SCHEDULED)"
