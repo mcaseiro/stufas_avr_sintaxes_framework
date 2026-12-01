@@ -150,3 +150,11 @@ avr-protected-core:
 .PHONY: protected-check
 protected-check:
 	$(PYTHON) scripts/protected_check.py
+
+.PHONY: scheduled-check
+scheduled-check:
+	$(PYTHON) scripts/scheduled_check.py
+
+.PHONY: avr-scheduled-evidence
+avr-scheduled-evidence:
+	$(PYTHON) scripts/scheduled_evidence.py

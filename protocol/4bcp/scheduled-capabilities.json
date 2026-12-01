@@ -1,0 +1,21 @@
+{
+  "schema": "stufas-scheduled-bench-1",
+  "owner": "AVR",
+  "wire_profile": "mock-serial-v0",
+  "candidate": "STF-02-B1",
+  "protected_capability_sha256": "d274c36900f9fb1a1e9679ccc3318697bfc2f5626d5ab5c7a21c4a9b66a9cdc3",
+  "request_capacity": 220,
+  "response_line_limit": 1024,
+  "one_outstanding_request": true,
+  "rx_bytes_per_loop": 1,
+  "tx_bytes_per_loop": 1,
+  "interbyte_timeout_ms": 500,
+  "busy_rx_policy": "discard-until-500ms-idle-no-ack",
+  "response_semantics": "frozen-dispatch-snapshot-not-current-observation",
+  "tx_complete": "LF handed to UART (not physical line completion)",
+  "physical_io": false,
+  "physical_control_authority": false,
+  "durable": false,
+  "module_id": null,
+  "runtime_watermark_measured": false
+}

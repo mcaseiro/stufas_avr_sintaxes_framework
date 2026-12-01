@@ -23,3 +23,6 @@ Read [current integration](../../knowledge/contexts/stufas/integration/THREE_REP
 
 ## STF-02-A
 Read `docs/validation/stf-02-a.md` and integration revision 8; older continuation gates are historical. Use `make protected-check`; AVR additionally `make avr-protected-core` (objects only).
+
+## STF-02-B1
+Read `docs/validation/stf-02-b1.md` and integration revision 9. Use `make scheduled-check`; AVR additionally `make avr-scheduled-evidence` (fresh target build, no upload). Log-first doctrine applies. Older NEXT sections historical.
